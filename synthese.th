@@ -33,8 +33,11 @@ input Data/Median/Median-tot.th
 # Le réseau Inférieur
 input Data/Inf/Inf-tot.th
 # Il faut intégrer Jeunesse d'Automne à Nuits Blanches, c'est le même trou. Voir s'il faut le faire au niveau de la donnée topo ?
-# equate jonc@brumes_matinales.brumes-tot.median 0@jonction_nuits_blanches-brumes_matinales.nuits_blanches.inferieur
-# join brumes_fond-570@brumes-tot.median jonction_haut@jonction_nuits_blanches-brumes_matinales.nuits_blanches.inferieur
+# 2026-12-25 : raccord Brumes Matinales - Nuits Blanches rétabli. Retiré auparavant car il déformait trop les dessins des Nuits Blanches :
+# la compensation décalait les puits en plan. Ils sont maintenant tenus à la verticale (« sd » dans reseau_classique.th).
+# Écart avant compensation : 85 m en plan, 2 m en altitude. Trois visées de la jonction de 2008 (30 m) ne sont pas mesurées.
+equate jonc@brumes_matinales.brumes-tot.median 0@jonction_nuits_blanches-brumes_matinales.nuits_blanches.inferieur
+join brumes_fond-570@brumes-tot.median jonction_haut@jonction_nuits_blanches-brumes_matinales.nuits_blanches.inferieur
 
 
 # Le réseau de la Fauge

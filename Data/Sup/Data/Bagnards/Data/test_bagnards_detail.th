@@ -1,0 +1,14 @@
+# Détail des longues visées pointées sous MapToDat, repris le 2026-12-25 sur l'axe de la galerie dessinée.
+# Les stations d'origine et le vecteur en plan entre elles sont inchangés ; le dénivelé est réparti au prorata
+# de la longueur entre les deux stations. Les visées remplacées sont en commentaire dans test_bagnards.th.
+
+centerline
+  date 1989.06.01
+  units tape metres
+  data cylpolar from to tape compass depthchange
+  A39            A39-A40_1         2.25  312.1    -1.50
+  A39-A40_1      A39-A40_2         6.85  280.3    -4.56
+  A39-A40_2      A40               2.44  316.1    -1.63
+  A41            A41-A42_1         5.01    1.0    -1.15
+  A41-A42_1      A42               3.34  330.9    -0.77
+endcenterline

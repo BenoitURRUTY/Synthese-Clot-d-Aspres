@@ -1,36 +1,39 @@
-# Galeries sans données d'origine, numérisées le 2026-12-25 sur l'ancien plan « Silence_plan »
-# à l'échelle du plan ; aucune cote : dénivelés nuls ou interpolés entre deux stations connues.
-# Visées marquées « approximate ». Stations « _fin » : le plan montre une jonction, laissée ouverte exprès
-# (la refermer sur le même plan créerait une boucle à 0 % sans valeur de contrôle).
-
-centerline
-  # liaison entre l'Autoroute et le bas du Silence (cotes absentes du plan)
-  date 1989
-  units tape metres
-  flags approximate
-  data cylpolar from to tape compass depthchange
-  A4             Ps_1             12.68   170.1     0.00
-  Ps_1           Ps_2             17.26   102.7     0.00
-  Ps_2           Ps_3             17.68   132.5     0.00
-  Ps_3           Ps_4             18.43   135.0     0.00
-  Ps_4           Ps_5             10.25   148.0     0.00
-  Ps_5           Ps_sa             9.71   116.6     0.00
-  Ps_sa          Ps_7             16.89   225.0     0.00
-  Ps_7           Ps_8             10.86   143.1     0.00
-  Ps_8           Ps_9             15.09   120.3     0.00
-  Ps_9           Ps_10            11.75   146.3     0.00
-  Ps_10          Ps_11             8.76   150.3     0.00
-  Ps_11          Ps_12             7.68    81.9     0.00
-  Ps_12          Ps_13             7.60    31.0     0.00
-endcenterline
-
-centerline
-  date 1989
-  units tape metres
-  flags approximate
-  data cylpolar from to tape compass depthchange
-  Ps_sa          Pt_1             10.25    58.0     0.00
-  Pt_1           Pt_2             15.55   102.1     0.00
-  Pt_2           Pt_3             24.11    97.8     0.00
-endcenterline
-
+# FICHIER NEUTRALISÉ le 2026-12-25 : ces visées recopiaient le réseau du 7e Art, déjà levé en 2000-2001
+# (silence_7eme_art.th), et le rattachaient à tort à l'Autoroute. Gardées en commentaire.
+# # Galeries sans données d'origine, numérisées le 2026-12-25 sur l'ancien plan « Silence_plan »
+# # à l'échelle du plan ; aucune cote : dénivelés nuls ou interpolés entre deux stations connues.
+# # Visées marquées « approximate ». Stations « _fin » : le plan montre une jonction, laissée ouverte exprès
+# # (la refermer sur le même plan créerait une boucle à 0 % sans valeur de contrôle).
+# 
+# centerline
+#   # liaison entre l'Autoroute et le bas du Silence (cotes absentes du plan)
+#   date 1989
+#   units tape metres
+#   flags approximate
+#   data cylpolar from to tape compass depthchange
+#   A4             Ps_1             12.68   170.1     0.00
+#   Ps_1           Ps_2             17.26   102.7     0.00
+#   Ps_2           Ps_3             17.68   132.5     0.00
+#   Ps_3           Ps_4             18.43   135.0     0.00
+#   Ps_4           Ps_5             10.25   148.0     0.00
+#   Ps_5           Ps_sa             9.71   116.6     0.00
+#   Ps_sa          Ps_7             16.89   225.0     0.00
+#   Ps_7           Ps_8             10.86   143.1     0.00
+#   Ps_8           Ps_9             15.09   120.3     0.00
+#   Ps_9           Ps_10            11.75   146.3     0.00
+#   Ps_10          Ps_11             8.76   150.3     0.00
+#   Ps_11          Ps_12             7.68    81.9     0.00
+#   Ps_12          Ps_13             7.60    31.0     0.00
+# endcenterline
+# 
+# centerline
+#   date 1989
+#   units tape metres
+#   flags approximate
+#   data cylpolar from to tape compass depthchange
+#   Ps_sa          Pt_1             10.25    58.0     0.00
+#   Pt_1           Pt_2             15.55   102.1     0.00
+#   Pt_2           Pt_3             24.11    97.8     0.00
+# endcenterline
+# 
+# 

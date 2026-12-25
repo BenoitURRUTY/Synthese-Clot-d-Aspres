@@ -11,7 +11,9 @@ join SP-Principal-5@Blizzard.blizzard SP-SB-5@pre_achard-tot
 join SP-Principal-5@Blizzard.blizzard SP-BM-4@brumes-tot
 
 input Data/Brumes_matinales/BM-tot.th
-equate A68@Principal.Blizzard.blizzard 414@brumes_matinales.brumes-tot
+# 2026-12-25 : A68 est le pied du puits du Balcon (1 237 m), donc la station 413 des Brumes (1 226 m) et non 414,
+# qui en est le haut (1 273 m). Ancien : equate A68@Principal.Blizzard.blizzard 414@brumes_matinales.brumes-tot
+equate A68@Principal.Blizzard.blizzard 413@brumes_matinales.brumes-tot
 equate E13@Principal.Blizzard.blizzard A13@brumes_matinales.brumes-tot
 join BL1@Blizzard.blizzard ligne10@brumes-tot
 join BL2@Blizzard.blizzard ligne9@brumes-tot
@@ -23,7 +25,9 @@ join SP-SB-7@Silence SP-Pre-suite-1@pre_achard-tot
 join L1@Silence L11@pre_achard-tot
 join L2@Silence L22@pre_achard-tot
 
-equate 323@Silence.Silence A3@riviere_casse_pieds.riviere_casse_pieds.blizzard # jonction a confirmer
+# 2026-12-25 : la jonction se fait « en haut de la cascade de 25 m » (M. Gerbaux, Scialet 32 p. 52-54), donc en A4
+# (« seuil de la cascade » au carnet de 1994) et non en A3. Ancien : equate 323@Silence.Silence A3@riviere_casse_pieds.riviere_casse_pieds.blizzard # jonction a confirmer
+equate 323@Silence.Silence A4@riviere_casse_pieds.riviere_casse_pieds.blizzard
 equate A6b@Autoroute.pre_achard-tot 103@Silence.Silence
 
 input Median_maps.th

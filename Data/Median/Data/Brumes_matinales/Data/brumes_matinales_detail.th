@@ -1,0 +1,30 @@
+# Détail des longues visées pointées sous MapToDat, repris le 2026-12-25 sur l'axe de la galerie dessinée.
+# Les stations d'origine et le vecteur en plan entre elles sont inchangés ; le dénivelé est réparti au prorata
+# de la longueur entre les deux stations. Les visées remplacées sont en commentaire dans brumes_matinales.th.
+
+centerline
+  date 1988.06.01
+  units tape metres
+  data cylpolar from to tape compass depthchange
+  125            125-A2_1          8.39  123.4     1.40
+  125-A2_1       A2               21.48  139.3     3.60
+  A2             A2-A3_1          13.45  203.9     1.85
+  A2-A3_1        A2-A3_2          11.32  227.5     1.56
+  A2-A3_2        A2-A3_3          11.82  250.7     1.63
+  A2-A3_3        A3                6.93  214.0     0.96
+  A3             A3-A4_1           3.67  235.5     0.65
+  A3-A4_1        A4               24.76  182.3     4.35
+  A4             A4-A5_1           2.80  133.0     0.81
+  A4-A5_1        A4-A5_2           9.61  182.3     2.79
+  A4-A5_2        A4-A5_3          18.27  208.3     5.30
+  A4-A5_3        A5                7.27  179.5     2.11
+  A5             A5-A6_1           5.85  188.6     0.87
+  A5-A6_1        A5-A6_2          20.10  143.9     2.99
+  A5-A6_2        A6                7.70  176.3     1.14
+  A6             A6-A7_1           2.24   94.6     0.09
+  A6-A7_1        A6-A7_2          25.61  142.5     0.98
+  A6-A7_2        A6-A7_3          20.11  133.2     0.77
+  A6-A7_3        A7                4.08   98.4     0.16
+  A7             A7-A8_1           3.43  227.6     0.51
+  A7-A8_1        A8               16.78  189.0     2.49
+endcenterline

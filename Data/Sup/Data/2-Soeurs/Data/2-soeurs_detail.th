@@ -1,0 +1,99 @@
+# Détail des longues visées pointées sous MapToDat, repris le 2026-12-25 sur l'axe de la galerie dessinée.
+# Les stations d'origine et le vecteur en plan entre elles sont inchangés ; le dénivelé est réparti au prorata
+# de la longueur entre les deux stations. Les visées remplacées sont en commentaire dans 2-soeurs.th.
+
+centerline
+  date 1989
+  units tape metres
+  data cylpolar from to tape compass depthchange
+  Enrages8       Enrages8-Grenoblois2_1    2.11  280.3    -0.26
+  Enrages8-Grenoblois2_1 Enrages8-Grenoblois2_2   13.44  243.2    -1.67
+  Enrages8-Grenoblois2_2 Grenoblois2       8.60  274.9    -1.07
+  Grenoblois4    Grenoblois4-Grenoblois5_1    8.42  252.0    -1.09
+  Grenoblois4-Grenoblois5_1 Grenoblois5      20.72  265.5    -2.67
+  Grenoblois5    Grenoblois5-Grenoblois6_1   11.39  325.7    -1.02
+  Grenoblois5-Grenoblois6_1 Grenoblois5-Grenoblois6_2    4.47  283.8    -0.40
+  Grenoblois5-Grenoblois6_2 Grenoblois5-Grenoblois6_3    2.26  228.5    -0.20
+  Grenoblois5-Grenoblois6_3 Grenoblois6       2.26  178.5    -0.20
+  Grenoblois9    Grenoblois9-Grenoblois10_1    3.47  270.4    -0.42
+  Grenoblois9-Grenoblois10_1 Grenoblois9-Grenoblois10_2    5.09  228.6    -0.62
+  Grenoblois9-Grenoblois10_2 Grenoblois10      5.80  271.6    -0.71
+  Grenoblois10   Grenoblois10-Grenoblois11_1   12.83  322.0    -1.65
+  Grenoblois10-Grenoblois11_1 Grenoblois11     12.64  339.3    -1.62
+  Grenoblois11   Grenoblois11-Grenoblois12_1    4.61  183.6    -0.55
+  Grenoblois11-Grenoblois12_1 Grenoblois12      4.81  228.6    -0.58
+  Grenoblois13   Grenoblois13-Grenoblois14_1    3.78  238.0    -0.48
+  Grenoblois13-Grenoblois14_1 Grenoblois13-Grenoblois14_2    6.84  266.8    -0.87
+  Grenoblois13-Grenoblois14_2 Grenoblois14      5.83  251.4    -0.74
+  Grenoblois14   Grenoblois14-Grenoblois15_1   11.87  329.8    -1.51
+  Grenoblois14-Grenoblois15_1 Grenoblois14-Grenoblois15_2   12.91  347.3    -1.65
+  Grenoblois14-Grenoblois15_2 Grenoblois15      5.16  321.2    -0.66
+  Grenoblois17   Grenoblois17-Grenoblois18_1    6.87  325.3    -0.86
+  Grenoblois17-Grenoblois18_1 Grenoblois18      4.27  355.5    -0.54
+  Grenoblois18   Grenoblois18-Grenoblois19_1    2.05  180.0    -0.26
+  Grenoblois18-Grenoblois19_1 Grenoblois18-Grenoblois19_2    5.66  228.6    -0.71
+  Grenoblois18-Grenoblois19_2 Grenoblois18-Grenoblois19_3    3.94  249.6    -0.49
+  Grenoblois18-Grenoblois19_3 Grenoblois18-Grenoblois19_4   12.00  220.4    -1.51
+  Grenoblois18-Grenoblois19_4 Grenoblois19      9.71  231.9    -1.22
+  Grenoblois19   Grenoblois19-Grenoblois20_1    8.25  152.9    -1.07
+  Grenoblois19-Grenoblois20_1 Grenoblois20     10.48  141.6    -1.35
+  Grenoblois20   Grenoblois20-Grenoblois21_1    3.27  153.0    -0.42
+  Grenoblois20-Grenoblois21_1 Grenoblois20-Grenoblois21_2   14.09  177.0    -1.81
+  Grenoblois20-Grenoblois21_2 Grenoblois21      7.96  167.8    -1.02
+  Grenoblois23   Grenoblois23-Grenoblois24_1    7.67  157.2    -0.99
+  Grenoblois23-Grenoblois24_1 Grenoblois24     12.74  141.1    -1.64
+  Grenoblois25   Grenoblois25-Grenoblois26_1    5.03    9.4     0.00
+  Grenoblois25-Grenoblois26_1 Grenoblois25-Grenoblois26_2    7.59  345.1     0.00
+  Grenoblois25-Grenoblois26_2 Grenoblois25-Grenoblois26_3    6.00  326.7     0.00
+  Grenoblois25-Grenoblois26_3 Grenoblois26      6.90  312.1     0.00
+  Grenoblois29   Grenoblois29-Grenoblois30_1    5.89  331.7     0.00
+  Grenoblois29-Grenoblois30_1 Grenoblois30      2.60  359.1     0.00
+  Grenoblois30   Grenoblois30-Grenoblois31_1    8.18   56.5     0.00
+  Grenoblois30-Grenoblois31_1 Grenoblois30-Grenoblois31_2    4.56   18.8     0.00
+  Grenoblois30-Grenoblois31_2 Grenoblois30-Grenoblois31_3    7.64   50.7     0.00
+  Grenoblois30-Grenoblois31_3 Grenoblois31      5.18   11.2     0.00
+  Grenoblois31   Grenoblois31-Grenoblois32_1   12.64   98.1     0.00
+  Grenoblois31-Grenoblois32_1 Grenoblois32      3.06   62.2     0.00
+  Grenoblois33   Grenoblois33-Grenoblois34_1    9.14  337.4     0.00
+  Grenoblois33-Grenoblois34_1 Grenoblois34      2.89  359.6     0.00
+  Grenoblois34   Grenoblois34-Grenoblois35_1    4.53   52.1     0.00
+  Grenoblois34-Grenoblois35_1 Grenoblois35      8.81   89.7     0.00
+  Grenoblois36   Grenoblois36-Grenoblois37_1   10.24  182.1    -1.27
+  Grenoblois36-Grenoblois37_1 Grenoblois36-Grenoblois37_2    5.06  202.0    -0.63
+  Grenoblois36-Grenoblois37_2 Grenoblois37      3.11  228.5    -0.39
+  Grenoblois37   Grenoblois37-Grenoblois38_1    9.10  163.4     0.00
+  Grenoblois37-Grenoblois38_1 Grenoblois37-Grenoblois38_2   12.76  224.7     0.00
+  Grenoblois37-Grenoblois38_2 Grenoblois37-Grenoblois38_3   17.60  183.5     0.00
+  Grenoblois37-Grenoblois38_3 Grenoblois38      9.78  160.8     0.00
+  Grenoblois38   Grenoblois38-Grenoblois39_1   14.80  157.1     0.00
+  Grenoblois38-Grenoblois39_1 Grenoblois39      3.00  182.0     0.00
+  Grenoblois39   Grenoblois39-Grenoblois40_1   15.67   95.1    38.09
+  Grenoblois39-Grenoblois40_1 Grenoblois39-Grenoblois40_2    5.20  116.2    12.64
+  Grenoblois39-Grenoblois40_2 Grenoblois40      3.82   82.4     9.27
+  Grenoblois40   Grenoblois40-Grenoblois41_1    7.30  110.2     9.40
+  Grenoblois40-Grenoblois41_1 Grenoblois41      6.68  142.0     8.60
+  Grenoblois41   Grenoblois41-Grenoblois42_1    2.21  129.2     4.55
+  Grenoblois41-Grenoblois42_1 Grenoblois41-Grenoblois42_2   10.43   97.9    21.41
+  Grenoblois41-Grenoblois42_2 Grenoblois42      4.89  120.3    10.04
+  Grenoblois39   Grenoblois39-Grenoblois43_1   15.13  184.3     0.00
+  Grenoblois39-Grenoblois43_1 Grenoblois43      2.41  141.9     0.00
+  Grenoblois43   Grenoblois43-Grenoblois44_1   17.83   96.6     0.00
+  Grenoblois43-Grenoblois44_1 Grenoblois44      5.06  130.0     0.00
+  Grenoblois44   Grenoblois44-Grenoblois45_1    5.00   91.8     0.00
+  Grenoblois44-Grenoblois45_1 Grenoblois44-Grenoblois45_2    4.56  131.4     0.00
+  Grenoblois44-Grenoblois45_2 Grenoblois45      6.94  101.8     0.00
+  Grenoblois43   Grenoblois43-Grenoblois46_1   10.58  186.4     0.00
+  Grenoblois43-Grenoblois46_1 Grenoblois46      3.85  211.5     0.00
+  Grenoblois48   Grenoblois48-Grenoblois49_1    2.28  131.4     0.00
+  Grenoblois48-Grenoblois49_1 Grenoblois48-Grenoblois49_2    4.40   93.5     0.00
+  Grenoblois48-Grenoblois49_2 Grenoblois48-Grenoblois49_3    6.70   76.2     0.00
+  Grenoblois48-Grenoblois49_3 Grenoblois49      7.93   93.8     0.00
+  Grenoblois55   Grenoblois55-Grenoblois56_1    7.23   79.1     0.00
+  Grenoblois55-Grenoblois56_1 Grenoblois56      9.85   52.0     0.00
+  Grenoblois57   Grenoblois57-Grenoblois58_1    8.60    4.1     0.00
+  Grenoblois57-Grenoblois58_1 Grenoblois58      3.41  323.4     0.00
+  Grenoblois59   Grenoblois59-Grenoblois60_1    6.23   51.1     0.00
+  Grenoblois59-Grenoblois60_1 Grenoblois60      3.04   22.5     0.00
+  Grenoblois60   Grenoblois60-Grenoblois61_1   10.65    8.9     0.00
+  Grenoblois60-Grenoblois61_1 Grenoblois61      2.99   30.8     0.00
+endcenterline

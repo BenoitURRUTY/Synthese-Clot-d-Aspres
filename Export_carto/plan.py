@@ -104,5 +104,5 @@ if __name__=="__main__":
     text(c,"Légende",(M+235)*MM,y*MM,17,b=True);legend(c,(M+235)*MM,(y+9)*MM,102,3,9.2,13)
     north(c,(M+252)*MM,(y+98)*MM,1.7);bar(c,(M+280)*MM,(y+91)*MM,den,400,4,11);text(c,"1/%d, Lambert-93. Quadrillage de 250 m. Relief : MNT au pas de 4 m, courbes tous les 10 m."%den,(M+280)*MM,(y+106)*MM,10.5,(.36,.34,.32))
     text(c,"Auteurs",(M+560)*MM,y*MM,17,b=True);yy=para(c,AUT,(M+560)*MM,(y+9)*MM,237*MM,11)
-    para(c,"Trois petites cavités de la Fauge, à plus de 400 m au nord du réseau, figurent dans l’atlas. La jonction Nuits Blanches – Jeunesse d’Automne est connue sur le terrain mais présente un écart topographique d’une centaine de mètres : elle n’est pas raccordée ici.\nHabillage et cheminement : Therion, export du "+DATE+".",(M+560)*MM,yy+6,237*MM,11)
+    para(c,"Trois petites cavités de la Fauge, à plus de 400 m au nord du réseau, figurent dans l’atlas. La jonction Nuits Blanches – Jeunesse d’Automne est connue sur le terrain mais présente un écart topographique d’une soixantaine de mètres : elle n’est pas raccordée ici.\nHabillage et cheminement : Therion, export du "+DATE+".",(M+560)*MM,yy+6,237*MM,11)
     s.finish()

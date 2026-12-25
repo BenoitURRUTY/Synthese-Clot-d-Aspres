@@ -5,106 +5,162 @@ date 1989
 units tape feet
 data cylpolar from to tape compass depthchange
 
-                A1                   A2    60.39    90.79     0.000
-                  A2                   A3    38.67    32.66     0.000
-                  A3                   A4    93.63    57.25     0.000
+# 2026-12-25 : dénivelés repris d'après coupe et plan de la jonction, Scialet 20 p. 46 et 48 ; cotes par rapport à l'entrée du Silence (1845 m) ; amont de l'Autoroute recoupé par Scialet 17 p. 42 (-172 par rapport aux Brumes).
+# Précision de lecture : quelques mètres. Anciennes visées en commentaire.
+# 2026-12-25 : « flags duplicate » = même galerie que A75-A74 du Silence et que A1-A2 de l'Autoroute ; ne compte qu'une fois dans le développement.
+# détaillée dans Pre_suite_detail.th :                 A1                   A2    60.39    90.79     0.000   # dénivelé repris des coupes : 2.0 m
+# détaillée dans Pre_suite_detail.th :                   A2                   A3    38.67    32.66     0.000   # dénivelé repris des coupes : -6.0 m
+# détaillée dans Pre_suite_detail.th :                   A3                   A4    93.63    57.25     0.000   # dénivelé repris des coupes : -5.0 m
                   A4                   A5    13.20   341.57     0.000
-                  A5                   A6    86.15   273.52     0.000
-                  A6                   A7    76.47    48.25     0.000
-                  A7                   A8    37.37     3.84     0.000
-                  A8                   A9    20.38   284.23     0.000
-                  A9                  A10   103.40   346.30     0.000
-                 A10                  A11    54.45   265.31     0.000
-                 A11                  A12    84.70   337.39     0.000
-                 A12                  A13    39.71    31.24     0.000
-                 A13                  A14    54.30   319.78     0.000
-                 A14                  A15    10.43   279.21     0.000
-                 A15                  A16    26.38    26.29     0.000
-                 A16                  A17    59.35     8.36     0.000
-                 A17                  A18    76.95   344.91     0.000
-                 A18                  A19    94.01    36.09     0.000
-                 A19                  A20    18.45    78.69     0.000
-                 A20                  A21    35.97    33.32     0.000
-                 A21                  A22    25.80   343.72     0.000
-                 A22                  A23    35.66    57.43     0.000
+# détaillée dans Pre_suite_detail.th :                   A5                   A6    86.15   273.52     0.000
+# détaillée dans Pre_suite_detail.th :                   A6                   A7    76.47    48.25     0.000   # dénivelé repris des coupes : -4.0 m
+# détaillée dans Pre_suite_detail.th :                   A7                   A8    37.37     3.84     0.000   # dénivelé repris des coupes : -1.0 m
+# ancien : A8                   A9    20.38   284.23     0.000
+                  A8                   A9    20.38   284.23    -1.000
+# détaillée dans Pre_suite_detail.th :                   A9                  A10   103.40   346.30     0.000   # dénivelé repris des coupes : -4.0 m
+# ancien : A10                  A11    54.45   265.31     0.000
+                 A10                  A11    54.45   265.31    -2.000
+# détaillée dans Pre_suite_detail.th :                  A11                  A12    84.70   337.39     0.000   # dénivelé repris des coupes : -4.0 m
+# détaillée dans Pre_suite_detail.th :                  A12                  A13    39.71    31.24     0.000   # dénivelé repris des coupes : -3.0 m
+# détaillée dans Pre_suite_detail.th :                  A13                  A14    54.30   319.78     0.000   # dénivelé repris des coupes : -3.0 m
+# ancien : A14                  A15    10.43   279.21     0.000
+                 A14                  A15    10.43   279.21    -1.000
+# détaillée dans Pre_suite_detail.th :                  A15                  A16    26.38    26.29     0.000   # dénivelé repris des coupes : -1.0 m
+# détaillée dans Pre_suite_detail.th :                  A16                  A17    59.35     8.36     0.000   # dénivelé repris des coupes : -3.0 m
+# détaillée dans Pre_suite_detail.th :                  A17                  A18    76.95   344.91     0.000   # dénivelé repris des coupes : -13.0 m
+# détaillée dans Pre_suite_detail.th :                  A18                  A19    94.01    36.09     0.000   # dénivelé repris des coupes : -1.0 m
+# ancien : A19                  A20    18.45    78.69     0.000
+                 A19                  A20    18.45    78.69    -1.000
+# détaillée dans Pre_suite_detail.th :                  A20                  A21    35.97    33.32     0.000   # dénivelé repris des coupes : -1.0 m
+# ancien : A21                  A22    25.80   343.72     0.000
+                 A21                  A22    25.80   343.72    -1.000
+flags duplicate
+# ancien : A22                  A23    35.66    57.43     0.000
+                 A22                  A23    35.66    57.43    -1.000
+flags not duplicate
+flags duplicate
                  A23                  A24    19.57    29.85     0.000
-                 A18                  A25    25.40   304.73     0.000
-                 A25                  A26    19.17   219.70     0.000
-                 A26                  A27    11.50   302.15     0.000
-                 A27                  A28    54.83   252.58     0.000
-                 A28                  A29    28.78   288.61     0.000
-                 A29                  A30   116.79   245.21     0.000
-                 A30                  A31    54.17    24.59     0.000
-                 A31                  A32    60.50    52.29     0.000
-                 A32                  A33    21.26   142.98     0.000
-                 A33                  A34    37.66   104.55     0.000
-                 A34                  A35    35.78   185.36     0.000
-                 A35                  A36    30.65   110.74     0.000
-                 A36                  A37    23.79    65.83     0.000
-                 A37                  A38    31.07   128.82     0.000
-                 A38                  A39    36.73   220.08     0.000
-                 A39                  A40    17.82   178.21     0.000
-                 A40                  A41    22.61    76.48     0.000
-                 A41                  A42    19.54   125.73     0.000
-                 A42                  A43    20.65    52.67     0.000
-                 A43                  A44    27.75    96.91     0.000
-                 A44                  A45    28.24   185.65     0.000
+flags not duplicate
+# ancien : A18                  A25    25.40   304.73     0.000
+                 A18                  A25    25.40   304.73     1.000
+# ancien : A25                  A26    19.17   219.70     0.000
+                 A25                  A26    19.17   219.70     1.000
+# ancien : A26                  A27    11.50   302.15     0.000
+                 A26                  A27    11.50   302.15     2.000
+# détaillée dans Pre_suite_detail.th :                  A27                  A28    54.83   252.58     0.000   # dénivelé repris des coupes : 1.0 m
+# ancien : A28                  A29    28.78   288.61     0.000
+                 A28                  A29    28.78   288.61    16.000
+# détaillée dans Pre_suite_detail.th :                  A29                  A30   116.79   245.21     0.000   # dénivelé repris des coupes : 1.0 m
+# ancien : A30                  A31    54.17    24.59     0.000
+                 A30                  A31    54.17    24.59    10.000
+# détaillée dans Pre_suite_detail.th :                  A31                  A32    60.50    52.29     0.000   # dénivelé repris des coupes : 8.0 m
+# ancien : A32                  A33    21.26   142.98     0.000
+                 A32                  A33    21.26   142.98     4.000
+# détaillée dans Pre_suite_detail.th :                  A33                  A34    37.66   104.55     0.000   # dénivelé repris des coupes : 2.0 m
+# ancien : A34                  A35    35.78   185.36     0.000
+                 A34                  A35    35.78   185.36    -1.000
+# détaillée dans Pre_suite_detail.th :                  A35                  A36    30.65   110.74     0.000   # dénivelé repris des coupes : -4.3 m
+# ancien : A36                  A37    23.79    65.83     0.000
+                 A36                  A37    23.79    65.83    -3.309
+# détaillée dans Pre_suite_detail.th :                  A37                  A38    31.07   128.82     0.000   # dénivelé repris des coupes : -4.3 m
+# détaillée dans Pre_suite_detail.th :                  A38                  A39    36.73   220.08     0.000   # dénivelé repris des coupes : -5.1 m
+# ancien : A39                  A40    17.82   178.21     0.000
+                 A39                  A40    17.82   178.21    -2.478
+# ancien : A40                  A41    22.61    76.48     0.000
+                 A40                  A41    22.61    76.48    -3.145
+# ancien : A41                  A42    19.54   125.73     0.000
+                 A41                  A42    19.54   125.73    -2.718
+# ancien : A42                  A43    20.65    52.67     0.000
+                 A42                  A43    20.65    52.67    -2.872
+# ancien : A43                  A44    27.75    96.91     0.000
+                 A43                  A44    27.75    96.91    -3.859
+# ancien : A44                  A45    28.24   185.65     0.000
+                 A44                  A45    28.24   185.65    -3.928
                  A45                  A46    35.84   256.07     0.000
                  A46                  A47    23.16   215.22     0.000
-                 A47                  A48    40.98   248.49     0.000
+# ancien : A47                  A48    40.98   248.49     0.000
+                 A47                  A48    40.98   248.49     0.337
                  A48                  A49    29.93   185.87     0.000
                  A49                  A50     9.18   104.04     0.000
                  A50                  A51    12.69    37.87     0.000
                  A51                  A52     6.61   104.62     0.000
                  A52                  A53    11.70   182.73     0.000
-                 A53                  A54    29.56    75.83     0.000
-                 A54                  A55    43.76    51.45     0.000
-                 A55                  A56    98.64    95.18     0.000
-                 A56                  A57    25.26   116.85     0.000
-                 A57                  A58     9.72    13.24     0.000
-                 A58                  A59    26.49    93.61     0.000
-                 A59                  A60     8.18    72.18     0.000
-                 A60                  A61    21.33   105.12     0.000
-                 A61                  A62    94.25   109.13     0.000
-                 A62                  A63    34.26    69.06     0.000
-                 A63                  A64    19.22    87.51     0.000
-                 A64                  A65    24.27   126.61     0.000
-                 A65                  A66   112.66   164.97     0.000
-                 A66                  A67    56.28   169.75     0.000
-                 A67                  A68   155.11   246.98     0.000
-                 A68                  A69   102.27   248.95     0.000
-                 A69                  A70   104.64   142.67     0.000
-                 A70                  A71    59.62   234.31     0.000
-                 A71                  A72    71.82   191.40     0.000
-                 A72                  A73   106.59   250.48     0.000
-                 A73                  A74    78.36   321.05     0.000
-                 A74                  A75    37.01   279.96     0.000
-                 A75                  A76    14.53    20.17     0.000
-                 A76                  A77    20.09    59.17     0.000
-                 A77                  A78    28.67   358.89     0.000
-                 A78                  A79    51.27   302.14     0.000
-                 A73                  A80    35.13   220.50     0.000
-                 A80                  A81    48.88   239.93     0.000
-                 A66                  A82   133.16   333.43     0.000
-                 A82                  A83   202.93   288.39     0.000
-                 A83                  A84   271.13   277.49     0.000
-                 A84                  A85   106.78     9.00     0.000
-                 A85                  A86    77.54   332.88     0.000
-                 A86                  A87   103.01    22.89     0.000
-                 A70                  A88    61.52   107.37     0.000
-                 A88                  A89    62.28   110.95     0.000
+# détaillée dans Pre_suite_detail.th :                  A53                  A54    29.56    75.83     0.000
+# détaillée dans Pre_suite_detail.th :                  A54                  A55    43.76    51.45     0.000   # dénivelé repris des coupes : 0.4 m
+# détaillée dans Pre_suite_detail.th :                  A55                  A56    98.64    95.18     0.000   # dénivelé repris des coupes : 39.6 m
+# ancien : A56                  A57    25.26   116.85     0.000
+                 A56                  A57    25.26   116.85    10.129
+# ancien : A57                  A58     9.72    13.24     0.000
+                 A57                  A58     9.72    13.24     3.897
+# ancien : A58                  A59    26.49    93.61     0.000
+                 A58                  A59    26.49    93.61    10.622
+# ancien : A59                  A60     8.18    72.18     0.000
+                 A59                  A60     8.18    72.18     3.280
+# ancien : A60                  A61    21.33   105.12     0.000
+                 A60                  A61    21.33   105.12     8.553
+# détaillée dans Pre_suite_detail.th :                  A61                  A62    94.25   109.13     0.000   # dénivelé repris des coupes : 37.8 m
+# détaillée dans Pre_suite_detail.th :                  A62                  A63    34.26    69.06     0.000   # dénivelé repris des coupes : 13.7 m
+# ancien : A63                  A64    19.22    87.51     0.000
+                 A63                  A64    19.22    87.51     7.707
+# ancien : A64                  A65    24.27   126.61     0.000
+                 A64                  A65    24.27   126.61     9.732
+# détaillée dans Pre_suite_detail.th :                  A65                  A66   112.66   164.97     0.000   # dénivelé repris des coupes : 26.0 m
+# détaillée dans Pre_suite_detail.th :                  A66                  A67    56.28   169.75     0.000   # dénivelé repris des coupes : 6.0 m
+# détaillée dans Pre_suite_detail.th :                  A67                  A68   155.11   246.98     0.000   # dénivelé repris des coupes : 13.0 m
+# détaillée dans Pre_suite_detail.th :                  A68                  A69   102.27   248.95     0.000   # dénivelé repris des coupes : -4.0 m
+# détaillée dans Pre_suite_detail.th :                  A69                  A70   104.64   142.67     0.000   # dénivelé repris des coupes : -18.0 m
+# détaillée dans Pre_suite_detail.th :                  A70                  A71    59.62   234.31     0.000   # dénivelé repris des coupes : -10.0 m
+# détaillée dans Pre_suite_detail.th :                  A71                  A72    71.82   191.40     0.000   # dénivelé repris des coupes : -11.0 m
+# détaillée dans Pre_suite_detail.th :                  A72                  A73   106.59   250.48     0.000   # dénivelé repris des coupes : 2.0 m
+# ancien : A73                  A74    78.36   321.05     0.000
+                 A73                  A74    78.36   321.05     8.000
+# ancien : A74                  A75    37.01   279.96     0.000
+                 A74                  A75    37.01   279.96     4.000
+# ancien : A75                  A76    14.53    20.17     0.000
+                 A75                  A76    14.53    20.17     2.000
+# ancien : A76                  A77    20.09    59.17     0.000
+                 A76                  A77    20.09    59.17     2.000
+# ancien : A77                  A78    28.67   358.89     0.000
+                 A77                  A78    28.67   358.89     3.000
+# détaillée dans Pre_suite_detail.th :                  A78                  A79    51.27   302.14     0.000   # dénivelé repris des coupes : 4.0 m
+# détaillée dans Pre_suite_detail.th :                  A73                  A80    35.13   220.50     0.000   # dénivelé repris des coupes : -1.0 m
+# ancien : A80                  A81    48.88   239.93     0.000
+                 A80                  A81    48.88   239.93    -2.000
+# détaillée dans Pre_suite_detail.th :                  A66                  A82   133.16   333.43     0.000   # dénivelé repris des coupes : -19.0 m
+# détaillée dans Pre_suite_detail.th :                  A82                  A83   202.93   288.39     0.000   # dénivelé repris des coupes : -10.0 m
+# détaillée dans Pre_suite_detail.th :                  A83                  A84   271.13   277.49     0.000   # dénivelé repris des coupes : -14.0 m
+# détaillée dans Pre_suite_detail.th :                  A84                  A85   106.78     9.00     0.000   # dénivelé repris des coupes : -7.0 m
+# détaillée dans Pre_suite_detail.th :                  A85                  A86    77.54   332.88     0.000   # dénivelé repris des coupes : -3.0 m
+flags duplicate
+# ancien : A86                  A87   103.01    22.89     0.000
+                 A86                  A87   103.01    22.89    -2.000
+flags not duplicate
+# détaillée dans Pre_suite_detail.th :                  A70                  A88    61.52   107.37     0.000
+# détaillée dans Pre_suite_detail.th :                  A88                  A89    62.28   110.95     0.000
                  A89                  A90    20.21   247.32     0.000
-                 A90                  A91    35.60   291.55     0.000
+# détaillée dans Pre_suite_detail.th :                  A90                  A91    35.60   291.55     0.000
                  A91                  A92    25.05    36.87     0.000
-                 A92                  A93    63.52    92.76     0.000
+# détaillée dans Pre_suite_detail.th :                  A92                  A93    63.52    92.76     0.000
                  A93                  A94    16.46   183.88     0.000
-                 A94                  A95    53.73   271.48     0.000
-                 A95                  A96    51.23   345.21     0.000
-                 A96                  A97    48.75    12.53     0.000
+# détaillée dans Pre_suite_detail.th :                  A94                  A95    53.73   271.48     0.000
+# détaillée dans Pre_suite_detail.th :                  A95                  A96    51.23   345.21     0.000
+# détaillée dans Pre_suite_detail.th :                  A96                  A97    48.75    12.53     0.000
                  A97                  A98    16.54   167.37     0.000
                  A98                  A99    47.21   281.91     0.000
-                 A89                 A100    82.02    83.77     0.000
+# détaillée dans Pre_suite_detail.th :                  A89                 A100    82.02    83.77     0.000
                 A100                 A101    84.02   111.98     0.000
-                A101                 A102   127.46    42.26     0.000
+# détaillée dans Pre_suite_detail.th :                 A101                 A102   127.46    42.26     0.000
+endcenterline
+input Pre_suite_detail.th
+# 2026-12-25 : P27 et P67 entre l'Autoroute et le réseau du 3e Age, absents du projet (Scialet 20 p. 46-48).
+# Pied du P67 laissé ouvert (P67_bas, à côté de A34) : les altitudes viennent de la même coupe, le refermer ne contrôlerait rien.
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A85            P27                9.00  275.0    -3.00
+  P27            P27_bas            3.00  130.0   -27.00
+  P27_bas        P67_bas            7.00   80.0   -56.00
 endcenterline
 endsurvey

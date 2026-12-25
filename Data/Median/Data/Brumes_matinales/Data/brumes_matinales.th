@@ -309,20 +309,28 @@ date 1988.06.01
 units tape feet
 data cylpolar from to tape compass depthchange left right up down
 
-125                   A2    97.25   134.83     0.00     0.00     0.00     0.00     0.00
-A2                   A3   135.51   224.26     0.00     0.00     0.00     0.00     0.00
-A3                   A4    88.96   188.54     0.00     0.00     0.00     0.00     0.00
-A4                   A5   116.63   191.23     0.00     0.00     0.00     0.00     0.00
-A5                   A6   104.46   158.91     0.00     0.00     0.00     0.00     0.00
-A6                   A7   165.63   133.69     0.00     0.00     0.00     0.00     0.00
-A7                   A8    64.22   195.29     0.00     0.00     0.00     0.00     0.00
-A8                   A9    25.70   225.00     0.00     0.00     0.00     0.00     0.00
-A9                  A10    62.06   170.04     0.00     0.00     0.00     0.00     0.00
-A10                  A11   118.88    35.95     0.00     0.00     0.00     0.00     0.00
-A11                  A12    61.78   119.65     0.00     0.00     0.00     0.00     0.00
-A12                  A13    99.79   199.33     0.00     0.00     0.00     0.00     0.00
+# 2026-12-25 : dénivelés repris d'après coupe du scialet des Brumes Matinales, Scialet 17 p. 42-43 ; -287 et -320 imprimés, cotes par rapport à l'entrée des Brumes.
+# Précision de lecture : quelques mètres. Anciennes visées en commentaire.
+# détaillée dans brumes_matinales_detail.th : 125                   A2    97.25   134.83     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : 5.0 m
+# détaillée dans brumes_matinales_detail.th : A2                   A3   135.51   224.26     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : 6.0 m
+# détaillée dans brumes_matinales_detail.th : A3                   A4    88.96   188.54     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : 5.0 m
+# détaillée dans brumes_matinales_detail.th : A4                   A5   116.63   191.23     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : 11.0 m
+# détaillée dans brumes_matinales_detail.th : A5                   A6   104.46   158.91     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : 5.0 m
+# détaillée dans brumes_matinales_detail.th : A6                   A7   165.63   133.69     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : 2.0 m
+# détaillée dans brumes_matinales_detail.th : A7                   A8    64.22   195.29     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : 3.0 m
+# ancien : A8                   A9    25.70   225.00     0.00     0.00     0.00     0.00     0.00
+                  A8                   A9    25.70   225.00     1.000     0.00     0.00     0.00     0.00
+# ancien : A9                  A10    62.06   170.04     0.00     0.00     0.00     0.00     0.00
+                  A9                  A10    62.06   170.04     7.000     0.00     0.00     0.00     0.00
+# ancien : A10                  A11   118.88    35.95     0.00     0.00     0.00     0.00     0.00
+                 A10                  A11   118.88    35.95    -7.000     0.00     0.00     0.00     0.00
+# ancien : A11                  A12    61.78   119.65     0.00     0.00     0.00     0.00     0.00
+                 A11                  A12    61.78   119.65    -1.000     0.00     0.00     0.00     0.00
+# ancien : A12                  A13    99.79   199.33     0.00     0.00     0.00     0.00     0.00
+                 A12                  A13    99.79   199.33     2.000     0.00     0.00     0.00     0.00
 
 endcenterline
 input brumes_matinales_dessin.th
+input brumes_matinales_detail.th
 endsurvey
 

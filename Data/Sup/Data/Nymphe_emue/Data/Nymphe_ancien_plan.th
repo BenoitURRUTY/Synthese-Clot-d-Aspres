@@ -3,13 +3,15 @@
 # Visées marquées « approximate ». Stations « _fin » : le plan montre une jonction, laissée ouverte exprès
 # (la refermer sur le même plan créerait une boucle à 0 % sans valeur de contrôle).
 
+# 2026-12-25 : altitudes recalées sur les points peints publiés dans LSD 10 (1994, p. 111) : Trou Noir (A -321, L -290, M -262)
+# et Nakanaï supérieure (G -377, sommet du P50 à -357), et sur le texte p. 86-88 (Bagdad Café : trois ressauts, 20 m).
 centerline
   # l'Étage d'en bas
   date 1989
   units tape metres
   flags approximate
   data cylpolar from to tape compass depthchange
-  M4             Eb_1              3.02   218.2    -1.91
+  M4             Eb_1            3.02   218.2   -24.91
   Eb_1           Eb_2              6.34   243.9    -4.01
   Eb_2           Eb_3              9.49   233.1    -6.00
   Eb_3           Eb_4              6.81   248.2    -4.31
@@ -42,13 +44,13 @@ centerline
   units tape metres
   flags approximate
   data cylpolar from to tape compass depthchange
-  M3             Tn_1             10.23    78.2    -0.63
-  Tn_1           Tn_2              8.94   135.0    -0.55
-  Tn_2           Tn_3              9.90   116.6    -0.61
-  Tn_3           Tn_4              8.22   112.6    -0.50
-  Tn_4           Tn_5              8.79   149.7    -0.54
-  Tn_5           Tn_6              9.68    78.7    -0.59
-  Tn_6           M4               15.17    87.2    -0.93
+  M3             Tn_1           10.23    78.2     0.87
+  Tn_1           Tn_2            8.94   135.0     0.76
+  Tn_2           Tn_3            9.90   116.6     0.84
+  Tn_3           Tn_4            8.22   112.6     0.70
+  Tn_4           Tn_5            8.79   149.7     0.74
+  Tn_5           Tn_6            9.68    78.7     0.82
+  Tn_6           M4             15.17    87.2     1.28
 endcenterline
 
 centerline
@@ -57,11 +59,11 @@ centerline
   units tape metres
   flags approximate
   data cylpolar from to tape compass depthchange
-  M2             To_1             12.67     0.6     0.24
-  To_1           To_2             13.04    14.0     0.25
-  To_2           To_3              7.82   346.0     0.15
-  To_3           To_4              9.49   323.1     0.18
-  To_4           M3                9.47   349.1     0.18
+  M2             To_1           12.67     0.6     0.97
+  To_1           To_2           13.04    14.0     0.99
+  To_2           To_3            7.82   346.0     0.60
+  To_3           To_4            9.49   323.1     0.72
+  To_4           M3              9.47   349.1     0.72
 endcenterline
 
 centerline
@@ -70,11 +72,11 @@ centerline
   units tape metres
   flags approximate
   data cylpolar from to tape compass depthchange
-  M5             Tp_1              4.57   143.4     0.58
-  Tp_1           Tp_wa            10.60   162.6     1.34
-  Tp_wa          Tp_3              9.21   105.9     1.16
-  Tp_3           Tp_4              8.94    98.1     1.13
-  Tp_4           M6                3.60   349.8     0.46
+  M5             Tp_1            4.57   143.4     3.92
+  Tp_1           Tp_wa          10.60   162.6     9.08
+  Tp_wa          Tp_3            9.21   105.9     2.54
+  Tp_3           Tp_4            8.94    98.1     2.47
+  Tp_4           M6              3.60   349.8     0.99
 endcenterline
 
 centerline
@@ -186,7 +188,7 @@ centerline
   units tape metres
   flags approximate
   data cylpolar from to tape compass depthchange
-  M2             Af_1             10.20   172.1    -6.51
+  M2             Af_1           10.20   172.1   -16.51
   Af_1           Af_2              9.40   160.3    -6.01
   Af_2           Af_3             11.66   192.5    -7.45
   Af_3           Af_4              7.64   155.6    -4.88
@@ -317,15 +319,16 @@ centerline
   units tape metres
   flags approximate
   data cylpolar from to tape compass depthchange
-  A78            Fs_1              7.34    70.8    11.76
-  Fs_1           Fs_2              5.83   319.4     9.34
-  Fs_2           Fs_3              5.10   299.7     8.17
-  Fs_3           Fs_4              6.81   291.8    10.91
-  Fs_4           Fs_5              4.00   341.6     6.41
-  Fs_5           Fs_6              3.41   338.2     5.46
-  Fs_6           Fs_7              4.24    63.4     6.80
-  Fs_7           Fs_8              5.22    76.0     8.36
-  Fs_8           Fs_fin            3.20    37.4     5.12
+# A78            Fs_1              7.34    70.8    11.76   # idem
+  Nk_1           Fs_1           24.47    36.5     1.00
+  Fs_1           Fs_2            5.83   319.4     0.79
+  Fs_2           Fs_3            5.10   299.7     0.69
+  Fs_3           Fs_4            6.81   291.8     0.93
+  Fs_4           Fs_5            4.00   341.6     0.54
+  Fs_5           Fs_6            3.41   338.2     0.46
+  Fs_6           Fs_7            4.24    63.4     0.58
+  Fs_7           Fs_8            5.22    76.0     6.82
+  Fs_8           A88            3.20 37.4 4.18
 endcenterline
 
 centerline
@@ -369,28 +372,28 @@ centerline
   units tape metres
   flags approximate
   data cylpolar from to tape compass depthchange
-  A77            Nk_1              6.38   208.6     1.69
-  Nk_1           Nk_2              5.69   180.0     1.51
-  Nk_2           Nk_ka             6.23   204.0     1.65
-  Nk_ka          Nk_4              6.50   256.5     1.72
-  Nk_4           Nk_5              5.16   258.7     1.37
-  Nk_5           Nk_6              4.05   231.3     1.07
-  Nk_6           Nk_7              7.82   194.0     2.07
-  Nk_7           Nk_8             12.79   261.5     3.38
-  Nk_8           Nk_9              8.22   247.4     2.18
-  Nk_9           Nk_10             7.38   211.0     1.95
-  Nk_10          Nk_11             8.22   202.6     2.18
-  Nk_11          Nk_12            10.60   197.4     2.81
-  Nk_12          Nk_13             5.44   234.5     1.44
-  Nk_13          Nk_14             7.21   195.3     1.91
-  Nk_14          Nk_15            11.40   183.2     3.02
-  Nk_15          Nk_16             7.82   166.0     2.07
-  Nk_16          Nk_17             9.88   140.2     2.61
-  Nk_17          Nk_18            10.81   159.4     2.86
-  Nk_18          Nk_19             7.16   135.0     1.89
-  Nk_19          Nk_20             3.85   170.5     1.02
-  Nk_20          Nk_21             6.96   270.0     1.84
-  Nk_21          Nk_fin            6.55   308.2     1.73
+# A77            Nk_1              6.38   208.6     1.69   # raccord faux : la Nakanaï supérieure passe 48 m au-dessus de A77
+  Nk_1           Nk_2            5.69   180.0     0.00
+  Nk_2           Nk_ka           6.23   204.0     0.00
+  Nk_ka          Nk_4            6.50   256.5    -0.13
+  Nk_4           Nk_5            5.16   258.7    -0.10
+  Nk_5           Nk_6            4.05   231.3    -0.08
+  Nk_6           Nk_7            7.82   194.0    -0.16
+  Nk_7           Nk_8           12.79   261.5    -0.26
+  Nk_8           Nk_9            8.22   247.4    -0.17
+  Nk_9           Nk_10           7.38   211.0    -0.15
+  Nk_10          Nk_11           8.22   202.6    -0.17
+  Nk_11          Nk_12          10.60   197.4    -0.22
+  Nk_12          Nk_13           5.44   234.5    -0.11
+  Nk_13          Nk_14           7.21   195.3    -0.15
+  Nk_14          Nk_15          11.40   183.2    -0.23
+  Nk_15          Nk_16           7.82   166.0    -0.16
+  Nk_16          Nk_17           9.88   140.2    -0.20
+  Nk_17          Nk_18          10.81   159.4    -0.22
+  Nk_18          Nk_19           7.16   135.0    -0.15
+  Nk_19          Nk_20           3.85   170.5    -0.08
+  Nk_20          Nk_21           6.96   270.0    -0.14
+  Nk_21          Nk_fin          6.55   308.2    -0.13
 endcenterline
 
 centerline
@@ -402,7 +405,7 @@ centerline
   Nk_ka          Bg_1              6.36    84.3     7.04
   Bg_1           Bg_2              8.00   108.4     8.87
   Bg_2           Bg_3              3.76   109.7     4.17
-  Bg_3           Bg_4              1.52    90.0    20.00
+  Bg_3           Bg_4           1.52 90.0     0.00
   Bg_4           Bg_5              5.83   167.5     0.33
   Bg_5           Bg_6              7.38   211.0     0.42
   Bg_6           Bg_ga             4.24   243.4     0.24

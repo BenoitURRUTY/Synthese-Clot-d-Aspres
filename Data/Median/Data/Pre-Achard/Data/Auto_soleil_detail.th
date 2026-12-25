@@ -1,0 +1,39 @@
+# Détail des longues visées pointées sous MapToDat, repris le 2026-12-25 sur l'axe de la galerie dessinée.
+# Les stations d'origine et le vecteur en plan entre elles sont inchangés ; le dénivelé est réparti au prorata
+# de la longueur entre les deux stations. Les visées remplacées sont en commentaire dans Auto_soleil.th.
+
+centerline
+  date 1989
+  units tape metres
+  data cylpolar from to tape compass depthchange
+  A1             A1-A2_1          19.41   20.6    -1.41
+  A1-A2_1        A1-A2_2          44.41   13.0    -3.23
+  A1-A2_2        A2                4.88   45.7    -0.36
+  A2             A2-A3_1           4.60  271.2    -1.56
+  A2-A3_1        A3               27.92  295.3    -9.44
+  A3             A3-A4_1          24.25  343.4    -1.43
+  A3-A4_1        A4                9.69    6.4    -0.57
+  A4             A4-A5_1          21.78   13.5    -1.49
+  A4-A5_1        A4-A5_2          15.33   22.5    -1.05
+  A4-A5_2        A5                6.86  358.1    -0.47
+  A5             A5-A6_1           5.48    8.9    -1.05
+  A5-A6_1        A5-A6_2           9.40  342.2    -1.80
+  A5-A6_2        A6               11.17  354.8    -2.14
+  A6             A6-A7_1           2.04    4.5    -0.21
+  A6-A7_1        A6-A7_2          27.23   46.2    -2.84
+  A6-A7_2        A7               18.64   39.0    -1.95
+  A6             A6-A6b_1          2.22    9.4     0.00
+  A6-A6b_1       A6-A6b_2         14.24   49.2     0.00
+  A6-A6b_2       A6-A6b_3          2.82    4.2     0.00
+  A6-A6b_3       A6b               2.07  311.3     0.00
+  A7             A7-A8_1          14.61  326.9    -2.29
+  A7-A8_1        A7-A8_2          24.49  313.9    -3.84
+  A7-A8_2        A8               18.31  323.4    -2.87
+  A10            A10-A11_1         3.10  317.9    -0.83
+  A10-A11_1      A10-A11_2         3.19    2.9    -0.86
+  A10-A11_2      A11               8.61   41.6    -2.31
+  A11            A11-A12_1        15.04   69.3     4.17
+  A11-A12_1      A12               6.60   52.6     1.83
+  A12            A12-A13_1         3.83    9.9     0.39
+  A12-A13_1      A13               6.09  349.7     0.61
+endcenterline

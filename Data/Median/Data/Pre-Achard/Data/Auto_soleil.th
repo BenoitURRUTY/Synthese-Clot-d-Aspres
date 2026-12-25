@@ -5,22 +5,29 @@ date 1989
 units tape feet
 data cylpolar from to tape compass depthchange left right up down 
 
-                  A1                   A2   222.95    17.36     0.00     0.00     0.00     0.00     0.00
-                  A2                   A3   105.53   291.98     0.00     0.00     0.00     0.00     0.00
-                  A3                   A4   109.52   349.89     0.00     0.00     0.00     0.00     0.00
-                  A4                   A5   142.83    14.28     0.00     0.00     0.00     0.00     0.00
-                  A5                   A6    84.21   353.21     0.00     0.00     0.00     0.00     0.00
-                  A6                   A7   155.50    41.75     0.00     0.00     0.00     0.00     0.00
-                  A6                   A6b  60.65    32          0.00     0.00     0.00     0.00     0.00
-                  A7                   A8   187.48   320.24     0.00     0.00     0.00     0.00     0.00
-                  A8                   A9    68.53   355.53     0.00     0.00     0.00     0.00     0.00
-                  A9                  A10    16.91    98.47     0.00     0.00     0.00     0.00     0.00
-                 A10                  A11    41.08    17.65     0.00     0.00     0.00     0.00     0.00
-                 A11                  A12    70.34    64.21     0.00     0.00     0.00     0.00     0.00
-                 A12                  A13    32.06   357.46     0.00     0.00     0.00     0.00     0.00
+# 2026-12-25 : dénivelés repris d'après coupe et plan de la jonction, Scialet 20 p. 46 et 48 ; cotes par rapport à l'entrée du Silence (1845 m) ; -272 et -297 imprimés.
+# Précision de lecture : quelques mètres. Anciennes visées en commentaire.
+# détaillée dans Auto_soleil_detail.th :                   A1                   A2   222.95    17.36     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : -5.0 m
+# détaillée dans Auto_soleil_detail.th :                   A2                   A3   105.53   291.98     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : -11.0 m
+# détaillée dans Auto_soleil_detail.th :                   A3                   A4   109.52   349.89     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : -2.0 m
+# détaillée dans Auto_soleil_detail.th :                   A4                   A5   142.83    14.28     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : -3.0 m
+# détaillée dans Auto_soleil_detail.th :                   A5                   A6    84.21   353.21     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : -5.0 m
+# détaillée dans Auto_soleil_detail.th :                   A6                   A7   155.50    41.75     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : -5.0 m
+# détaillée dans Auto_soleil_detail.th :                   A6                   A6b  60.65    32          0.00     0.00     0.00     0.00     0.00
+# détaillée dans Auto_soleil_detail.th :                   A7                   A8   187.48   320.24     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : -9.0 m
+# ancien : A8                   A9    68.53   355.53     0.00     0.00     0.00     0.00     0.00
+                  A8                   A9    68.53   355.53   -21.000     0.00     0.00     0.00     0.00
+# ancien : A9                  A10    16.91    98.47     0.00     0.00     0.00     0.00     0.00
+                  A9                  A10    16.91    98.47    -4.000     0.00     0.00     0.00     0.00
+# détaillée dans Auto_soleil_detail.th :                  A10                  A11    41.08    17.65     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : -4.0 m
+# détaillée dans Auto_soleil_detail.th :                  A11                  A12    70.34    64.21     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : 6.0 m
+# détaillée dans Auto_soleil_detail.th :                  A12                  A13    32.06   357.46     0.00     0.00     0.00     0.00     0.00   # dénivelé repris des coupes : 1.0 m
                  A13                  A14    17.22   251.94     0.00     0.00     0.00     0.00     0.00
-                 A14                  A15    29.15   342.23     0.00     0.00     0.00     0.00     0.00
-                 A15                  A16    71.97    24.54     0.00     0.00     0.00     0.00     0.00
+# ancien : A14                  A15    29.15   342.23     0.00     0.00     0.00     0.00     0.00
+                 A14                  A15    29.15   342.23    -3.000     0.00     0.00     0.00     0.00
+# ancien : A15                  A16    71.97    24.54     0.00     0.00     0.00     0.00     0.00
+                 A15                  A16    71.97    24.54    -4.000     0.00     0.00     0.00     0.00
 endcenterline
-input Autoroute_ancien_plan.th
+# input Autoroute_ancien_plan.th  # retiré le 2026-12-25 : doublon du réseau du 7e Art levé en 2000-2001
+input Auto_soleil_detail.th
 endsurvey

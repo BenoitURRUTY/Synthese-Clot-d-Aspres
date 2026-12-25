@@ -1,0 +1,13 @@
+# Détail des longues visées pointées sous MapToDat, repris le 2026-12-25 sur l'axe de la galerie dessinée.
+# Les stations d'origine et le vecteur en plan entre elles sont inchangés ; le dénivelé est réparti au prorata
+# de la longueur entre les deux stations. Les visées remplacées sont en commentaire dans Antre.th.
+
+centerline
+  date 1989
+  units tape metres
+  data cylpolar from to tape compass depthchange
+  A2             A2-A3_1           3.68   71.1    -3.74
+  A2-A3_1        A3                5.28   43.1    -5.37
+  A39            A39-A40_1         6.61  343.3   -16.56
+  A39-A40_1      A40               5.17  316.2   -12.94
+endcenterline
