@@ -1,5 +1,15 @@
 encoding  utf-8
 
+###############################################################################
+#  Synthèse du Clot d'Aspres : tous les exports dans ce seul fichier.
+#
+#      1-SOURCES   données et réglages communs (config.thc)
+#      2-LAYOUT    un layout par document (plan, coupe, atlas, fiabilité)
+#      3-EXPORTS   mettre ou enlever le « # » devant une ligne pour choisir
+#
+#  Chaque cavité et chaque secteur gardent leur propre .thconfig dans Data/.
+###############################################################################
+
 # 1-SOURCES 
 
 source synthese-tot.th
@@ -297,36 +307,224 @@ layout my_layout-coupe
       \newtoks\club \club={}
    endcode  
   
-endlayout  
+endlayout
+
+
+###############################################################################
+#  Atlas au 1/1000, planches de 15 x 20 cm (A4)
+###############################################################################
+
+layout atlas_1000
+   copy drawingconfig
+   copy headerl
+   copy langue-fr
+   copy for_print
+   language fr
+
+   doc-title "Réseau du Clot d'Aspres"
+   doc-author "Benoît Urruty"
+   map-comment "Villard de Lans, Vercors"
+
+   base-scale 1 300
+   scale 1 1000
+   scale-bar 100 m
+   grid bottom
+   grid-size 100 100 100 m
+
+   code metapost
+      fonts_setup(12,16,20,28,40)
+   endcode
+
+   color map-fg [100 100 80]
+   transparency on
+   opacity 70
+   # « surface bottom » pour mettre le MNT sous chaque planche (fichier bien plus lourd)
+   surface off
+
+   legend on
+   legend-width 30 cm
+   map-header 0 100 nw
+   map-header-bg on
+
+   # cadre de chaque planche, et ce qu'elle reprend des planches voisines
+   size 15 20 cm
+   overlap 1 cm
+
+   symbol-hide line survey
+   symbol-hide point cave-station
+endlayout
+
+
+###############################################################################
+#  Mise en page pour publication : quadrillage SANS coordonnées
+#  (les entrées deviendraient localisables)
+###############################################################################
+
+layout publication
+   copy drawingconfig
+   copy headerl
+   copy langue-fr
+   copy for_print
+   cs EPSG:2154
+   language fr
+   doc-title "Réseau du Clot d'Aspres"
+   doc-author "Benoît Urruty"
+   base-scale 1 300
+   color map-fg [100 100 80]
+   transparency on
+   opacity 80
+   layers on
+   surface off
+   # courants d’air : bleu en hiver, rouge en été (légende du plan du Candy de 2018)
+   symbol-color point air-draught:winter [5 50 85]
+   symbol-color point air-draught:summer [88 12 8]
+   symbol-hide line survey
+   symbol-hide point station
+   grid bottom
+   grid-coords off
+   statistics explo-length off
+   statistics topo-length on
+   legend on
+endlayout
+
+layout plan_2500
+   copy publication
+   scale 1 2500
+   grid-size 250 250 250 m
+   scale-bar 400 m
+   map-comment "Plan d'ensemble - Villard-de-Lans, Vercors"
+   map-header 0 -2 nw
+   legend-width 30 cm
+   legend-columns 3
+endlayout
+
+layout atlas_750
+   copy publication
+   scale 1 750
+   grid-size 50 50 50 m
+   scale-bar 50 m
+   # A4 : cadre de 17 x 22 cm, 1 cm repris des planches voisines
+   size 17 22 cm
+   overlap 1 cm
+   page-setup 21 29.7 19 27.7 1 1 cm
+   page-numbers on
+   title-pages on
+endlayout
+
+###############################################################################
+#  Plan coloré par fiabilité des données (figure 4)
+#
+#  Les classes MF-... sont définies dans synthese-maps.th : pour changer une
+#  cavité de classe, déplacer sa ligne là-bas. La couleur et le texte de la
+#  légende sont ici.
+###############################################################################
+
+lookup map -title "Fiabilité estimée des données"
+    MF-tres-elevee@synthese       [10 45 25]  "Très élevée — levé réalisé pour le projet, données brutes disponibles"
+    MF-elevee@synthese            [45 75 35]  "Élevée — fichier numérique d’origine recalculable"
+    MF-moyenne@synthese           [95 78 20]  "Moyenne — squelette reconstruit, ou fichier sans données brutes"
+    MF-moyenne-faible@synthese    [95 55 15]  "Moyenne à faible — reconstruction sur document publié"
+    # MF-faible@synthese            [85 20 15]  "Faible — incohérences géométriques avérées"
+    MF-raccord@synthese           [60 60 60]  "Raccordement entre cavités"
+    -                             [75 75 75]  "Non classé"
+endlookup
+
+layout fiabilite
+   copy drawingconfig
+   copy langue-fr
+
+   doc-title "Réseau du Clot d'Aspres"
+   doc-author "Benoît Urruty"
+   map-comment "<it>Fiabilité estimée des données topographiques<ss>"
+
+   cs EPSG:2154
+   base-scale 1 300
+   scale 1 1200
+   scale-bar 100 m
+
+   # le cœur du dispositif : la couleur de remplissage suit la map
+   # d'appartenance, et la légende des classes est discrète et non dégradée
+   color map-fg map
+   color-legend discrete
+
+   # « transparency off » fait saturer pdfTeX : le laisser sur on
+   transparency on
+   opacity 75
+
+   # le modèle de surface est lourd et concurrence les couleurs ;
+   # remettre « surface bottom » si le contexte topographique est voulu
+   surface off
+
+   # squelette masqué, comme dans le layout de la synthèse : l'afficher sur
+   # les 6 000 visées du réseau sature la mémoire de pdfTeX
+   symbol-hide line survey
+   # masquer textes et squelette : sans cela le PDF est six fois plus lourd
+   # et pdfTeX sature. La figure porte sur les classes, pas sur le détail.
+   symbol-hide group text
+   symbol-hide group cave-centerline
+
+   legend on
+   legend-width 25 cm
+   legend-columns 3
+   map-header 0 -7 nw
+
+   statistics explo-length off
+   statistics topo-length on
+   statistics copyright all
+
+   grid bottom
+   grid-size 100 100 100 m
+   grid-coords border
+
+   layers on
+
+   code tex-map
+      \edef\temp{\the\cavename}
+      \edef\nostring{}
+      \ifx\temp\nostring
+         \cavename={Clot d'Aspres}
+      \fi
+      \newtoks\club \club={}
+   endcode
+endlayout
 
 
 # 3-EXPORTS
 
+# Une seule sélection pour tout le fichier : Therion l'applique à tous les
+# exports, même à ceux écrits avant elle.
+select MP-Clot-Aspres@synthese
+
+
+# Fonds de dessin pour xtherion
 export map -fmt xvi -layout xviexport -o Data/Synthese-map.xvi
 export map -proj extended -layout xviexport -fmt xvi -o Data/Synthese-coupe.xvi
 export map -proj [elevation 6] -layout xviexport -o Data/Synthese-coupe_elevation.xvi 
 
-# Select maps
-select MP-Clot-Aspres@synthese
-#  select MC-Synthèse-coupe-tot@Synthese
-	 
-#export map -projection [elevation 6] -layout my_layout-coupe -o Outputs/Synthese-coupe_elevation.pdf 
-#export map -projection extended -layout my_layout-coupe -o Outputs/Synthese-coupe.pdf 
-export map -o Outputs/Synthese-plan.pdf -layout my_layout
- 
+# 3D, listes et base de données
 export model  -o Outputs/Synthese.lox
 export continuation-list -o Outputs/questions.html
 export cave-list -location on -o Outputs/Synthese.html  
+export cave-list -output Outputs/cave-list.csv
+export database -o Outputs/synthese.sql
 
 # Export des fichiers ESRI
 export map -proj plan -fmt esri -o Outputs/Synthese -layout my_layout
 export model -fmt esri -o Outputs/Synthese
 
-
 # Export des fichiers kml
 export map -proj plan -fmt kml -o Outputs/Synthese.kml -layout my_layout
 export model -fmt kml -o Outputs/Synthese-model.kml
 
-export cave-list -output Outputs/cave-list.csv
+# PDF, en dernier : ce sont les plus longs, et si l'un échoue Therion s'arrête
+export map -proj plan -layout my_layout -o Outputs/Synthese-plan.pdf
+export atlas -proj plan -layout atlas_1000 -o Outputs/Clot_d_aspres-atlas.pdf
+export map -proj plan -layout fiabilite -o Outputs/Figure4-fiabilite.pdf
 
-export database -o Outputs/synthese.sql
+# Pour publication, sans coordonnées
+#export map -proj plan -layout plan_2500 -o Outputs/Clot_d_Aspres-plan_2500.pdf
+#export atlas -proj plan -layout atlas_750 -o Outputs/Clot_d_Aspres-atlas_750.pdf
+
+# Coupes
+#export map -projection [elevation 6] -layout my_layout-coupe -o Outputs/Synthese-coupe_elevation.pdf 
+#export map -projection extended -layout my_layout-coupe -o Outputs/Synthese-coupe.pdf 

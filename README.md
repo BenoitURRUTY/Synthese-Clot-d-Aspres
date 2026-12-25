@@ -40,10 +40,9 @@ Une convention a été mise en place pour la gestion des points d\'interrogation
 
 ```
 Synthèse Clot d'Aspres/
-├── synthese.thconfig        # calcul et exports de toute la synthèse
+├── synthese.thconfig        # tous les exports de la synthèse : plan, atlas, fiabilité, 3D, SIG
 ├── synthese-tot.th          # survey principal : appelle les quatre secteurs
-├── synthese-maps.th         # map d'ensemble
-├── synthese_atlas, synthese_mise_en_page, synthese_vertical, fiabilite (.thconfig)
+├── synthese-maps.th         # map d'ensemble et classes de fiabilité
 ├── config.thc               # réglages communs (layouts, symboles)
 ├── Data/
 │   ├── Sup, Median, Inf, Fauge, Prospection
@@ -58,7 +57,7 @@ Synthèse Clot d'Aspres/
 ├── GIS/                     # projets QGIS, MNT, styles
 ├── Export_carto/            # boîte à outils : contrôles, plan, atlas, coupes (LANCER.bat)
 ├── Outputs/                 # fichiers générés
-└── Archive/                 # réseau amont numérisé, journal de la réorganisation
+└── Archive/                 # réseau amont numérisé, journal de la réorganisation, anciens .thconfig
 ```
 
 Dans `Data/`, un suffixe indique l'origine des visées :

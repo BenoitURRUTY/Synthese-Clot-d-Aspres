@@ -9,3 +9,66 @@ map MP-Clot-Aspres
     MP-Inferieur@inferieur
     MP-fauges@fauge
 endmap
+
+
+###############################################################################
+#  Classes de fiabilité des données (annexe 2 de l'article)
+#
+#  Elles servent seulement à colorer le plan Figure4-fiabilite.pdf : couleurs
+#  et légende sont dans synthese.thconfig (lookup). Une cavité nouvelle sort en
+#  gris « Non classé » tant qu'elle n'est pas ajoutée ici.
+###############################################################################
+
+map MF-tres-elevee -title "Très élevée"
+    MP-castor@Castor.inferieur
+    MP-FJSP08-plan-tot@FJSP08.inferieur
+    MP-PerteFauge-plan-tot@PerteFauge.fauge
+    MP-ScialetFauge1-plan-tot@ScialetFauge1.fauge
+endmap
+
+map MF-elevee -title "Élevée"
+    MP-Amadjide-plan-tot@Amadjide.inferieur
+    MP-Apocalypso-plan-tot@Apocalypso.inferieur
+    MP-Brise_de_Coeur-plan-tot@Brise_de_Coeur.inferieur
+    MP-CAF132@CAF-132.inferieur
+    MP-Scialet_Candy-plan-tot@Scialet_Candy.inferieur
+    MP-Femmes-Fortes-plan-tot@Femmes-Fortes.inferieur
+    MP-Grotte_du_Clot_d_Aspres-plan-tot@Grotte_du_Clot_Aspres.inferieur
+    MP-Scialet_de_la_Malleole-plan-tot@Scialet_de_la_Malleole.inferieur
+    MP-Soleil-Trompeur-plan-tot@Soleil-Trompeur.inferieur
+    MP-TQF-plan-tot@TQF.inferieur
+    MP-Grotte_du_Serpent-Terre-plan-tot@Grotte_du_Serpent-Terre.fauge
+    MP-P200@P200.superieur
+endmap
+
+map MF-moyenne -title "Moyenne"
+    allcave@2-Soeurs.superieur
+    MP-Principal-tot@Blizzard.blizzard.median
+    MP-RCP-tot@riviere_casse_pieds.blizzard.median
+    BM-plan@brumes-tot.median
+    MP-Achard-1@pre_achard-tot.median
+    MP-Silence@Silence.median
+    MP_nuits_blanches@nuits_blanches.inferieur
+    MP-Scialet_Jeunesse_d'Automne-plan-tot@Scialet_Jeunesse_Automne.inferieur
+    MP-Mistral-tot@Mistral.superieur
+    MP-Clos@Caverne_des_clos.superieur
+endmap
+
+map MF-moyenne-faible -title "Moyenne à faible"
+    MP-Antre-plan-tot@Antre.inferieur
+    MP-Bagnards@Bagnards.superieur
+    MP-Bourrasque-tot@Bourrasque.bourrasque.superieur
+    MP-collecteur_bourrasque-plan-tot@collecteur_bourrasque.bourrasque.superieur
+    MP-Nymphe-tot@Nymphe.superieur
+    MP-Oreade@Oreade.superieur
+endmap
+
+# 2026-12-25 : Jeunesse d'Automne passe en « Moyenne » : calculée sans l'entrée des Nuits Blanches, elle s'accorde à 8 m avec les Brumes Matinales
+# par le collecteur (0,33 %). L'écart de 85 m vient des Nuits Blanches. La classe « Faible » est vide.
+# map MF-faible -title "Faible"
+#     MP-Scialet_Jeunesse_d'Automne-plan-tot@Scialet_Jeunesse_Automne.inferieur
+# endmap
+
+map MF-raccord -title "Raccordement"
+    MP-Jonction
+endmap
