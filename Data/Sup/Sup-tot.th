@@ -8,10 +8,10 @@ survey superieur -title "Réseau Supérieur du Clot d'Aspres"
 input Data/2-Soeurs/2-Soeurs-tot.th #add maps
 input Data/Bagnards/Bagnards-tot.th #add maps
 input Data/Bourrasque/Bourrasque-tot.th
-input Data/Caverne_Clos/Caverne_des_clos_tot.th
+input Data/Caverne_Clos/Caverne_Clos-tot.th
 input Data/ID-cuve/ID-cuve-tot.th
 input Data/Mistral/Mistral-tot.th #add maps
-input Data/Nymphe_emue/Nymphe-tot.th
+input Data/Nymphe_emue/Nymphe_emue-tot.th
 input Data/Oreade/Oreade-tot.th #add maps
 input Data/P200/P200-tot.th #add maps
 
@@ -35,7 +35,7 @@ join SP-jonc2S-2@Nymphe SP-2S-2@2-Soeurs
 equate M8@Nymphe.Nymphe 70@Mistral.Mistral
 join SP-Nymphe-5@Nymphe SP-Mistral-3@Mistral
 
-input Sup-map.th
+input Sup-maps.th
 
 endsurvey
 

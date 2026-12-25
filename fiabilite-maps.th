@@ -11,7 +11,7 @@ encoding utf-8
 #  pas en Therion 6.2.0. C'est le bloc lookup de fiabilite.thconfig qui les
 #  attribue, et il fonctionne depuis la 5.4.4.
 #
-#  Il se place à côté de synthese.th et se charge depuis fiabilite.thconfig,
+#  Il se place à côté de synthese-tot.th et se charge depuis fiabilite.thconfig,
 #  d'où les chemins complets (…@Cavite.niveau.synthese).
 ###############################################################################
 

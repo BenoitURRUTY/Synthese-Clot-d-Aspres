@@ -4,9 +4,9 @@ survey Bagnards
 
 input "Data/Bagnards-plan.th2"
 
-input Data/test_bagnards.th 
+input Data/Bagnards.th 
 
-input Bagnards_maps.th
+input Bagnards-maps.th
 
 
 endsurvey

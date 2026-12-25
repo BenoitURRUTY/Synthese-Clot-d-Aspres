@@ -1,0 +1,44 @@
+encoding utf-8
+
+# Copyright (C) 2024 Xavier Robert <xavier.robert***@***ird.fr>
+# Ce travaille est sous la licence Creative Commons Attribution-ShareAlike-NonCommecial :
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+survey Grotte_du_Clot_Aspres -title "Grotte du Clot d'Aspres"
+	
+	input Data/Grotte_Clots_Aspres-01.th
+	input Data/Grotte_Clots_Aspres-02.th
+		equate  1.21@Grotte_du_Clot_d_Aspres-01 1.21@Grotte_du_Clot_d_Aspres-02
+	input Data/Grotte_Clots_Aspres-03.th
+		equate  1.2@Grotte_du_Clot_d_Aspres-01 1.2@Grotte_du_Clot_d_Aspres-03
+	input Data/Grotte_Clots_Aspres-04.th
+		equate  11.0@Grotte_du_Clot_d_Aspres-02 11.0@Grotte_du_Clot_d_Aspres-04
+	input Data/Grotte_Clots_Aspres-05.th
+		equate  1.53@Grotte_du_Clot_d_Aspres-01 1.53@Grotte_du_Clot_d_Aspres-05
+	
+	## Pour le plan
+	input Data/Grotte_Clots_Aspres-plan-01.th2
+	input Data/Grotte_Clots_Aspres-plan-02.th2
+		join SP-Grotte_du_Clot_d_Aspres-01	SP-Grotte_du_Clot_d_Aspres-02 #-count 4
+	input Data/Grotte_Clots_Aspres-plan-03.th2
+		join SP-Grotte_du_Clot_d_Aspres-01	SP-Grotte_du_Clot_d_Aspres-03 #-count 4
+	input Data/Grotte_Clots_Aspres-plan-04.th2
+		join SP-Grotte_du_Clot_d_Aspres-02	SP-Grotte_du_Clot_d_Aspres-04 #-count 4
+	input Data/Grotte_Clots_Aspres-plan-05.th2
+		join SP-Grotte_du_Clot_d_Aspres-01	SP-Grotte_du_Clot_d_Aspres-05 #-count 4
+	
+	## Pour la coupe développée
+	input Data/Grotte_Clots_Aspres-coupe-01.th2
+	input Data/Grotte_Clots_Aspres-coupe-02.th2
+		join SC-Grotte_du_Clot_d_Aspres-01	SC-Grotte_du_Clot_d_Aspres-02
+	input Data/Grotte_Clots_Aspres-coupe-03.th2
+		join SC-Grotte_du_Clot_d_Aspres-01	SC-Grotte_du_Clot_d_Aspres-03
+	input Data/Grotte_Clots_Aspres-coupe-04.th2
+		join SC-Grotte_du_Clot_d_Aspres-02	SC-Grotte_du_Clot_d_Aspres-04
+	input Data/Grotte_Clots_Aspres-coupe-05.th2
+		join SC-Grotte_du_Clot_d_Aspres-01	SC-Grotte_du_Clot_d_Aspres-05
+	
+	## Appel des maps
+	input Grotte_Clots_Aspres-maps.th
+	
+endsurvey

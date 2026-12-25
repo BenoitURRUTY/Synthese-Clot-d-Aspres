@@ -4,7 +4,7 @@ encoding  utf-8
 # Différences : titre du réseau, quadrillage SANS coordonnées (les entrées
 # deviendraient localisables), plan au 1/2500, atlas au 1/750 en A4.
 
-source synthese.th
+source synthese-tot.th
 input config.thc
 
 layout mep_commun

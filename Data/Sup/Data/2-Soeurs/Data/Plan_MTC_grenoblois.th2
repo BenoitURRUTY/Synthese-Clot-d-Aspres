@@ -1,8 +1,8 @@
 encoding  utf-8
 ##XTHERION## xth_me_area_adjust -128 -5189.94973 8708 726.05027
 ##XTHERION## xth_me_area_zoom_to 400
-##XTHERION## xth_me_image_insert {0 1 1.0} {0 {}} {../MapToDat/Capture d'écran 2024-12-20 090048.png} 0 {}
-##XTHERION## xth_me_image_insert {0 1 1.0} {598.05027 {}} {../MapToDat/Aspres 7.jpg} 0 {}
+##XTHERION## xth_me_image_insert {0 1 1.0} {0 {}} {../Archive/MapToDat/Capture d'écran 2024-12-20 090048.png} 0 {}
+##XTHERION## xth_me_image_insert {0 1 1.0} {598.05027 {}} {../Archive/MapToDat/Aspres 7.jpg} 0 {}
 
 
 

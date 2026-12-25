@@ -4,7 +4,7 @@ encoding utf-8
 survey Femmes-Fortes -title "Scialet des Femmes Fortes"
 
 	input Data/Femmes-Fortes.th
-	input Data/plan.th2
+	input Data/Femmes-Fortes-plan.th2
 	
 	input Femmes-Fortes-maps.th
 	

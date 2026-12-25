@@ -1,0 +1,80 @@
+# Réglages de la boîte à outils topo pour ce projet. Tout se corrige à la main.
+
+[projet]
+nom = "Réseau du Clot d'Aspres"
+principal = "synthese-tot.th"
+epsg = 2154                    # système de sortie (2154 = Lambert-93)
+mnt = "GIS/Data/MNT_Fauges.th"   # « surface » Therion, .asc ou .tif ; vide si aucun
+sortie = "Outputs/boite_topo"    # dossier des résultats
+therion = ""                    # chemin de therion.exe si non trouvé
+
+# Chaque ligne : chemin du survey = nom affiché. Une « cavité » doit avoir son entrée ;
+# les « equate » entre deux cavités sont traités comme des jonctions à contrôler.
+[cavites]
+"2-Soeurs.superieur" = "2 Soeurs"
+"Bagnards.superieur" = "Bagnards"
+"bourrasque.superieur" = "Bourrasque"
+"Caverne_des_clos.superieur" = "Caverne des Clos"
+"ID-cuve.superieur" = "ID-cuve"
+"Mistral.superieur" = "Mistral"
+"Nymphe.superieur" = "Nymphe Émue"
+"Oreade.superieur" = "Oréade"
+"P200.superieur" = "P200"
+"blizzard.median" = "Blizzard"
+"brumes-tot.median" = "Brumes Matinales"
+"Silence.median" = "Silence"
+"pre_achard-tot.median" = "Pré-Achard"
+"Amadjide.inferieur" = "Amadjide"
+"Apocalypso.inferieur" = "Apocalypso"
+"Brise_de_Coeur.inferieur" = "Brise de Cœur"
+"CAF-132.inferieur" = "Chambre Froide"
+"CAF-131.inferieur" = "CAF-131"
+"Scialet_Candy.inferieur" = "Candy"
+"Castor.inferieur" = "Grand Castor"
+"Femmes-Fortes.inferieur" = "Femmes Fortes"
+"Grotte_du_Clot_Aspres.inferieur" = "Grotte du Clot d’Aspres"
+"Scialet_Jeunesse_Automne.inferieur" = "Jeunesse d’Automne"
+"nuits_blanches.inferieur" = "Nuits Blanches"
+"Scialet_de_la_Malleole.inferieur" = "Malléole"
+"Soleil-Trompeur.inferieur" = "Soleil Trompeur"
+"TQF.inferieur" = "TQF"
+"FJSP08.inferieur" = "FJS-P08"
+"Antre.inferieur" = "Antre des Glaces"
+"Grotte_du_Serpent-Terre.fauge" = "Serpen-Terre"
+"PerteFauge.fauge" = "Perte de la Fauge"
+"ScialetFauge1.fauge" = "Scialet de la Fauge n°1"
+"Prospection" = "Prospection"
+
+# Groupes : couleurs du plan et sous-totaux du tableau (facultatif).
+[groupes]
+"Réseau supérieur" = ["2-Soeurs.superieur", "Bagnards.superieur", "bourrasque.superieur", "Caverne_des_clos.superieur", "ID-cuve.superieur", "Mistral.superieur", "Nymphe.superieur", "Oreade.superieur", "P200.superieur"]
+"Réseau médian" = ["blizzard.median", "brumes-tot.median", "Silence.median", "pre_achard-tot.median"]
+"Réseau inférieur" = ["Amadjide.inferieur", "Apocalypso.inferieur", "Brise_de_Coeur.inferieur", "CAF-132.inferieur", "CAF-131.inferieur", "Scialet_Candy.inferieur", "Castor.inferieur", "Femmes-Fortes.inferieur", "Grotte_du_Clot_Aspres.inferieur", "Scialet_Jeunesse_Automne.inferieur", "nuits_blanches.inferieur", "Scialet_de_la_Malleole.inferieur", "Soleil-Trompeur.inferieur", "TQF.inferieur", "FJSP08.inferieur", "Antre.inferieur"]
+"Vallon de la Fauge" = ["Grotte_du_Serpent-Terre.fauge", "PerteFauge.fauge", "ScialetFauge1.fauge"]
+
+[controle]
+boucle_pct = 2.0        # signaler une boucle au-delà de ce % ...
+boucle_m = 3.0          # ... et de cet écart en mètres
+entree_mnt = 8.0        # écart toléré entre l'altitude d'une entrée et le MNT (m)
+doublon_m = 3.0         # deux visées parallèles plus proches que ça : galerie comptée deux fois ?
+
+[carte]
+titre = "Réseau du Clot d’Aspres"
+sous_titre = "Villard-de-Lans, Vercors (Isère)"
+auteurs = """
+Topographie : Daniel Bruyère, Gilbert Bohec, Clément Garnier, Gilles Kirkor, Martin Gerbaux, Guy Masson, Jean Héraud, Cédric Astier David, Jean-Paul Héreil, Jean-François Gaucher, Didier Rigal, Jeffery Wade, Cédric Clary, Guy Lamure, Cyrile Arnaud, Alain Maurice, Océane Terral, Benoît Urruty, Pierre Metzger, Marie Hernequet, Pascal Collet, Éric Laroche-Joubert, Jean-Philippe Grandcolas, Timothée Chauviré, Claude Schaan, Barnabé Fourgous, Agnès Montaufier, Raphaël Charuel, Vianney Gadiolet, Benjamin Lamure, Sophie Brault, Denis Delamarre, Bertrand Lagadec, Bernard Vidal, Manu Tessanne, Vincent Franzy, Alain Marbach, Cécile Pacaud, Thierry Flon, Jean-Yves Bigot, Christian Kupiec, Kori Ditmeyer Moreau, Alexis Delanoë, Laurence Tanguille, Manu Pluchart, Hervé Vico, Gilles Palué, Cécile Souleau, Laurent Cadilhac, Joël Gailhard, Ludovic Nicoli, Baudouin Lismonde, Romain Joly, Jean-Florent Raymond, Fabien Darne, Olivier Venaut, Élise Dubouis, Yann Cairo, Annick Houdeau, Bertrand Houdeau, Jacques Beilin, Florian Quiec, Emmanuel Carrier, Tanguy Carrier, Denis Verstraète (1988 – 2025).
+Exploration : FJS, SGCAF, G.S. Vulcain, Clan des Tritons, S.C. Paris, G.S. Pont-de-Claix, Olivier Deschamps, Alex Faucheux, Pierre Garcin, Tristan Godet, Christian Hubert, Loïc Maurice, Sidonie Maurice (1936 – 2013).
+Dessin : Martin Gerbaux, Guy Lamure, Alexandre Pont, Jean-Florent Raymond, Clément Garnier. Synthèse : Benoît Urruty (GUCEM, Styx4D)."""
+note_plan = """Trois petites cavités de la Fauge, au nord du réseau, figurent dans l’atlas. Les jonctions des Nuits Blanches avec les Brumes Matinales et avec Jeunesse d’Automne sont franchies, mais présentent un écart topographique de 85 m : elles ne sont pas raccordées ici, et la descente des Nuits Blanches est à relever."""
+dossier_pdf = "Outputs"
+nom_fichiers = "Clot_d_Aspres"
+map_plan = "MP-Clot-Aspres@synthese"   # map Therion à exporter ; vide = toutes
+echelle_plan = 2500     # 0 = automatique
+bandes = 2              # réseau allongé nord-sud : découpé en 2 parties côte à côte
+plan_sans = ["fauge"]   # surveys écartés du plan (gardés dans l'atlas)
+echelle_atlas = 750
+police = "Inter"
+recalculer_planches = false   # true après l'ajout de galeries : les numéros de page changent
+# jonctions franchies mais non raccordées : [station, station, texte, [décalage est, nord du passage non levé]]
+ecarts = [["jonc@brumes_matinales", "0@jonction_nuits_blanches-brumes_matinales", "écart 85 m"],
+          ["1_143232@Scialet_Jeunesse_Automne", "352@reseau_classique", "écart 85 m", [11.5, 16.4]]]

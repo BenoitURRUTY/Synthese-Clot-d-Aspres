@@ -2,7 +2,7 @@
 survey Oreade
 
 input Data/Oreade_MTC.th
-input "Data/Oreade_plan.th2"
-input Oreade_maps.th
+input "Data/Oreade-plan.th2"
+input Oreade-maps.th
 
 endsurvey

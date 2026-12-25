@@ -1,0 +1,8 @@
+survey Caverne_des_clos
+
+input Data/Caverne_Clos.th
+input Data/Caverne_Clos-plan.th2
+
+input Caverne_Clos-maps.th
+
+endsurvey

@@ -31,7 +31,7 @@ encoding  utf-8
 
 
 
-source synthese.th
+source synthese-tot.th
 input config.thc 
 # source GIS/MNT_Fauges.th
 

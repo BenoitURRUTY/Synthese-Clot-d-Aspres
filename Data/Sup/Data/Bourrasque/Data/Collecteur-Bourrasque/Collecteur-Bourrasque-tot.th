@@ -1,0 +1,10 @@
+encoding  utf-8
+
+survey collecteur_bourrasque -title "Rivière du Ménisque"
+   input Data/collecteur_bourrasque.th
+   equate point_topo_B@toto1 b@toto2
+   equate 00@toto2 00@toto3
+   
+   input Data/Collecteur-Bourrasque-plan.th2
+	input Collecteur-Bourrasque-maps.th	
+endsurvey

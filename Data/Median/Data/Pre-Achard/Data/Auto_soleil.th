@@ -28,6 +28,6 @@ data cylpolar from to tape compass depthchange left right up down
 # ancien : A15                  A16    71.97    24.54     0.00     0.00     0.00     0.00     0.00
                  A15                  A16    71.97    24.54    -4.000     0.00     0.00     0.00     0.00
 endcenterline
-# input Autoroute_ancien_plan.th  # retiré le 2026-12-25 : doublon du réseau du 7e Art levé en 2000-2001
+# input ../Archive/Autoroute_ancien_plan.th  # retiré le 2026-12-25 : doublon du réseau du 7e Art levé en 2000-2001
 input Auto_soleil_detail.th
 endsurvey

@@ -10,7 +10,7 @@ input Data/vlad.th
 input Data/reseau_classique.th
 input Data/patayoyo.th
 input Data/jonction_nuits_blanches-brumes_matinales.th
-input nuits_blanches_maps.th
+input nuits_blanches-maps.th
 
 #input grosse_galerie.th2 #@grosse_galerie
 #input grosse_galerie2.th2 #@grosse_galerie

@@ -3,15 +3,15 @@ encoding utf-8
 survey Bourrasque -title "Bourrasque"
 
 
-# input Data/bourrasque.th2
+# input Archive/bourrasque.th2
 
 
 input Data/bourrasque_MTC.th
-input Data/bourrasque_MTD.th2
+input Data/Bourrasque-plan.th2
 
 
-# input Data/bourrasque.th
-input Bourrasque_maps.th
+# input Archive/bourrasque.th
+input Bourrasque-maps.th
 
 
 

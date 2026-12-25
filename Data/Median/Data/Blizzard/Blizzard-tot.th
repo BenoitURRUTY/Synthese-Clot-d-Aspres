@@ -6,7 +6,7 @@ survey blizzard -title "Scialet du Blizzard"
 # Le réseau Médian
 
 # Pour le Blizzard, il faut revoir l'architecture et intégrer les lignes ci-dessous dans Data/Median/Blizzard
-input Data/riviere_casse_pied/RCP-tot.th
+input Data/riviere_casse_pied/riviere_casse_pied-tot.th
 input Data/Principal/Principal-tot.th
 equate A51@Principal.Blizzard A0@riviere_casse_pieds.riviere_casse_pieds
 join SP-Principal-3@Blizzard   casse-pied_1@riviere_casse_pieds

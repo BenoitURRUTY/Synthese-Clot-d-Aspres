@@ -1,7 +1,7 @@
 encoding  utf-8
 
 # 1-SOURCES 
-source CAF-132_tot.th
+source CAF-132-tot.th
 
 # Add config file
 input ../../../../config.thc 

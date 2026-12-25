@@ -36,6 +36,38 @@ Une convention a été mise en place pour la gestion des points d\'interrogation
 >
 > -   le champ \"CA\" qui est rempli si présence de courant d\'air, avec éventuellement des remarques/commentaires.
 
+## Structure
+
+```
+Synthèse Clot d'Aspres/
+├── synthese.thconfig        # calcul et exports de toute la synthèse
+├── synthese-tot.th          # survey principal : appelle les quatre secteurs
+├── synthese-maps.th         # map d'ensemble
+├── synthese_atlas, synthese_mise_en_page, synthese_vertical, fiabilite (.thconfig)
+├── config.thc               # réglages communs (layouts, symboles)
+├── Data/
+│   ├── Sup, Median, Inf, Fauge, Prospection
+│   └── <secteur>/Data/<CAVITE>/
+│       ├── CAVITE.thconfig
+│       ├── CAVITE-tot.th    # survey de la cavité
+│       ├── CAVITE-maps.th
+│       ├── Data/            # visées (.th), dessins (CAVITE-plan.th2, CAVITE-coupe.th2), .xvi, fonds d'image utilisés
+│       ├── Outputs/         # fichiers générés
+│       └── Archive/         # anciennes topos, scans, MapToDat, fichiers écartés
+├── legendes/                # coordonnées des entrées
+├── GIS/                     # projets QGIS, MNT, styles
+├── Export_carto/            # boîte à outils : contrôles, plan, atlas, coupes (LANCER.bat)
+├── Outputs/                 # fichiers générés
+└── Archive/                 # réseau amont numérisé, journal de la réorganisation
+```
+
+Dans `Data/`, un suffixe indique l'origine des visées :
+
+> - `_MTC`, `_MTD` : saisies avec MapToDat
+> - `_detail` : longues visées redécoupées d'après la coupe ancienne
+> - `_ancien_plan` : galeries reprises sur un ancien plan (visées approximatives)
+> - `_dessin` : galeries reprises sur un dessin existant (visées approximatives)
+
 ## Licence
 
 - L'ensemble de ces données est publié sous la licence libre Creative Commons Attribution-ShareAlike-NonCommercial (Attribution, partage à l'identique et non commerciale) :

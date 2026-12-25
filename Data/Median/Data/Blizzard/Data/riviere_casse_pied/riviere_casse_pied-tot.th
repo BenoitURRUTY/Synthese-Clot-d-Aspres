@@ -1,0 +1,10 @@
+encoding  utf-8
+
+survey riviere_casse_pieds -title "riviere_casse_pieds"
+   input Data/riviere_casse_pied.th   
+
+   input Data/riviere_casse_pied-plan.th2
+	input riviere_casse_pied-maps.th
+	
+	
+endsurvey

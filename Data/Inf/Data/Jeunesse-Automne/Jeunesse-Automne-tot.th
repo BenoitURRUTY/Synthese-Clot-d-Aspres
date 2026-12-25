@@ -1,0 +1,32 @@
+encoding utf-8 
+
+survey Scialet_Jeunesse_Automne -title "Scialet_Jeunesse_d'Automne"
+
+	# Pour importer les diff�rentes donn�es de diff�rents fichiers topos :
+	input Data/Jeunesse-Automne.th
+
+#	centerline
+		##Rajout des longueurs explor�es, non topo, ou topos perdues
+#		station Ca.31@Scialet_Jeunesse_d'Automne "+78 m explor�s " continuation explored 78m
+			## Pour assembler plusieurs fichiers topos
+	#		equate  6@Scialet_Jeunesse_d'Automne  0@Scialet_Jeunesse_d'Automne2
+
+	#	endcenterline
+
+#	##########################################################################################
+#	## Pour importer les diff�rents fichiers de dessins en plan
+#	## Et Pour assembler plusieurs scraps entre eux, il faut utiliser la commande
+#	## join scrap1 scrap2 -count n (o� n = nombre de galerie � connecter, par d�faut n = 1). C'est tout simple !
+#	join scrap1 scrap2 #-count n
+
+## Pour le plan
+input Data/Jeunesse-Automne-plan.th2
+# input Data/cave.th2
+
+## Pour la coupe d�velopp�e
+# input Data/Scialet_Jeunesse_Automne-coupe.th2
+
+## Appel des maps
+input Jeunesse-Automne-maps.th
+
+endsurvey

@@ -6,3 +6,5 @@ matplotlib
 Pillow
 pycairo
 pypdf>=4
+pymupdf
+tomli; python_version < "3.11"

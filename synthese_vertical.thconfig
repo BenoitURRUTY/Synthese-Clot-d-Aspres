@@ -38,7 +38,7 @@ encoding  utf-8
 
 
 
-source synthese.th
+source synthese-tot.th
 select synthese -recursive off  
 #input synthese.th2
 
@@ -482,9 +482,9 @@ endlayout
 
 
 # Voici les lignes pour exporter le cheminement au format xvi
-export map -proj plan -fmt xvi -layout xviexport -o synthese_plan.xvi
-export map -proj extended -fmt xvi -layout xviexport -o synthese_coupe.xvi
+export map -proj plan -fmt xvi -layout xviexport -o Data/synthese_plan.xvi
+export map -proj extended -fmt xvi -layout xviexport -o Data/synthese_coupe.xvi
 ##############################################################################
 
-export map -proj plan -fmt pdf -layout normal -o synthese_plan_vertical.pdf
+export map -proj plan -fmt pdf -layout normal -o Outputs/synthese_plan_vertical.pdf
 #export map -proj extended -fmt pdf -layout xviexport -o synthese_coupe.pdf

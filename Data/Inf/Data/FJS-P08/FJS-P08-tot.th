@@ -1,0 +1,35 @@
+encoding utf-8 
+
+# Copyright (C) 2024 Xavier Robert <xavier.robert***@***ird.fr>
+# Ce travaille est sous la licence Creative Commons Attribution-ShareAlike-NonCommecial :
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+survey FJSP08 -title "FJS P08"
+
+	# Pour importer les diff�rentes donn�es de diff�rents fichiers topos :
+	input Data/FJS-P08.th
+
+#	centerline
+		##Rajout des longueurs explor�es, non topo, ou topos perdues
+#		station Ca.31@PerteFauge "+78 m explor�s " continuation explored 78m
+		## Pour assembler plusieurs fichiers topos
+#		equate  6@PerteFauge  0@PerteFauge2
+
+#	endcenterline)
+
+#	##########################################################################################
+#	## Pour importer les diff�rents fichiers de dessins en plan
+#	## Et Pour assembler plusieurs scraps entre eux, il faut utiliser la commande
+#	## join scrap1 scrap2 -count n (o� n = nombre de galerie � connecter, par d�faut n = 1). C'est tout simple !
+#	join scrap1 scrap2 #-count n
+
+# ## Pour le plan
+input Data/FJS-P08-plan.th2
+
+# ## Pour la coupe d�velopp�e
+# input Data/Coupe.th2
+
+# ## Appel des maps
+input FJS-P08-maps.th
+
+endsurvey

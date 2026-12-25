@@ -2,7 +2,7 @@ encoding  utf-8
 
 # 1-SOURCES 
 
-source Pre-Achard-tot.th
+source pre-achard-tot.th
 
 # Add entrances coordinates
 #input legendes/entrances_coordinates.th

@@ -1,0 +1,15 @@
+encoding  utf-8
+
+survey Nymphe -title "Nymphe Emue"
+
+
+
+   input Data/Nymphe_MTC.th 
+   input Data/Nymphe_emue-plan.th2
+   input Data/jonction.th2
+   input Nymphe_emue-maps.th
+
+   join SP-jonction-1 SP-Nymphe-2
+   join SP-jonction-2 SP-Nymphe-1
+   join ID1 ID2 
+endsurvey

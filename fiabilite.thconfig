@@ -3,7 +3,7 @@ encoding utf-8
 ###############################################################################
 #  Figure 4 — plan de synthèse coloré par fiabilité des données
 #
-#  Fichier autonome : il ne modifie ni synthese.th, ni synthese.thconfig,
+#  Fichier autonome : il ne modifie ni synthese-tot.th, ni synthese.thconfig,
 #  ni config.thc. Le placer à la racine du projet, à côté de synthese.thconfig,
 #  avec fiabilite-maps.th, puis lancer :
 #
@@ -12,7 +12,7 @@ encoding utf-8
 #  Produit Outputs/Figure4-fiabilite.pdf
 ###############################################################################
 
-source synthese.th
+source synthese-tot.th
 source fiabilite-maps.th
 
 input config.thc

@@ -2,7 +2,7 @@ encoding  utf-8
 
 # 1-SOURCES 
 
-source synthese.th
+source synthese-tot.th
 
 
 # Add config file
@@ -327,6 +327,6 @@ export model -fmt esri -o Outputs/Synthese
 export map -proj plan -fmt kml -o Outputs/Synthese.kml -layout my_layout
 export model -fmt kml -o Outputs/Synthese-model.kml
 
-export cave-list -output ../Output/cave-list.csv
+export cave-list -output Outputs/cave-list.csv
 
-export database -o synthese.sql
+export database -o Outputs/synthese.sql
