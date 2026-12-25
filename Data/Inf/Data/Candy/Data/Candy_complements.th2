@@ -201,11 +201,11 @@ point 718.0 1664.1 label -scale s -text "P25"
 point 1119.8 913.9 label -scale s -text "Grotte à Cédric"
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 722.1 1558.1 air-draught:winter -orientation 128.7 -scale l
+point 722.1 1558.1 air-draught:winter -orientation 128.7 -scale m
 
-point 1075.0 999.0 air-draught:winter -orientation 147.9 -scale l
+point 1075.0 999.0 air-draught:winter -orientation 147.9 -scale m
 
-point 1252.0 1413.9 air-draught:winter -orientation 177.9 -scale l
+point 1252.0 1413.9 air-draught:winter -orientation 177.9 -scale m
 
 point 763.8 1643.2 water-flow -orientation 301.8 -scale s
 
@@ -515,7 +515,7 @@ point 1445.2 1049.3 blocks
 point 1540.1 1116.6 label -scale s -text "bivouac"
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 1485.7 850.6 air-draught:winter -orientation 89.0 -scale l
+point 1485.7 850.6 air-draught:winter -orientation 89.0 -scale m
 
 endscrap
 
@@ -1239,7 +1239,7 @@ point 1079.3 1084.9 label -scale s -text "E8"
 point 1364.6 1638.7 label -scale s -text "<center>ancien siphon<br>imp."
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 1023.2 1133.1 air-draught:summer -orientation 155.9 -scale l
+point 1023.2 1133.1 air-draught:summer -orientation 155.9 -scale m
 
 line water-flow
   1020.3 1261.1
@@ -1390,7 +1390,7 @@ point 1464.5 1632.9 label -scale s -text "R6"
 point 1138.4 1356.0 label -scale s -text "R3"
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 1314.8 1504.8 air-draught:summer -orientation 204.1 -scale l
+point 1314.8 1504.8 air-draught:summer -orientation 204.1 -scale m
 
 endscrap
 

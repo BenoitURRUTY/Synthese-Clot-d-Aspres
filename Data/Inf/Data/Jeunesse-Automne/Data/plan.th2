@@ -793,7 +793,8 @@ point 4283.75 6454.75 continuation -attr Code Q -attr Cavite "Jeunesse d'automne
 
 point 4175.5 6638.0 continuation -attr Code E -attr Cavite "Jeunesse d'automne" -attr Reseau "Méandre aspirateur" -attr CA "" -text "Escalade"
 
-point 4120.0 6193.0 air-draught -orientation 18.7 -subtype summer
+# 2026-12-25 : sens corrigé d'après le plan de Clément Garnier (était 18.7, comme la flèche d'hiver)
+point 4120.0 6193.0 air-draught -orientation 193 -subtype summer
 
 point 4200.0 6241.0 air-draught -orientation 18.7 -subtype winter
 
@@ -975,10 +976,13 @@ point 2860.0 7224.5 label -text "Voûte mouillante temp."
 
 point 3174.5 7250.5 label -text "Galerie Pérette"
 
-line label -text "<center>jonction avec les Nuits Blanches (P25)<br>écart topographique non résolu" -scale xl
+line label -text "<center>jonction avec les Nuits Blanches<br>écart de 85 m, topographie à reprendre" -scale xl
   3874.0 7589.0
   4172.0 8077.0
 endline
+point 3560 7040 label -scale s -text "vers les Nuits Blanches<br>(E22, P25)"
+
+point 2700 7360 label -scale s -text "vers le bivouac<br>des Nuits Blanches"
 
 line arrow
   3580.5 7327.5
@@ -2122,6 +2126,9 @@ point 4024.25 5978.5 air-draught -orientation 44.7 -subtype winter
 
 point 2977.0 5704.5 air-draught -orientation 298.3 -subtype summer
 
+# 2026-12-25 : débit écrit sur le plan de Clément Garnier à côté de cette flèche
+point 2990.0 5668.0 label -text "1 m3/s" -scale xs
+
 point 2886.0 5747.5 air-draught -orientation 1.3 -subtype summer
 
 point 3134.0 5836.75 air-draught -orientation 242.3 -subtype summer
@@ -2537,7 +2544,7 @@ point 4057.0 5768.0 continuation
 
 point 4099.5 5671.0 label -text "P13"
 
-point 4246.0 5730.0 air-draught -orientation 98.4 -subtype undefined
+point 4246.0 5730.0 air-draught -orientation 98.4 -subtype summer
 
 
 line pit

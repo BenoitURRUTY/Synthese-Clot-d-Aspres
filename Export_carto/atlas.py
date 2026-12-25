@@ -23,7 +23,7 @@ for i in SC:
         for r in SC[i]["rings"]: smp(r)
 for a_,b_,_ in NUL: smp([a_,b_])
 Q=np.array(Q);Q=Q[~np.any([np.hypot(Q[:,0]-x,Q[:,1]-y)<60 for _,x,y in PET],axis=0)];Q=np.unique(np.round(Q/3),axis=0)*3
-MG=4;iw,ih=tw-2*MG,th-2*MG
+MG=3;iw,ih=tw-2*MG,th-2*MG
 def ins(t,Q=Q): return (Q[:,0]>=t[0]+MG-.1)&(Q[:,0]<=t[0]+tw-MG+.1)&(Q[:,1]>=t[1]+MG-.1)&(Q[:,1]<=t[1]+th-MG+.1)
 import os,json
 PL=os.path.join(ICI,"planches.json")
@@ -35,7 +35,7 @@ else:
     X=np.arange(Q[:,0].min()-tw+20,Q[:,0].max(),13);Y=np.arange(Q[:,1].min()-th+20,Q[:,1].max(),13);C_=[];rows=[];cols=[]
     for x in X:
         for y in Y:
-            k=np.nonzero((q8[:,0]>=x+MG+5)&(q8[:,0]<=x+tw-MG-5)&(q8[:,1]>=y+MG+5)&(q8[:,1]<=y+th-MG-5))[0]
+            k=np.nonzero((q8[:,0]>=x+9)&(q8[:,0]<=x+tw-9)&(q8[:,1]>=y+9)&(q8[:,1]<=y+th-9))[0]
             if len(k)>6: rows+=list(k);cols+=[len(C_)]*len(k);C_.append((x,y,len(k)))
     print("candidats",len(C_),"points",len(q8));A=csr_matrix((np.ones(len(rows)),(rows,cols)),shape=(len(q8),len(C_)))
     c1=1-1e-4*np.array([z[2] for z in C_])/50
@@ -48,6 +48,43 @@ else:
         if len(own): 
             al=Q[ins(t)];nx=(al[:,0].min()+al[:,0].max()-tw)/2;ny=(al[:,1].min()+al[:,1].max()-th)/2;u=[nx,ny]
             if (ins(u)|~(ins(t)&(cnt==1))).all(): cnt+=ins(u).astype(int)-ins(t).astype(int);t[0],t[1]=u
+    # planches devenues inutiles : retirées tant que tout reste couvert, puis nouveau recentrage
+    def commun(a,b,Ia,Ib): return (Ia&Ib).sum()/max(1,min(Ia.sum(),Ib.sum()))
+    while True:
+        I=[ins(t) for t in T];cnt=np.sum(I,axis=0)
+        k=[(i.sum(),n) for n,i in enumerate(I) if not (i&(cnt==1)).any()]
+        if not k: break
+        T.pop(min(k)[1])
+    # deux planches voisines dont le contenu propre tient dans une seule : une seule suffit
+    encore=True
+    while encore:
+        encore=False;I=[ins(t) for t in T];cnt=np.sum(I,axis=0)
+        for a in sorted(range(len(T)),key=lambda n:(I[n]&(cnt==1)).sum()):
+            for b in range(len(T)):
+                if a==b or abs(T[a][0]-T[b][0])>tw or abs(T[a][1]-T[b][1])>th: continue
+                p=Q[(I[a]|I[b])&(cnt-I[a].astype(int)-I[b].astype(int)==0)];lo,hi=p.min(0),p.max(0)
+                if hi[0]-lo[0]<=iw and hi[1]-lo[1]<=ih:
+                    T=[t for n,t in enumerate(T) if n not in(a,b)]+[[(lo[0]+hi[0]-tw)/2,(lo[1]+hi[1]-th)/2]];encore=True;break
+            if encore: break
+    # deux planches presque semblables : on cherche une seule position qui les remplace, sinon on les écarte l'une de l'autre
+    refus=set()
+    while True:
+        I=[ins(t) for t in T];cnt=np.sum(I,axis=0);k=sorted(((commun(T[a],T[b],I[a],I[b]),a,b) for a in range(len(T)) for b in range(a) if (round(T[a][0]),round(T[a][1]),round(T[b][0]),round(T[b][1])) not in refus),reverse=True)
+        if not k or k[0][0]<.45: break
+        _,a,b=k[0];reste=~np.any([I[n] for n in range(len(T)) if n not in(a,b)],axis=0);bes=Q[(I[a]|I[b])&reste];lo,hi=bes.min(0),bes.max(0)
+        if hi[0]-lo[0]<=iw and hi[1]-lo[1]<=ih:
+            u=[(lo[0]+hi[0]-tw)/2,(lo[1]+hi[1]-th)/2];T=[t for n,t in enumerate(T) if n not in(a,b)]+[u];continue
+        # b garde sa place ; a est recentrée sur ce qu'elle est seule à montrer, en s'éloignant de b
+        refus.add((round(T[a][0]),round(T[a][1]),round(T[b][0]),round(T[b][1])))
+        for a,b in((a,b),(b,a)):
+            seul=Q[I[a]&(cnt==1)];lo,hi=seul.min(0),seul.max(0);best=None
+            for x in np.linspace(hi[0]-tw+MG,lo[0]-MG,15):
+                for y in np.linspace(hi[1]-th+MG,lo[1]-MG,15):
+                    J=ins([x,y]);m=max(commun(None,None,J,I[n]) for n in range(len(T)) if n!=a)-.0002*J.sum()/10
+                    if (best is None or m<best[0]) and J[I[a]&(cnt==1)].all(): best=(m,[x,y])
+            if best and best[0]<_-.08: T[a]=best[1];break
+    I=[ins(t) for t in T]
+    print("doublons restants",[(a,b) for a in range(len(T)) for b in range(a) if commun(None,None,I[a],I[b])>.6])
     json.dump([[float(x) for x in t] for t in T],open(PL,"w"))
 def covered(T): return np.any([ins(t) for t in T],axis=0)
 T.sort(key=lambda t:(-round((t[1])/(th*.55)),t[0]))
@@ -117,7 +154,7 @@ if __name__=="__main__":
     # 3 légende et auteurs
     text(c,"Légende",12*MM,20*MM,20,b=True);legend(c,14*MM,30*MM,92,2,6.7,9.5)
     text(c,"Développement et profondeur",12*MM,120*MM,14,b=True);table(c,12*MM,129*MM,120*MM,9)
-    para(c,"Échelle des planches : 1/"+str(DEN)+". Quadrillage de 50 m, nord Lambert-93 en haut. Deux planches voisines se recouvrent sur 8 m ; les flèches en marge renvoient à la page suivante. Les coordonnées ne sont pas imprimées.",140*MM,129*MM,58*MM,8.5)
+    para(c,"Échelle des planches : 1/"+str(DEN)+". Quadrillage de 50 m, nord Lambert-93 en haut. Deux planches voisines se recouvrent de quelques mètres ; les flèches en marge renvoient à la page suivante. Les coordonnées ne sont pas imprimées.",140*MM,129*MM,58*MM,8.5)
     text(c,"Auteurs",12*MM,232*MM,14,b=True);para(c,AUT,12*MM,240*MM,186*MM,7.6);c.show_page()
     IP=[]
     pages=[]
@@ -145,16 +182,22 @@ if __name__=="__main__":
         for p in PT:
             if p["t"] in("continuation","entrance","air-draught","water-flow","narrow-end","dig","breakdown-choke") and B.contains(Point(p["p"])): X,Y=v.P(*p["p"]);ob.append((X-4,Y-4,X+4,Y+4))
         p,l=labels(v,LAB,1.0,20,ob,None,.6,.9,.035);lost+=[(n+P0,x["t"].replace("\n"," ")) for x in l]
+        ecarts(v)
         c.set_source_rgb(*INK);c.set_line_width(.3*MM);c.rectangle(OX*MM,OY*MM,W*MM,H*MM);c.stroke()
         # renvois
-        cx,cy=t[0]+tw/2,t[1]+th/2
+        cx,cy=t[0]+tw/2,t[1]+th/2;PRIS=collections.defaultdict(list)
+        def libre(cote,x,pas,lo,hi):
+            for k in range(40):
+                for z in (x+k*3,x-k*3):
+                    if lo<=z<=hi and all(abs(z-q_)>=pas for q_ in PRIS[cote]): PRIS[cote].append(z);return z
+            return x
         for m_,u in enumerate(T):
             if m_==n: continue
             du=u[0]-t[0];dv=u[1]-t[1];I=B.intersection(box(u[0],u[1],u[0]+tw,u[1]+th)).intersection(U)
             if I.is_empty: continue
             q=I.centroid
-            if abs(dv)>abs(du)*.6 and abs(dv)>20: X=min(max(v.P(q.x,0)[0],(OX+6)*MM),(OX+W-6)*MM);Y=(OY-1.6)*MM if dv>0 else (OY+H+4)*MM;tx=("▲ " if dv>0 else "▼ ")+"p. %d"%(m_+P0);text(c,tx,X,Y,7.5,RED,b=True,ha="c");LK.append((n+P0,X-14,Y-8,X+14,Y+3,m_+P0))
-            elif abs(du)>20: Y=min(max(v.P(0,q.y)[1],(OY+6)*MM),(OY+H-6)*MM);X=(OX+W+4.2)*MM if du>0 else (OX-2)*MM;text(c,"p. %d"%(m_+P0),X,Y,7.5,RED,b=True,ha="c",a=math.pi/2);LK.append((n+P0,X-8,Y-14,X+3,Y+14,m_+P0))
+            if abs(dv)>abs(du)*.6 and abs(dv)>20: X=min(max(v.P(q.x,0)[0],(OX+6)*MM),(OX+W-6)*MM);X=libre('h' if dv>0 else 'b',X,34,(OX+6)*MM,(OX+W-6)*MM);Y=(OY-1.6)*MM if dv>0 else (OY+H+4)*MM;tx=("▲ " if dv>0 else "▼ ")+"p. %d"%(m_+P0);text(c,tx,X,Y,7.5,RED,b=True,ha="c");LK.append((n+P0,X-14,Y-8,X+14,Y+3,m_+P0))
+            elif abs(du)>20: Y=min(max(v.P(0,q.y)[1],(OY+6)*MM),(OY+H-6)*MM);Y=libre('d' if du>0 else 'g',Y,26,(OY+6)*MM,(OY+H-6)*MM);X=(OX+W+4.2)*MM if du>0 else (OX-2)*MM;text(c,"p. %d"%(m_+P0),X,Y,7.5,RED,b=True,ha="c",a=math.pi/2);LK.append((n+P0,X-8,Y-14,X+3,Y+14,m_+P0))
         bar(c,(OX+2)*MM,(PH-32)*MM,DEN,50,5,7);text(c,"1/%d"%DEN,(OX+72)*MM,(PH-30.6)*MM,9,b=True);north(c,(OX+98)*MM,(PH-25)*MM,1.0)
         text(c,"Réseau du Clot d’Aspres – atlas 2026 – GUCEM, Styx4D",(OX+2)*MM,(PH-14)*MM,7,GR)
         # situation : bandeau vertical réduit

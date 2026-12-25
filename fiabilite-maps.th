@@ -48,6 +48,7 @@ map MF-moyenne -title "Moyenne"
     MP-Achard-1@pre_achard-tot.median.synthese
     MP-Silence@Silence.median.synthese
     MP_nuits_blanches@nuits_blanches.inferieur.synthese
+    MP-Scialet_Jeunesse_d'Automne-plan-tot@Scialet_Jeunesse_Automne.inferieur.synthese
     MP-Mistral-tot@Mistral.superieur.synthese
     MP-Clos@Caverne_des_clos.superieur.synthese
 endmap
@@ -63,9 +64,11 @@ map MF-moyenne-faible -title "Moyenne à faible"
 endmap
 
 
-map MF-faible -title "Faible"
-    MP-Scialet_Jeunesse_d'Automne-plan-tot@Scialet_Jeunesse_Automne.inferieur.synthese
-endmap
+# 2026-12-25 : Jeunesse d'Automne passe en « Moyenne » : calculée sans l'entrée des Nuits Blanches, elle s'accorde à 8 m avec les Brumes Matinales
+# par le collecteur (0,33 %). L'écart de 85 m vient des Nuits Blanches. La classe « Faible » est vide.
+# map MF-faible -title "Faible"
+#     MP-Scialet_Jeunesse_d'Automne-plan-tot@Scialet_Jeunesse_Automne.inferieur.synthese
+# endmap
 
 
 map MF-raccord -title "Raccordement"
@@ -83,6 +86,6 @@ map MF-fiabilite -title "Fiabilité estimée des données"
     MF-elevee
     MF-moyenne
     MF-moyenne-faible
-    MF-faible
+    # MF-faible
     MF-raccord
 endmap

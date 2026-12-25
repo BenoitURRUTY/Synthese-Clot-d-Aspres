@@ -531,11 +531,11 @@ point 4489.7 -4757.4 label -text "-541" -scale s -align r
 point 4767.4 -4752.7 label -text "-543" -scale s -align r
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 4258.3 -4513.7 air-draught:summer -orientation 27.9 -scale s
+point 4258.3 -4513.7 air-draught:summer -orientation 27.9 -scale xs
 
-point 4508.3 -4695.1 air-draught:summer -orientation 207.4 -scale l
+point 4508.3 -4695.1 air-draught:summer -orientation 207.4 -scale m
 
-point 4438.6 -4462.7 air-draught:summer -orientation 311.6 -scale l
+point 4438.6 -4462.7 air-draught:summer -orientation 311.6 -scale m
 
 point 4795.1 -4812.9 water-flow -orientation 332.8 -scale s
 
@@ -594,7 +594,7 @@ point 4770.5 -3981.5 label -text "Puits"
 
 point 4602.0 -4480.75 label -text "E30"
 
-point 4687.25 -4245.25 air-draught -orientation 192.9 -subtype winter
+point 4687.25 -4245.25 air-draught -orientation 192.9 -subtype winter -scale s
 
 point 4564.75 -4391.5 continuation
 
@@ -887,7 +887,7 @@ point 4640.7 -4458.8 label -text "-294" -scale s -align r
 point 4690.3 -3174.6 label -text "-341" -scale s -align r
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 4710.6 -3471.3 air-draught:winter -orientation 91.0 -scale s
+point 4710.6 -3471.3 air-draught:winter -orientation 91.0 -scale xs
 
 point 4652.3 -4410.9 water-flow -orientation 332.8 -scale s
 
@@ -1251,7 +1251,7 @@ point 3996.5 -2457.0 label -text "R8"
 
 point 4007.5 -2511.5 label -text "Trémie"
 
-point 3944.5 -2740.0 air-draught -subtype winter
+point 3944.5 -2740.0 air-draught -orientation 139.7 -subtype winter -scale m
 
 line slope
   3974.5 -2746.0
@@ -1492,15 +1492,15 @@ point 3706.5 -2487.3 label -text "-387" -scale s -align r
 point 4130.6 -2796.2 label -text "-367" -scale s -align r
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 3626.0 -2659.7 air-draught:summer -orientation 81.4 -scale s
+point 3626.0 -2659.7 air-draught:summer -orientation 81.4 -scale xs
 
-point 3705.0 -2241.9 air-draught:summer -orientation 22.2 -scale m
+point 3705.0 -2241.9 air-draught:summer -orientation 22.2 -scale s
 
-point 3704.6 -1941.0 air-draught:winter -orientation 183.6 -scale l
+point 3704.6 -1941.0 air-draught:winter -orientation 183.6 -scale m
 
-point 4267.7 -3120.7 air-draught:winter -orientation 126.7 -scale l
+point 4267.7 -3120.7 air-draught:winter -orientation 126.7 -scale m
 
-point 3555.0 -2309.9 air-draught:winter -orientation 183.6 -scale l
+point 3555.0 -2309.9 air-draught:winter -orientation 183.6 -scale m
 
 point 3798.5 -1989.5 water-flow -orientation 340.8 -scale s
 
@@ -2858,19 +2858,19 @@ point 3322.8 -4037.0 label -text "-469" -scale s -align r
 point 3370.5 -3187.0 label -text "-502" -scale s -align r
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 3131.8 -3994.3 air-draught:summer -orientation 330.6 -scale l
+point 3131.8 -3994.3 air-draught:summer -orientation 330.6 -scale m
 
-point 2891.7 -3037.6 air-draught:summer -orientation 356.1 -scale l
+point 2891.7 -3037.6 air-draught:summer -orientation 356.1 -scale m
 
-point 3030.6 -3212.3 air-draught:summer -orientation 267.7 -scale l
+point 3030.6 -3212.3 air-draught:summer -orientation 267.7 -scale m
 
-point 3151.6 -3261.2 air-draught:summer -orientation 329.9 -scale l
+point 3151.6 -3261.2 air-draught:summer -orientation 329.9 -scale m
 
-point 3100.9 -3468.9 air-draught:summer -orientation 348.8 -scale l
+point 3100.9 -3468.9 air-draught:summer -orientation 348.8 -scale m
 
-point 3332.6 -3751.6 air-draught:summer -orientation 136.3 -scale l
+point 3332.6 -3751.6 air-draught:summer -orientation 136.3 -scale m
 
-point 3059.2 -3969.6 air-draught:summer -orientation 221.0 -scale l
+point 3059.2 -3969.6 air-draught:summer -orientation 221.0 -scale m
 
 point 3038.6 -3223.5 water-flow -orientation 167.3 -scale s
 
@@ -3158,7 +3158,7 @@ point 2857.4 -3350.1 label -text "Galerie du Mayflower" -scale m
 point 2663.2 -3329.1 label -text "-533" -scale s -align r
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 2796.4 -3237.3 air-draught:summer -orientation 61.3 -scale l
+point 2796.4 -3237.3 air-draught:summer -orientation 61.3 -scale m
 
 endscrap
 
@@ -3469,7 +3469,7 @@ point 1650.4 -5990.3 label -text "E8" -scale s
 point 1571.5 -5895.4 label -text "-365" -scale s -align r
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 1619.9 -6017.0 air-draught:summer -orientation 253.1 -scale l
+point 1619.9 -6017.0 air-draught:summer -orientation 253.1 -scale m
 
 point 1487.3 -6337.9 water-flow -orientation 191.1 -scale s
 
@@ -3807,7 +3807,7 @@ point 3660.2 -4277.8 label -text "-473" -scale s -align r
 point 3181.6 -4384.4 label -text "-455" -scale s -align r
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 3471.1 -4258.2 air-draught:summer -orientation 255.2 -scale s
+point 3471.1 -4258.2 air-draught:summer -orientation 255.2 -scale xs
 
 point 4468.8 -4588.4 water-flow -orientation 355.4 -scale s
 
@@ -4268,17 +4268,17 @@ point 2994.7 -2797.2 label -text "-382" -scale s -align r
 point 2930.0 -2987.8 label -text "-403" -scale s -align r
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 2955.1 -4757.8 air-draught:summer -orientation 330.6 -scale l
+point 2955.1 -4757.8 air-draught:summer -orientation 330.6 -scale m
 
-point 3055.3 -4375.3 air-draught:summer -orientation 32.9 -scale l
+point 3055.3 -4375.3 air-draught:summer -orientation 32.9 -scale m
 
-point 2985.5 -3007.7 air-draught:summer -orientation 118.1 -scale l
+point 2985.5 -3007.7 air-draught:summer -orientation 118.1 -scale m
 
-point 3011.7 -2644.5 air-draught:summer -orientation 329.9 -scale l
+point 3011.7 -2644.5 air-draught:summer -orientation 329.9 -scale m
 
-point 3205.9 -2548.9 air-draught:winter -orientation 208.4 -scale l
+point 3205.9 -2548.9 air-draught:winter -orientation 208.4 -scale m
 
-point 2812.6 -4356.4 air-draught:winter -orientation 225.0 -scale l
+point 2812.6 -4356.4 air-draught:winter -orientation 225.0 -scale m
 
 point 3000.7 -3473.6 water-flow -orientation 80.5 -scale s
 
@@ -4939,9 +4939,9 @@ line label -scale xl -text "Galerie Nino Ferrer"
 endline
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 2381.9 -5312.7 air-draught:summer -orientation 9.8 -scale l
+point 2381.9 -5312.7 air-draught:summer -orientation 9.8 -scale m
 
-point 2472.0 -4930.4 air-draught:summer -orientation 61.7 -scale l
+point 2472.0 -4930.4 air-draught:summer -orientation 61.7 -scale m
 
 point 2434.2 -6467.7 water-flow -orientation 33.0 -scale s
 
@@ -5549,9 +5549,12 @@ point 3031.1 -2224.9 label -text "-356" -scale s -align r
 point 3347.6 -1238.4 label -text "-354" -scale s -align r
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 3245.6 -1924.7 air-draught:summer -orientation 22.1 -scale l
+point 3245.6 -1924.7 air-draught:summer -orientation 22.1 -scale m
 
-point 2955.9 -2334.7 air-draught:winter -orientation 208.4 -scale l
+# 2026-12-25 : flèche oubliée du plan de 2018
+point 3320.0 -1545.0 air-draught:summer -orientation 0 -scale m
+
+point 2955.9 -2334.7 air-draught:winter -orientation 208.4 -scale m
 
 point 2986.1 -2336.6 water-flow -orientation 72.6 -scale s
 
@@ -5746,7 +5749,7 @@ line wall
 endline
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 3284.0 -1270.5 air-draught:summer -orientation 31.7 -scale l
+point 3284.0 -1270.5 air-draught:summer -orientation 31.7 -scale m
 
 point 3259.9 -1259.5 water-flow -orientation 31.5 -scale s
 
@@ -6267,7 +6270,8 @@ point 3813.1100000000006 -1436.8200000000015 station -name 116_22
 
 point 3762.0 -1401.0 station -name 116_21
 
-point 3808.25 -1496.75 air-draught -orientation 119.7
+# 2026-12-25 : doublon de la flèche d'hiver placée au même endroit, 126.8° sur le plan de 2018
+# point 3808.25 -1496.75 air-draught -orientation 119.7
 
 point 3767.03 -1430.1800000000017 station -name 116_20
 
@@ -6298,11 +6302,11 @@ point 4046.8 -1496.6 label -text "Puits des Funambules" -scale m
 point 3880.4 -1486.6 label -text "-371" -scale s -align r
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 3756.0 -1501.1 air-draught:winter -orientation 209.9 -scale m
+point 3756.0 -1501.1 air-draught:winter -orientation 209.9 -scale s
 
-point 3590.7 -1537.9 air-draught:winter -orientation 100.6 -scale m
+point 3590.7 -1537.9 air-draught:winter -orientation 100.6 -scale s
 
-point 3803.7 -1495.3 air-draught:winter -orientation 126.8 -scale m
+point 3803.7 -1495.3 air-draught:winter -orientation 126.8 -scale s
 
 point 3746.9 -1716.3 water-flow -orientation 340.8 -scale s
 
@@ -6604,9 +6608,9 @@ point 2906.6 -5270.8 label -text "-435" -scale s -align r
 point 2465.9 -5291.1 label -text "-396" -scale s -align r
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 2681.1 -5226.0 air-draught:summer -orientation 258.5 -scale l
+point 2681.1 -5226.0 air-draught:summer -orientation 258.5 -scale m
 
-point 2507.4 -5072.9 air-draught:winter -orientation 281.9 -scale s
+point 2507.4 -5072.9 air-draught:winter -orientation 281.9 -scale xs
 
 endscrap
 

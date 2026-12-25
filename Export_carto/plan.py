@@ -45,7 +45,7 @@ def table(c,X,Y,w,s=8.5):
         y+=s*.7
     return y
 def legend(c,X,Y,cw,cols=3,rh=6.4,s=8):
-    I=[("wall","paroi topographiée"),("wd","paroi présumée ou non levée"),("nul","cheminement sans parois dessinées"),("pit","ressaut, puits"),("chimney","cheminée"),("slope","pente"),("contour","ligne de forme"),("wf","rivière"),("water","eau libre"),("sump","siphon"),("entrance","entrée"),("continuation","suite possible"),("air-hiv","courant d’air en hiver"),("air-ete","courant d’air en été"),("plus","départ à escalader"),("moins","départ à descendre"),("water-flow","écoulement"),("narrow-end","étroiture"),("breakdown-choke","trémie, bouchon"),("dig","désobstruction"),("blocks","blocs"),("pebbles","cailloutis"),("cote","cote depuis l’entrée"),("pp","P20, R5, E8 : puits, ressaut, escalade")]
+    I=[("wall","paroi topographiée"),("wd","paroi présumée ou non levée"),("nul","cheminement sans parois dessinées"),("pit","ressaut, puits"),("chimney","cheminée"),("slope","pente"),("contour","ligne de forme"),("wf","rivière"),("water","eau libre"),("sump","siphon"),("entrance","entrée"),("continuation","suite possible"),("air-hiv","courant d’air en hiver"),("air-ete","courant d’air en été"),("air-inc","courant d’air, saison non notée"),("air-int","intensité : plus il y a de barbules (1 à 5), plus il est fort"),("plus","départ à escalader"),("moins","départ à descendre"),("water-flow","écoulement"),("narrow-end","étroiture"),("breakdown-choke","trémie, bouchon"),("dig","désobstruction"),("blocks","blocs"),("pebbles","cailloutis"),("cote","cote depuis l’entrée"),("pp","P20, R5, E8 : puits, ressaut, escalade")]
     n=math.ceil(len(I)/cols)
     for i,(t,tx) in enumerate(I):
         x=X+(i//n)*cw*MM;y=Y+(i%n)*rh*MM;c.set_dash([]);c.set_source_rgb(*INK);v=V(c,0,0,1000,x/MM,y/MM-5,10,10);P=np.array([[0.,5.],[10.,5.]])
@@ -55,10 +55,12 @@ def legend(c,X,Y,cw,cols=3,rh=6.4,s=8):
         elif t=="chimney": c.set_line_width(.18*MM);c.set_dash([.7*MM,.5*MM]);path(v,P);c.stroke();c.set_dash([]);ticks(v,P,1.4,.5)
         elif t=="slope": c.set_line_width(.11*MM);ticks(v,P-[0,1],.8,2.1)
         elif t=="contour": c.set_source_rgb(.42,.40,.38);c.set_line_width(.12*MM);path(v,P);c.stroke()
-        elif t=="wf": c.set_source_rgb(*BLUE);c.set_line_width(.28*MM);path(v,P);c.stroke()
+        elif t=="wf": c.set_source_rgb(*BLUE);riviere(v,P)
         elif t in("water","sump"): c.rectangle(x+1*MM,y-1.6*MM,8*MM,3.2*MM);c.set_source_rgb(*((.45,.70,.90) if t=="water" else (.10,.35,.68)));c.fill()
         elif t in("plus","moins"): signe(v,(5,5),t=="plus")
-        elif t in("air-hiv","air-ete"): sym(v,dict(t="air-draught",st="winter" if t=="air-hiv" else "summer",p=(5,5),o=90),True)
+        elif t in("air-hiv","air-ete","air-inc"): sym(v,dict(t="air-draught",st={"air-hiv":"winter","air-ete":"summer"}.get(t,""),p=(5,5),o=90),True)
+        elif t=="air-int":
+            for q,k in((1.6,"xs"),(5,"m"),(8.4,"xl")): sym(v,dict(t="air-draught",st="",p=(q,5),o=0,ech=k),True)
         elif t=="cote": text(c,"-442",x+5*MM,y+.9*MM,s,RED,ha="c")
         elif t=="pp": text(c,"P20",x+5*MM,y+.9*MM,s,(.25,.25,.27),ha="c")
         else: sym(v,dict(t=t,st="",p=(5,5),o=90 if t!="entrance" else 0),True)
@@ -94,6 +96,7 @@ if __name__=="__main__":
         for p in PT:
             if p["t"]=="entrance": sym(v,p)
         p,l=labels(v,LAB,1.32,24,[(v.P(*q['p'])[0]-3,v.P(*q['p'])[1]-3,v.P(*q['p'])[0]+3,v.P(*q['p'])[1]+3) for q in PT if q['t']=='entrance'],big,.7,2.2,.022);tl+=[x["t"] for x in l];print(name,len(p),[x["t"].replace("\n"," ") for x in l][:40])
+        ecarts(v,1.15,(.5,))
         c.set_source_rgb(*INK);c.set_line_width(.35*MM);c.rectangle(v.ox*MM,v.oy*MM,v.w*MM,v.h*MM);c.stroke()
         w,_=size(c,name,15,False,True);c.rectangle(v.ox*MM,v.oy*MM,w+10*MM,11*MM);c.set_source_rgb(1,1,1);c.fill_preserve();c.set_source_rgb(*INK);c.stroke();text(c,name,(v.ox+5)*MM,(v.oy+7.4)*MM,15,b=True)
     for v,o,t in((va,vb,"raccord avec la moitié sud"),(vb,va,"raccord avec la moitié nord")):
@@ -104,5 +107,5 @@ if __name__=="__main__":
     text(c,"Légende",(M+235)*MM,y*MM,17,b=True);legend(c,(M+235)*MM,(y+9)*MM,102,3,9.2,13)
     north(c,(M+252)*MM,(y+98)*MM,1.7);bar(c,(M+280)*MM,(y+91)*MM,den,400,4,11);text(c,"1/%d, Lambert-93. Quadrillage de 250 m. Relief : MNT au pas de 4 m, courbes tous les 10 m."%den,(M+280)*MM,(y+106)*MM,10.5,(.36,.34,.32))
     text(c,"Auteurs",(M+560)*MM,y*MM,17,b=True);yy=para(c,AUT,(M+560)*MM,(y+9)*MM,237*MM,11)
-    para(c,"Trois petites cavités de la Fauge, à plus de 400 m au nord du réseau, figurent dans l’atlas. La jonction Nuits Blanches – Jeunesse d’Automne est connue sur le terrain mais présente un écart topographique d’une soixantaine de mètres : elle n’est pas raccordée ici.\nHabillage et cheminement : Therion, export du "+DATE+".",(M+560)*MM,yy+6,237*MM,11)
+    para(c,"Trois petites cavités de la Fauge, à plus de 400 m au nord du réseau, figurent dans l’atlas. Les jonctions des Nuits Blanches avec les Brumes Matinales et avec Jeunesse d’Automne sont franchies, mais présentent un écart topographique de 85 m : elles ne sont pas raccordées ici, et la descente des Nuits Blanches est à relever.\nHabillage et cheminement : Therion, export du "+DATE+".",(M+560)*MM,yy+6,237*MM,11)
     s.finish()

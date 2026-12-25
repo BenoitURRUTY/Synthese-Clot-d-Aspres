@@ -8,9 +8,12 @@ from parametres import *
 from shapely.geometry import box,Point,Polygon
 from shapely.strtree import STRtree
 SC,LN,AR,PT,LEG,NUL=pickle.load(open(os.path.join(TMP,"carto.pkl"),"rb"))
+EC=pickle.load(open(os.path.join(TMP,"ecarts.pkl"),"rb"))
+# les longues flèches de jonction dessinées dans Therion sont remplacées par le trait d'écart
+LN=[l for l in LN if not (l["t"]=="arrow" and math.dist(l["p"][0],l["p"][-1])>60)]
 MM=72/25.4
 FILL={"sup":(1,.905,.74),"med":(.80,.90,.80),"inf":(.99,.955,.70),"fau":(.90,.86,.93)}
-INK=(.13,.12,.12);BLUE=(.05,.33,.66);RED=(.62,.17,.10);AIR=(.15,.50,.45);HIV=(.05,.52,.85);ETE=(.88,.12,.08)
+INK=(.13,.12,.12);BLUE=(.05,.33,.66);RED=(.62,.17,.10);HIV=(.05,.52,.85);ETE=(.88,.12,.08)
 FONT=POLICE
 def clean(t):
     t=re.sub(r"<(center|bf|it|ss|rm|left|right|thsp)>","",t.replace("«","« ").replace("»"," »"));t=re.sub(r"\s*<br>\s*","\n",t);t=re.sub(r"(^|\s)'([^'\n]+)'(?=\s|$)",r"\1« \2 »",t).replace("'","’")
@@ -43,7 +46,7 @@ def lab():
         if key in seen: continue
         seen[key]=1;o.append(l)
     return o
-LAB=lab()
+LAB=[l for l in lab() if "écart de 85" not in l["t"]]   # remplacées par le trait d'écart
 def accroche():
     """nom posé là où deux galeries se superposent : l'accrocher à la bonne, là où elle est seule"""
     from shapely.ops import unary_union,nearest_points
@@ -96,12 +99,55 @@ def ticks(v,P,step,ln,side=1):
         u=(P[j+1]-P[j])/q;p=P[j]+u*(s-d[j]);nrm=np.array([-u[1],u[0]])*side*ln/v.k
         c.move_to(*v.P(*p));c.line_to(*v.P(*(p+nrm)))
     c.stroke()
-def arrow(v,x,y,o,L,col,dash=False,lw=.22,wav=False):
+def arrow(v,x,y,o,L,col,dash=False,lw=.22):
     c=v.c;X,Y=v.P(x,y);a=math.radians((o or 0)-90);dx,dy=math.cos(a),math.sin(a);L*=MM
     c.save();c.translate(X,Y);c.rotate(a);c.set_source_rgb(*col);c.set_line_width(lw*MM)
-    if wav: c.move_to(-L/2,0);c.curve_to(-L/4,-L/3.2,0,L/3.2,L/3,0)
-    else: c.move_to(-L/2,0);c.line_to(L/3,0)
+    c.move_to(-L/2,0);c.line_to(L/3,0)
     c.stroke();c.move_to(L/2,0);c.line_to(L/2-1.1*MM,-.42*MM);c.line_to(L/2-1.1*MM,.42*MM);c.close_path();c.fill();c.restore()
+# Symboles UIS de Therion : tracés repris de ses définitions MetaPost (p_airdraught_*_UIS, p_waterflow_permanent_UIS,
+# l_waterflow_permanent_UIS). UU est l'unité « u » de Therion ; traits PenC = u/20 et PenD = 0,035 u.
+UU=2.6
+TAILLE={"xs":.5,"s":.7071,"m":1.,"l":1.4142,"xl":2.}
+EAU=[(0.0, -0.5), (0.0, -0.41719), (-0.13979, -0.38869), (-0.12, -0.3), (-0.09431, -0.18492), (0.14664, -0.29211), (0.15, -0.15), (0.15363, 0.00424), (-0.09842, -0.11125), (-0.13, 0.0), (-0.16545, 0.12485), (0.03241, 0.11508), (0.08, 0.2), (0.13795, 0.30342), (0.0, 0.39355), (0.0, 0.5)]
+def _bez(c,P):
+    c.move_to(*P[0])
+    for i in range(1,len(P)-2,3): c.curve_to(*P[i],*P[i+1],*P[i+2])
+def air(v,x,y,o,saison,taille,col):
+    """courant d'air ; le nombre de barbules donne l'intensité : xs 1, s 2, m 3, l 4, xl 5"""
+    c=v.c;X,Y=v.P(x,y);c.save();c.translate(X,Y);c.rotate(math.radians(o or 0));c.scale(UU*MM,-UU*MM)
+    def tr():
+        c.set_dash([]);c.set_line_cap(C.LINE_CAP_ROUND);c.move_to(0,1);c.line_to(0,-.8)
+        for m in(1,-1): _bez(c,[(m*a,b) for a,b in [(-0.2, 0.65), (-0.06287, 0.6999), (0.0, 0.84993), (0.0, 1.0)]])
+        for i in range(1,round(3+2*math.log2(TAILLE.get(taille,1)))+1): c.move_to(0,-(1-.2*i));c.line_to(.2,-(1-.2*(i-1)))
+    tr();c.set_source_rgba(1,1,1,.85);c.set_line_width(.17);c.stroke();tr();c.set_source_rgb(*col);c.set_line_width(.055);c.stroke()
+    if saison:
+        c.new_sub_path();c.arc(0,.05,.3,0,7);c.set_source_rgb(1,1,1);c.fill();c.set_source_rgb(*col)
+        for a,b in(((-.1732,-.05),(.1732,.15)),((.1732,-.05),(-.1732,.15)),((0,-.15),(0,.25))): c.move_to(*a);c.line_to(*b)
+        c.stroke()
+        if saison=="summer":
+            c.new_sub_path();c.arc(0,.05,.15,0,7);c.set_source_rgb(1,1,1);c.fill();c.new_sub_path();c.arc(0,.05,.1,0,7);c.set_source_rgb(*col);c.stroke()
+    c.restore()
+def _pointe(c,x,y,a,l):
+    """pointe de flèche MetaPost : longueur l, ouverture 45°"""
+    c.move_to(x,y)
+    for s in(1,-1): c.line_to(x-l*math.cos(a+s*math.pi/8),y-l*math.sin(a+s*math.pi/8))
+    c.close_path();c.fill()
+def eau(v,x,y,o,taille):
+    c=v.c;X,Y=v.P(x,y);k=UU*TAILLE.get(taille,1)*MM;c.save();c.translate(X,Y);c.rotate(math.radians(o or 0));c.scale(k,-k)
+    c.set_dash([]);c.set_line_cap(C.LINE_CAP_ROUND);_bez(c,EAU);c.set_source_rgba(1,1,1,.85);c.set_line_width(.17);c.stroke()
+    _bez(c,EAU);c.set_source_rgb(*BLUE);c.set_line_width(.055);c.stroke();_pointe(c,0,.5,math.pi/2,.32);c.restore()
+def riviere(v,P,st="permanent",u=UU,lw=.045):
+    """ligne d'écoulement : ondulation d'un pas de u/2 le long du tracé, pointe au bout"""
+    c=v.c;Q=np.array([v.P(*p) for p in P]);d=np.r_[0,np.cumsum(np.hypot(*np.diff(Q,axis=0).T))];L=d[-1]
+    if L<=0: return
+    pas=.5*u*MM;n=max(1,round(L/pas));t=np.linspace(0,L,n+1);X=np.c_[np.interp(t,d,Q[:,0]),np.interp(t,d,Q[:,1])]
+    e=min(L/50,.2*pas);t0,t1=np.clip(t-e,0,L),np.clip(t+e,0,L);D=np.c_[np.interp(t1,d,Q[:,0])-np.interp(t0,d,Q[:,0]),np.interp(t1,d,Q[:,1])-np.interp(t0,d,Q[:,1])];A=np.arctan2(D[:,1],D[:,0])
+    g=np.random.RandomState(int(abs(P[0][0]*10+P[0][1]*7))%99991);z=np.radians(50+15*np.clip(g.normal(size=n+1),-1.5,1.5));z[-1]=0;s=1
+    c.set_line_width(lw*u*MM);c.set_dash({"conjectural":[.02*u*MM,.2*u*MM],"intermittent":[.3*u*MM,.2*u*MM]}.get(st,[]));c.move_to(*X[0]);h=lambda a:2/(3*(1+math.cos(min(abs(a),1.5))))*1.05
+    for i in range(n):
+        a,b=A[i]+s*z[i],A[i+1]-s*z[i+1];l=math.dist(X[i],X[i+1]);w=math.atan2(*(X[i+1]-X[i])[::-1]);f,j=h(a-w)*l,h(b-w)*l
+        c.curve_to(X[i][0]+f*math.cos(a),X[i][1]+f*math.sin(a),X[i+1][0]-j*math.cos(b),X[i+1][1]-j*math.sin(b),*X[i+1]);s=-s
+    c.stroke();c.set_dash([]);_pointe(c,*X[-1],A[-1],.42*u*MM)
 def text(c,t,X,Y,size,col=INK,it=False,b=False,ha="l",halo=0,a=0,lead=1.12):
     c.select_font_face(FONT,C.FONT_SLANT_ITALIC if it else C.FONT_SLANT_NORMAL,C.FONT_WEIGHT_BOLD if b else C.FONT_WEIGHT_NORMAL);c.set_font_size(size)
     L=t.split("\n");c.save();c.translate(X,Y);c.rotate(-a)
@@ -154,12 +200,8 @@ def cave(v,full=True):
                 path(v,P);c.stroke();c.set_dash([])
                 if st=="pit" and full: c.set_line_width(.15*MM);ticks(v,P,.9,.8)
             elif t=="water-flow":
-                c.set_source_rgb(*BLUE);c.set_line_width((.28 if full else .25)*MM)
-                if st=="conjectural": c.set_dash([.8*MM,.6*MM])
-                path(v,P);c.stroke()
-                if full and np.hypot(*(P[-1]-P[0]))*v.k>5:
-                    d=P[-1]-P[max(0,len(P)-4)]; 
-                    if np.hypot(*d)>0: arrow(v,*P[-1],math.degrees(math.atan2(d[0],d[1])),1.6,BLUE)
+                c.set_source_rgb(*BLUE)
+                riviere(v,P,st) if full else riviere(v,P,st,1.7,.07)
             elif not full: continue
             elif t in("pit","pit-chimney","floor-step","overhang"):
                 c.set_line_width(.17*MM);path(v,P);c.stroke();ticks(v,P,.75 if t!="floor-step" else 1.1,.62)
@@ -194,8 +236,8 @@ def sym(v,q,force=False):
     c.set_dash([]);c.set_source_rgb(*INK);c.set_line_width(.16*MM);sd=int(abs(x*10+y*7))%99991;o=q["o"]
     if t=="entrance":
         c.save();c.translate(X,Y);c.rotate(math.radians(o or 0));c.move_to(0,-1.6*MM);c.line_to(1.15*MM,1.2*MM);c.line_to(-1.15*MM,1.2*MM);c.close_path();c.set_source_rgb(*RED);c.fill_preserve();c.set_source_rgb(1,1,1);c.set_line_width(.2*MM);c.stroke();c.restore()
-    elif t=="air-draught": arrow(v,x,y,o,4.2,HIV if q["st"]=="winter" else ETE if q["st"]=="summer" else AIR,wav=True,lw=.26)
-    elif t=="water-flow": arrow(v,x,y,o,3,BLUE,lw=.25)
+    elif t=="air-draught": air(v,x,y,o,q["st"] if q["st"] in("winter","summer") else "",q.get("ech","m"),HIV if q["st"]=="winter" else ETE if q["st"]=="summer" else INK)
+    elif t=="water-flow": eau(v,x,y,o,q.get("ech","m"))
     elif t=="gradient": arrow(v,x,y,o,2.6,(.42,.40,.38),lw=.14)
     elif t=="continuation": text(c,"?",X,Y+1*MM,8.5,RED,b=True,ha="c",halo=.5)
     elif t in("blocks","debris"): blob(c,X,Y,(.95 if t=="blocks" else .55)*MM,4,sd)
@@ -255,6 +297,18 @@ def labels(v,L,f=1.0,maxmove=14,obst=None,keep=None,halo=.62,soft=0,pen=.05):
         if a: text(c,l["t"],x+math.sin(a)*(sz*.36-(n*sz*1.12)/2),y+math.cos(a)*(sz*.36-(n*sz*1.12)/2),sz,col,it,b,"c",halo,a)
         else: text(c,l["t"],x,y-h/2+sz*.74,sz,col,it,b,"c",halo)
     return put,lost
+def ecarts(v,s=1.,ou=(.3,.7)):
+    """trait rouge entre les deux stations d'une jonction non raccordée"""
+    c=v.c;c.save();c.rectangle(v.ox*MM,v.oy*MM,v.w*MM,v.h*MM);c.clip()
+    for a,p,q,t in EC:
+        (x0,y0),(x,y),(X,Y)=v.P(*a),v.P(*p),v.P(*q);c.set_source_rgb(*RED)
+        if math.dist(a,p)>1: c.set_line_width(.25*s*MM);c.set_dash([.4*s*MM,.9*s*MM]);c.move_to(x0,y0);c.line_to(x,y);c.stroke()
+        c.set_line_width(.45*s*MM);c.set_dash([2.4*s*MM,1.5*s*MM]);c.move_to(x,y);c.line_to(X,Y);c.stroke();c.set_dash([])
+        for a_,b_ in((x,y),(X,Y)): c.arc(a_,b_,.9*s*MM,0,7);c.set_source_rgb(1,1,1);c.fill_preserve();c.set_source_rgb(*RED);c.set_line_width(.35*s*MM);c.stroke()
+        w=math.atan2(Y-y,X-x);w=w-math.pi if w>math.pi/2 else w+math.pi if w<-math.pi/2 else w
+        # au tiers du trait, pour rester lisible sur deux planches
+        for f in ou: text(c,t,x+(X-x)*f+math.sin(w)*1.2*s*MM,y+(Y-y)*f-math.cos(w)*1.2*s*MM,8.5*s,RED,b=True,ha="c",halo=.7,a=-w)
+    c.restore()
 def north(c,X,Y,s=1):
     c.set_source_rgb(*INK);c.move_to(X,Y-9*MM*s);c.line_to(X+2.4*MM*s,Y);c.line_to(X,Y-1.8*MM*s);c.close_path();c.fill();c.move_to(X,Y-9*MM*s);c.line_to(X-2.4*MM*s,Y);c.line_to(X,Y-1.8*MM*s);c.close_path();c.set_line_width(.2*MM);c.stroke();text(c,"N",X,Y+4*MM*s,10*s,b=True,ha="c")
 def bar(c,X,Y,den,m,n=4,s=7):

@@ -2517,19 +2517,19 @@ point 1061.6 3120.9 label -text "-173" -scale s -align r
 point 5765.4 10977.8 label -text "-551" -scale s -align r
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 1049.5 1747.2 air-draught:summer -orientation 15.3 -scale l
+point 1049.5 1747.2 air-draught:summer -orientation 15.3 -scale m
 
-point 4557.6 8635.3 air-draught:summer -orientation 17.5 -scale l
+point 4557.6 8635.3 air-draught:summer -orientation 17.5 -scale m
 
-point 3548.4 6825.4 air-draught:summer -orientation 36.0 -scale l
+point 3548.4 6825.4 air-draught:summer -orientation 36.0 -scale m
 
-point 5454.2 10052.8 air-draught:summer -orientation 197.4 -scale s
+point 5454.2 10052.8 air-draught:summer -orientation 197.4 -scale xs
 
-point 1024.8 2769.5 air-draught:winter -orientation 168.6 -scale l
+point 1024.8 2769.5 air-draught:winter -orientation 168.6 -scale m
 
-point 2652.8 4651.4 air-draught:winter -orientation 182.0 -scale l
+point 2652.8 4651.4 air-draught:winter -orientation 182.0 -scale m
 
-point 4136.0 8243.1 air-draught:winter -orientation 182.6 -scale l
+point 4136.0 8243.1 air-draught:winter -orientation 182.6 -scale m
 
 point 2347.3 3840.1 water-flow -orientation 111.1 -scale s
 
@@ -3228,19 +3228,19 @@ point 4834.3 9830.1 label -text "-454" -scale s -align r
 point 2556.0 9089.6 label -text "-394" -scale s -align r
 
 # 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
-point 4651.3 9318.2 air-draught:summer -orientation 302.2 -scale l
+point 4651.3 9318.2 air-draught:summer -orientation 302.2 -scale m
 
-point 2812.1 8924.8 air-draught:summer -orientation 321.5 -scale l
+point 2812.1 8924.8 air-draught:summer -orientation 321.5 -scale m
 
-point 4485.9 9920.7 air-draught:summer -orientation 259.8 -scale l
+point 4485.9 9920.7 air-draught:summer -orientation 259.8 -scale m
 
-point 6990.8 10940.3 air-draught:summer -orientation 258.5 -scale s
+point 6990.8 10940.3 air-draught:summer -orientation 258.5 -scale xs
 
-point 5756.2 10392.3 air-draught:winter -orientation 325.5 -scale l
+point 5756.2 10392.3 air-draught:winter -orientation 325.5 -scale m
 
-point 4590.8 9693.7 air-draught:winter -orientation 85.2 -scale l
+point 4590.8 9693.7 air-draught:winter -orientation 85.2 -scale m
 
-point 6444.6 10969.7 air-draught:winter -orientation 242.3 -scale s
+point 6444.6 10969.7 air-draught:winter -orientation 242.3 -scale xs
 
 point 4878.1 9819.4 water-flow -orientation 38.8 -scale s
 

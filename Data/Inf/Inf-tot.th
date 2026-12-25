@@ -25,6 +25,27 @@ input Data/Antre_glace/Antre-tot.th
 
 input inferieur-maps.th
 
+# 2026-12-25 : jonction Jeunesse d'Automne - Nuits Blanches par le réseau des Trois Gelés, essayée puis retirée : il manque 85 m en plan,
+# le même écart qu'avec les Brumes Matinales (levé de la descente des Nuits Blanches à reprendre, voir synthese.th). Raccord gardé ci-dessous en commentaire.
+# L'ancien raccord ci-dessous confondait la tête du P25 (-630) et le palier de l'escalade (-612), au-dessus du E22
+# (croquis L. Revil 2003, Scialet 33, p. 42 ; jonction à -499 m côté Jeunesse d'Automne, Scialet 46, p. 6).
 # equate 352@reseau_classique.nuits_blanches 1_143232@Scialet_Jeunesse_Automne.Scialet_Jeunesse_Automne
+# survey raccord_3geles -title "Escalade des Trois Gelés"
+#   centerline
+#     # De la tête du P25 au pied du E7 : 17,6 m de haut (-630 à -595, moins les 17,4 m levés côté Jeunesse d'Automne)
+#     # et une vingtaine de mètres de déport (croquis, à 5 m près). Direction : flèche « vers le fond » au nord-est, Scialet 46 p. 6.
+#     units length metres
+#     units compass clino degrees
+#     declination 0 degrees
+#     flags approximate
+#     data normal from to tape compass clino
+#     0 1 26.6 215 41.3
+#   endcenterline
+# endsurvey raccord_3geles
+# equate 352@reseau_classique.nuits_blanches 0@raccord_3geles
+# equate 1_143232@Scialet_Jeunesse_Automne.Scialet_Jeunesse_Automne 1@raccord_3geles
+# Deuxième jonction connue, non appliquée : la galerie Pérette (1_151) rejoint la galerie du bivouac des Nuits Blanches
+# vers 315-1, par une dizaine de mètres et un ressaut de 5 m non levés (coupe de Jeunesse d'Automne, 2015 ; Scialet 46, p. 6).
+# Une fois les Trois Gelés raccordés, 315-1 est à une vingtaine de mètres en plan et 3 m plus bas que 1_151. À lever pour fermer la boucle.
 endsurvey
 

@@ -20,6 +20,10 @@ RECALCULER_PLANCHES = False                   # True après l'ajout de nouvelles
 TEMPS_MAX_PLANCHES = 420                      # secondes laissées à l'optimisation
 
 NOTE_APPROX = "dont environ 23 km repris d’anciens plans ou dessins"
+# Jonctions franchies mais non raccordées : station d'une cavité, station de l'autre, texte,
+# et position de l'arrivée par rapport à la première station (est, nord, en m) si le passage n'est pas levé
+ECARTS = [("jonc@brumes_matinales", "0@jonction_nuits_blanches-brumes_matinales", "écart 85 m", (0, 0)),
+          ("1_143232@Scialet_Jeunesse_Automne", "352@reseau_classique", "écart 85 m", (11.5, 16.4))]
 # Chiffres imprimés : À METTRE À JOUR À LA MAIN d'après therion.log
 LONGUEUR = "47 348 m"
 DENIVELE = "1 103 m"
