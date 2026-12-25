@@ -9,7 +9,7 @@ scrap SP-FF-1 -projection plan -station-names "" "@Femmes_fortes" -scale [0 0 16
 
 point 400.0 1400.0 air-draught -orientation 233.1
 
-point 498.0 1294.0 continuation -attr Code D -attr Cavite "Femmes Fortes" -attr CA "Courant d'air" -text "Meandre avec courant d'air"
+point 498.0 1294.0 continuation -attr Code D -attr Cavite "Femmes Fortes" -attr CA "Courant d'air" -text "Méandre avec courant d'air"
 
 line slope
   604.0 808.0

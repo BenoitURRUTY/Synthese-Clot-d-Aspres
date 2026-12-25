@@ -71,6 +71,7 @@ S T 9.1 325 -3 1 1 1 10
 T point_topo_B 1 0 -90 0 0 0 0
 
 endcenterline
+input collecteur_bourrasque_toto1_dessin.th
 endsurvey
 
 survey toto2 -title "toto2"
@@ -201,6 +202,7 @@ data topofil from to fromcount tocount backcompass clino right left  down up
 12 13 67264 68202 98 157 .5 .5 .5 1.5
 endcenterline
 
+input collecteur_bourrasque_toto3_dessin.th
 endsurvey
 
 

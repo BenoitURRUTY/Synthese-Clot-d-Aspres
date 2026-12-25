@@ -1,0 +1,165 @@
+# Galeries sans données d'origine, numérisées le 2026-12-25 sur l'ancien plan « Aspres 7 » (réseau supérieur, Nm 89)
+# à l'échelle du plan ; cotes lues sur la coupe « Clot d_Aspres_07 » et sur le plan, interpolées entre deux repères.
+# Visées marquées « approximate ». Stations « _fin » : le plan montre une jonction, laissée ouverte exprès
+# (la refermer sur le même plan créerait une boucle à 0 % sans valeur de contrôle).
+
+centerline
+  # Méandre Ginger
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A16            Gin_1             3.09   242.5   -15.79
+  Gin_1          Gin_2             1.64   247.4   -16.00
+  Gin_2          Gin_3             5.07   267.1    -0.36
+  Gin_3          Gin_4            10.12   271.4    -0.71
+  Gin_4          Gin_5             8.23   272.6    -0.58
+  Gin_5          Gin_6             5.10   299.7    -0.36
+  Gin_6          Gin_7             3.81   354.3   -12.00
+  Gin_7          Gin_8             5.55    24.2    -1.00
+  Gin_8          Gin_9             1.01     0.0   -10.00
+  Gin_9          Gin_10            4.98   242.8    -1.27
+  Gin_10         Gin_11            8.10   218.7    -2.06
+  Gin_11         Gin_12           13.68   236.3    -3.48
+  Gin_12         Gin_13            6.45   258.7    -1.64
+  Gin_13         Gin_14           12.52   225.0    -3.18
+  Gin_14         Gin_15           13.02   240.9    -3.31
+  Gin_15         Gin_16            4.60   254.1    -1.17
+  Gin_16         Gin_17            5.97   328.0    -1.52
+  Gin_17         Gin_18            6.36   275.7    -1.62
+  Gin_18         Gin_19            3.69   239.0    -0.94
+  Gin_19         Gin_20            6.00   341.6    -1.53
+  Gin_20         Gin_21            5.83   282.5    -1.48
+  Gin_21         Gin_22            6.51   240.9    -1.66
+  Gin_22         Gin_23            9.34   331.7    -2.37
+  Gin_23         Gin_24            6.99   275.2    -1.78
+  Gin_24         Gin_25            1.41   243.4   -34.00
+  Gin_25         Gin_fin           3.59   258.4   -14.27
+endcenterline
+
+centerline
+  # Réseau Futur Cherche Soleil
+  # remplace la visée directe A24 - A25
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A24            Fc_1              7.14   260.5    -0.36
+  Fc_1           Fc_2              7.62   221.6    -0.38
+  Fc_2           Fc_3              8.94   261.9    -0.45
+  Fc_3           Fc_4             10.14   266.4    -0.50
+  Fc_4           Fc_5              6.33   216.9    -0.31
+  Fc_5           Fc_6              5.69   270.0    -0.28
+  Fc_6           Fc_7              6.00   198.4    -0.30
+  Fc_7           Fc_8              7.62   265.2    -0.38
+  Fc_8           Fc_9              6.72   311.2    -0.33
+  Fc_9           Fc_10             3.58   315.0    -0.18
+  Fc_10          Fc_11            10.12   270.0    -0.50
+  Fc_11          Fc_12             5.66   296.6    -0.28
+  Fc_12          A25               4.06   288.7    -0.20
+endcenterline
+
+centerline
+  # remplace la visée directe A25 - A26
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A25            Fd_1              4.03   230.4    -1.75
+  Fd_1           Fd_2              4.82   246.8    -2.09
+  Fd_2           Fd_3              9.21   254.1    -4.00
+  Fd_3           A26               8.34   226.5    -3.62
+endcenterline
+
+centerline
+  # remplace la visée directe A26 - A27
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A26            Fe_1              2.46   138.8    -1.65
+  Fe_1           Fe_2              5.83   229.4    -3.91
+  Fe_2           Fe_3              8.60   216.0    -5.77
+  Fe_3           Fe_4              7.72   215.0    -5.18
+  Fe_4           A27               4.80   199.8    -3.22
+endcenterline
+
+centerline
+  # Méandre à Sam vers le P115
+  # remplace la visée directe A27 - A28
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A27            Sa_1              6.70   259.9    -2.51
+  Sa_1           Sa_2              6.00   251.6    -2.25
+  Sa_2           Sa_3              4.94   309.8    -1.85
+  Sa_3           Sa_4              7.62   355.2    -2.85
+  Sa_4           Sa_5              5.22    14.0    -1.95
+  Sa_5           Sa_6              4.00    71.6    -1.50
+  Sa_6           Sa_7              5.10     7.1    -1.91
+  Sa_7           Sa_8              5.97   302.0    -2.24
+  Sa_8           Sa_9              7.64   294.4    -2.86
+  Sa_9           Sa_10             6.81   291.8    -2.55
+  Sa_10          Sa_11             7.62   274.8    -2.85
+  Sa_11          A28               7.16   272.3    -2.68
+endcenterline
+
+centerline
+  # suite de l'étroiture du Marteau Pilon
+  # remplace la visée directe A23 - A24
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A23            Mp_1              3.74   314.5    -1.87
+  Mp_1           Mp_2              6.99   275.2    -3.51
+  Mp_2           Mp_3              7.07   349.7    -3.55
+  Mp_3           Mp_4              8.44   283.0    -4.24
+  Mp_4           Mp_5              5.83   347.5    -2.93
+  Mp_5           Mp_6              6.23   336.0    -3.13
+  Mp_6           A24               3.57   300.5    -1.79
+endcenterline
+
+centerline
+  # la Quéquette, -66
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A18            Qq_1              2.57   313.7     6.70
+  Qq_1           Qq_2              0.63   270.0     9.00
+  Qq_2           Qq_3              4.94   309.8    10.00
+  Qq_3           Qq_4              2.92     5.0    19.00
+endcenterline
+
+centerline
+  # P15 et P21
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A5             Pq_1              9.86    54.4    -2.00
+  Pq_1           Pq_2              8.10    38.7    -1.64
+  Pq_2           Pq_3              9.12    33.7    -1.85
+  Pq_3           Pq_4              2.00    18.4   -15.00
+  Pq_4           Pq_5              8.60   216.0    -1.00
+  Pq_5           Pq_6              7.14   202.9    -1.00
+  Pq_6           Pq_7              1.08   200.6   -19.00
+  Pq_7           Pq_fin            9.82   103.9    -4.71
+endcenterline
+
+centerline
+  # branche ouest du bas du puits de la Guinde
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A11            Gu_1              6.19    99.0     3.89
+  Gu_1           Gu_2              4.56    56.3     2.87
+  Gu_2           Gu_3              4.60    15.9     5.56
+  Gu_3           Gu_4              6.45    11.3     7.79
+  Gu_4           Gu_5              5.37    45.0     6.48
+  Gu_5           Gu_6              5.10    60.3     6.16
+endcenterline
+

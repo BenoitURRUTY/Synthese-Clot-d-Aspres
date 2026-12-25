@@ -205,7 +205,7 @@ area blocks
   l70-2780-1561
 endarea
 
-point 2858.0 1690.0 continuation -attr Code D -attr Cavite 'Soleil-Trompeur' -attr CA "Courant d'air aspirant en été" -text "Courant d'air aspirant en été, arrêt dans trémie remontante dangeureuse"
+point 2858.0 1690.0 continuation -attr Code D -attr Cavite 'Soleil-Trompeur' -attr CA "Courant d'air aspirant en été" -text "Courant d'air aspirant en été, arrêt dans trémie remontante dangereuse"
 
 line border -id l70-2780-1561 -close on -subtype invisible
   2671.5 1626.0
@@ -638,7 +638,7 @@ endline
 
 point 3685.0 1463.0 label -text "<center>jonction<br>à la voix"
 
-point 3706.0 240.0 label -text "<bf>CAF-225" -scale xl
+point 3706.0 240.0 label -text "<center><bf>s. Soleil Trompeur<br>CAF-225" -scale xl
 
 line wall -subtype invisible
   3623.0 485.5

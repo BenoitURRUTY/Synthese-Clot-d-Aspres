@@ -1,0 +1,17 @@
+# Galeries dessinées mais jamais mesurées : cheminement repris le 2026-12-25 sur l'axe du dessin Therion.
+# Plan seul : aucune cote d'altitude connue, visées laissées horizontales. Marquées « approximate ».
+# declination 0 : les azimuts viennent du dessin géoréférencé, pas d'une boussole (convergence des méridiens, +1,87°, comprise).
+
+# dessin pre_achard_godemiche
+centerline
+  units length metres
+  units compass clino degrees
+  declination 0 degrees
+  flags approximate
+  data normal from to length compass clino
+  A38            Dpg_1             4.52  260.1   0
+  Dpg_1          Dpg_2             9.86  302.3   0
+  Dpg_2          Dpg_3             6.00  271.9   0
+  Dpg_3          Dpg_4             7.78  226.9   0
+  Dpg_4          Dpg_5             5.59  192.2   0
+endcenterline

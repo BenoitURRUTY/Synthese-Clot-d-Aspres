@@ -442,6 +442,9 @@ point 1230.11 631.5 station -name 1_2
 
 point 1279.52 610.2399999999998 station -name 1_1
 
+# 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
+point 678.6 1567.6 water-flow -orientation 127.2 -scale s
+
 endscrap
 
 
@@ -518,7 +521,7 @@ line label -text "Méandre des fourmis"
   smooth off
 endline
 
-line label -text "Galerie prudence"
+line label -text "Galerie Prudence"
   2804.0 5977.0
   3008.0 6349.0
 endline
@@ -2497,6 +2500,180 @@ point 2747.83 5451.58 station -name 1_140
 
 point 3702.0 7223.0 label -text "P12" -align top-left
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 2728.0 6308.4 label -text "Salle à Manger" -scale m
+
+point 5550.0 9868.8 label -text "P22 de<br>l'Expansion" -scale s
+
+point 4298.3 8670.0 label -text "affluent de -450" -scale s
+
+point 5344.5 10490.0 label -text "affluent de -550" -scale s
+
+point 2689.0 5429.6 label -text "P17" -scale s
+
+point 1061.6 3120.9 label -text "-173" -scale s -align r
+
+point 5765.4 10977.8 label -text "-551" -scale s -align r
+
+# 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
+point 1049.5 1747.2 air-draught:summer -orientation 15.3 -scale l
+
+point 4557.6 8635.3 air-draught:summer -orientation 17.5 -scale l
+
+point 3548.4 6825.4 air-draught:summer -orientation 36.0 -scale l
+
+point 5454.2 10052.8 air-draught:summer -orientation 197.4 -scale s
+
+point 1024.8 2769.5 air-draught:winter -orientation 168.6 -scale l
+
+point 2652.8 4651.4 air-draught:winter -orientation 182.0 -scale l
+
+point 4136.0 8243.1 air-draught:winter -orientation 182.6 -scale l
+
+point 2347.3 3840.1 water-flow -orientation 111.1 -scale s
+
+point 2574.5 3970.8 water-flow -orientation 55.5 -scale s
+
+point 1206.5 2564.4 water-flow -orientation 4.9 -scale s
+
+point 1098.0 3289.2 water-flow -orientation 52.5 -scale s
+
+point 4324.2 8862.0 water-flow -orientation 70.7 -scale s
+
+point 4950.2 9381.9 water-flow -orientation 35.2 -scale s
+
+point 5245.7 9963.0 water-flow -orientation 72.9 -scale s
+
+point 2168.2 3892.0 water-flow -orientation 47.3 -scale s
+
+line chimney -close on
+  4319.2 8896.1
+  4312.8 8911.5
+  4297.5 8917.8
+  4282.2 8911.5
+  4275.9 8896.2
+  4282.2 8880.9
+  4297.5 8874.5
+  4312.8 8880.9
+  4319.2 8896.1
+endline
+
+line chimney -close on
+  4789.6 9859.9
+  4783.3 9875.3
+  4767.9 9881.6
+  4752.6 9875.3
+  4746.3 9860.0
+  4752.6 9844.6
+  4767.9 9838.3
+  4783.3 9844.6
+  4789.6 9859.9
+endline
+
+line chimney -close on
+  2237.3 4056.2
+  2231.0 4071.5
+  2215.7 4077.8
+  2200.3 4071.5
+  2194.0 4056.2
+  2200.3 4040.9
+  2215.6 4034.5
+  2230.9 4040.9
+  2237.3 4056.2
+endline
+
+line water-flow
+  5778.7 11051.5
+  5769.6 11026.6
+  5768.3 10984.9
+  5754.2 10974.2
+  5735.2 10963.4
+  5666.4 10984.4
+  5625.4 10995.6
+  5613.6 10997.5
+  5606.0 10971.5
+  5596.0 10952.8
+  5583.3 10944.7
+  5558.3 10944.7
+  5543.4 10940.4
+  5525.9 10938.0
+  5510.4 10928.5
+  5491.0 10921.3
+  5422.5 10905.7
+  5404.1 10900.8
+  5389.3 10890.6
+  5383.2 10868.9
+  5388.5 10855.8
+  5391.3 10843.1
+  5412.2 10811.0
+  5430.6 10800.0
+  5461.4 10788.4
+  5485.2 10791.6
+  5507.6 10780.2
+  5518.9 10756.5
+  5527.7 10722.7
+  5533.1 10712.1
+  5565.0 10692.4
+  5581.1 10685.8
+  5600.6 10678.6
+  5611.8 10671.1
+  5629.8 10666.1
+endline
+
+line water-flow
+  5346.2 9974.6
+  5361.1 9924.7
+  5367.8 9890.0
+  5364.3 9839.7
+  5323.4 9808.8
+  5285.2 9795.7
+  5253.3 9789.9
+  5220.2 9789.6
+  5184.7 9787.6
+  5154.4 9764.0
+  5118.2 9749.2
+  5072.0 9725.5
+  4992.8 9708.1
+  4956.0 9675.3
+  4957.8 9600.3
+  4968.5 9546.0
+  4981.6 9507.7
+  4990.1 9449.1
+  4975.1 9421.7
+  4960.2 9368.0
+  4943.0 9354.5
+  4912.8 9314.7
+  4890.9 9283.5
+  4857.8 9268.4
+  4821.4 9285.4
+  4787.9 9306.0
+  4751.5 9307.9
+  4721.2 9300.8
+  4710.5 9280.5
+  4706.2 9263.7
+  4710.4 9237.1
+  4722.9 9212.1
+  4731.5 9183.7
+  4733.0 9164.3
+  4720.0 9145.0
+  4686.2 9130.3
+  4659.0 9119.4
+  4637.3 9117.0
+  4594.7 9109.4
+  4578.3 9112.5
+  4556.2 9109.8
+  4560.4 9075.3
+  4554.8 9037.1
+  4526.7 9003.6
+  4500.7 8972.7
+  4468.3 8953.8
+  4442.4 8930.8
+  4421.3 8895.7
+  4385.6 8882.0
+  4376.6 8883.8
+endline
+
 endscrap
 
 
@@ -2521,7 +2698,7 @@ line contour
   smooth off
 endline
 
-line label -text "TransFauge"
+line label -text "Transfauge"
   5972.0 10689.0
   6407.0 10936.0
 endline
@@ -3038,6 +3215,47 @@ point 4973.0 10058.0 label -text "Salle du<br><center>Goliath" -align top-left
 
 point 7242.0 11043.0 label -text "Colmatage" -align right
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 4345.4 9685.1 label -text "Transfauge amont" -scale m
+
+point 6712.6 10706.2 label -text "Transfauge aval" -scale m
+
+point 4102.4 9167.5 label -text "Galerie David" -scale m
+
+point 4834.3 9830.1 label -text "-454" -scale s -align r
+
+point 2556.0 9089.6 label -text "-394" -scale s -align r
+
+# 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
+point 4651.3 9318.2 air-draught:summer -orientation 302.2 -scale l
+
+point 2812.1 8924.8 air-draught:summer -orientation 321.5 -scale l
+
+point 4485.9 9920.7 air-draught:summer -orientation 259.8 -scale l
+
+point 6990.8 10940.3 air-draught:summer -orientation 258.5 -scale s
+
+point 5756.2 10392.3 air-draught:winter -orientation 325.5 -scale l
+
+point 4590.8 9693.7 air-draught:winter -orientation 85.2 -scale l
+
+point 6444.6 10969.7 air-draught:winter -orientation 242.3 -scale s
+
+point 4878.1 9819.4 water-flow -orientation 38.8 -scale s
+
+line pit -close on
+  4937.5 9830.7
+  4944.4 9815.2
+  4960.3 9808.3
+  4975.5 9815.1
+  4981.4 9830.6
+  4974.7 9845.8
+  4959.2 9851.7
+  4944.1 9844.9
+  4937.5 9830.7
+endline
+
 endscrap
 
 
@@ -3094,7 +3312,7 @@ line wall
   smooth off
 endline
 
-line label -text "Galerie Nino Ferre"
+line label -text "Galerie Nino Ferrer"
   2235.0 7971.0
   2737.0 7638.0
 endline
@@ -3138,7 +3356,8 @@ endline
 
 point 2601.0199999999995 6748.86 station -name 2_39
 
-point 2517.3599999999997 6638.63 station -name 6_1
+# 2026-12-24 : 6_1 replacée selon l'azimut direct 71 (visée 2_38-6_1). Ancienne position : 2517.3599999999997 6638.63
+point 2773.73 6821.64 station -name 6_1
 
 point 2661.45 6711.66 station -name 2_38
 

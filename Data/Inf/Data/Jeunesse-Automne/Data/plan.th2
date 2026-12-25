@@ -728,7 +728,7 @@ line label -text "Méandre des requins"
   smooth off
 endline
 
-line label -text "Réseau des 4 en chaleurs"
+line label -text "Réseau des 4 en chaleur"
   3761.5 7193.0
   3780.0 7181.5 3928.5 7144.0 3955.0 7144.0
   smooth off
@@ -914,15 +914,15 @@ line pit -reverse on
   smooth off
 endline
 
-point 3794.25 6743.75 continuation -attr Code E -attr Cavite "Jeunesse d'automne" -attr Reseau "Puits des 3 gelés" -attr CA "" -text "Escalade"
+point 3794.25 6743.75 continuation -attr Code E -attr Cavite "Jeunesse d'automne" -attr Reseau "Puits des 3 Gelés" -attr CA "" -text "Escalade"
 
-point 4013.0 6983.25 continuation -attr Code E -attr Cavite "Jeunesse d'automne" -attr Reseau "Puits des 3 gelés" -attr CA "" -text "Escalade, impassible"
+point 4013.0 6983.25 continuation -attr Code E -attr Cavite "Jeunesse d'automne" -attr Reseau "Puits des 3 Gelés" -attr CA "" -text "Escalade impossible"
 
-point 3962.0 7158.5 continuation -attr Code E -attr Cavite "Jeunesse d'automne" -attr Reseau "Puits des 3 gelés" -attr CA "" -text "Escalade"
+point 3962.0 7158.5 continuation -attr Code E -attr Cavite "Jeunesse d'automne" -attr Reseau "Puits des 3 Gelés" -attr CA "" -text "Escalade"
 
-point 3613.25 7107.5 continuation -attr Code E -attr Cavite "Jeunesse d'automne" -attr Reseau "Puits des 3 gelés" -attr CA "" -text "Escalade"
+point 3613.25 7107.5 continuation -attr Code E -attr Cavite "Jeunesse d'automne" -attr Reseau "Puits des 3 Gelés" -attr CA "" -text "Escalade"
 
-point 3570.5 7230.5 label -text "Puits des 3 gelés"
+point 3570.5 7230.5 label -text "Puits des 3 Gelés"
 
 point 3992.5 6821.0 label -text "P10 des météorites"
 
@@ -975,7 +975,7 @@ point 2860.0 7224.5 label -text "Voûte mouillante temp."
 
 point 3174.5 7250.5 label -text "Galerie Pérette"
 
-line label -text "<center>Jonction avec NB dans le P25<br>Erreur topo importante" -scale xl
+line label -text "<center>jonction avec les Nuits Blanches (P25)<br>écart topographique non résolu" -scale xl
   3874.0 7589.0
   4172.0 8077.0
 endline
@@ -1616,15 +1616,15 @@ point 2891.0 5730.0 label -text "R5"
 
 point 3083.0 5724.5 label -text "Puits des Ancêtres"
 
-point 2954.5 5851.0 label -text "Eboulis"
+point 2954.5 5851.0 label -text "Éboulis"
 
-point 2807.0 5779.0 label -text "Jeunesse Automne"
+point 2807.0 5779.0 label -text "<center><bf>scialet Jeunesse<br>d'Automne"
 
 point 2881.5 5776.0 entrance -orientation 166.7
 
-point 3018.5 5535.0 label -text "<center>Puits<br>parralèle Sud
+point 3018.5 5535.0 label -text "<center>Puits<br>parallèle Sud
 
-point 2867.5 5855.0 label -text "<center>Puits<br>parralèle Nord
+point 2867.5 5855.0 label -text "<center>Puits<br>parallèle Nord
 
 line wall
   2949.5 5775.5
@@ -1820,7 +1820,7 @@ point 3423.5 5999.0 label -text "R10"
 
 point 3339.5 5978.5 label -text "R15"
 
-line label -text "Réseau des oilus"
+line label -text "Réseau des Poilus"
   3327.0 5918.0
   3336.75 5922.75 3379.5 5935.5 3393.75 5941.0
   3408.0 5946.5 3455.5 5939.5 3467.0 5939.25

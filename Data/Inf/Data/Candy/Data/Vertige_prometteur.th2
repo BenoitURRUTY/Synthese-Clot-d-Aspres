@@ -1,0 +1,165 @@
+encoding  utf-8
+##XTHERION## xth_me_area_adjust -200 -200 2600 2000
+##XTHERION## xth_me_area_zoom_to 100
+
+# Vertige prometteur (visées 126_4 à 156_20). Dessin du 2026-12-24.
+# Parois et ressauts : tracé de Clément Garnier, encart du plan de décembre 2018, repris du PDF vectoriel.
+# Les P12 et P8 vers la galerie de la Bonne Fée, dessinés déportés sur l'encart, sont remplacés par un texte :
+# d'après la polygonale ils sont à l'aplomb de 156_20.
+
+scrap SP-Candy-15 -projection plan -station-names "" "@Scialet_Candy" -scale [0 0 2000 0 0 0 100 0 m] -author 2018 "Clément Garnier"
+point 225.1 332.0 station -name 126_4
+point 270.9 375.6 station -name 126_5
+point 335.8 446.9 station -name 126_6
+point 414.6 543.2 station -name 126_7
+point 513.9 567.2 station -name 126_8
+point 801.0 813.7 station -name 126_11
+point 999.3 657.0 station -name 126_12
+point 1007.5 529.2 station -name 126_13
+point 1003.9 379.8 station -name 126_14
+point 1001.8 283.7 station -name 126_15
+point 586.8 574.4 station -name 126_16
+point 516.4 606.2 station -name 126_17
+point 513.8 541.0 station -name 126_18
+point 444.7 520.4 station -name 126_19
+point 468.5 478.6 station -name 156_20
+
+line wall -id vertige_parois
+  289.9 222.7
+  319.7 296.4
+  299.8 323.1
+  316.4 359.7
+  349.7 379.7
+  373.0 403.0
+  429.7 449.6
+  467.1 461.7
+  479.6 461.3
+  529.6 459.6
+  596.2 453.0
+  626.2 486.3
+  696.1 529.6
+  742.7 572.9
+  799.4 612.8
+  829.3 642.8
+  849.3 646.2
+  919.3 629.5
+  982.5 596.2
+  1012.5 559.6
+  1012.5 509.6
+  1005.9 453.0
+  989.2 359.7
+  989.2 296.4
+  982.5 263.1
+  979.2 206.5
+  982.5 189.9
+  995.9 203.2
+  1009.2 236.5
+  1009.2 279.8
+  1009.2 346.4
+  1035.8 426.3
+  1039.2 473.0
+  1042.5 529.6
+  1045.8 576.2
+  1049.2 599.5
+  1019.2 619.5
+  965.9 686.1
+  945.9 699.4
+  912.6 736.1
+  886.0 766.1
+  869.3 782.7
+  846.0 806.0
+  806.0 799.4
+  786.0 779.4
+  752.7 746.1
+  712.8 696.1
+  636.2 646.2
+  599.5 609.5
+  546.2 576.2
+  502.9 549.6
+  437.3 557.3
+  436.3 556.2
+  406.3 532.9
+  336.4 512.9
+  293.1 479.6
+  256.5 456.3
+  179.9 433.0
+  156.5 386.4
+  146.5 333.1
+  211.6 317.7
+endline
+
+
+line pit -reverse on
+  149.9 344.7
+  181.9 367.7
+  217.8 394.7
+  259.8 402.7
+  299.8 399.7
+  319.7 367.7
+endline
+
+
+line pit
+  367.7 399.7
+  371.7 434.7
+  351.7 454.6
+  351.7 477.6
+  299.8 487.6
+endline
+
+
+line pit -reverse on
+  421.7 444.6
+  379.7 444.6
+  371.7 464.6
+  371.7 489.6
+  391.7 512.6
+  391.7 532.6
+endline
+
+
+line pit
+  621.5 484.6
+  627.5 517.6
+  649.5 557.6
+  649.5 579.5
+  624.5 592.5
+  584.5 592.5
+endline
+
+point 312.7 431.7 gradient -orientation 195
+point 794.4 667.5 gradient -orientation 240
+point 234.8 309.8 label -scale s -text "E20"
+point 594.5 544.6 label -scale s -text "E17"
+point 344.7 504.6 label -scale s -text "col"
+point 1001.8 223.7 breakdown-choke
+point 1061.8 223.7 label -align r -scale s -text "-285, trémie bouchée"
+point 513.9 597.2 label -align t -scale s -text "-303"
+point 468.5 418.6 label -align b -scale s -text "<center>P12, P8 vers la<br>galerie de la Bonne Fée"
+
+# 2026-12-25 : symboles repris du plan de décembre 2018 (Clément Garnier) et de sa légende
+line chimney -close on
+  914.3 801.9
+  907.2 817.2
+  891.4 823.0
+  876.1 815.9
+  870.3 800.1
+  877.4 784.8
+  893.2 779.0
+  908.5 786.1
+  914.3 801.9
+endline
+
+line chimney -close on
+  1042.7 599.2
+  1035.7 614.5
+  1019.9 620.3
+  1004.6 613.2
+  998.8 597.3
+  1005.8 582.0
+  1021.6 576.2
+  1036.9 583.3
+  1042.7 599.2
+endline
+
+endscrap

@@ -176,6 +176,10 @@ line wall
   smooth off
 endline
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 342.8 -3339.3 label -align t -text "<center><bf>scialet du<br>Silence"
+
 endscrap
 
 

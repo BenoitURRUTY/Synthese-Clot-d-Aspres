@@ -1,0 +1,8 @@
+numpy
+scipy>=1.9
+shapely>=2
+pyshp>=2.3
+matplotlib
+Pillow
+pycairo
+pypdf>=4

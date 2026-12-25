@@ -300,6 +300,12 @@ point 65.92799999999988 384.825 station -name 24
 
 point 157.47799999999995 354.335 station -name Entree_1
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 157.7 354.4 entrance
+
+point 161.3 433.0 label -align t -text "<center><bf>Caverne<br>des Clos"
+
 endscrap
 
 

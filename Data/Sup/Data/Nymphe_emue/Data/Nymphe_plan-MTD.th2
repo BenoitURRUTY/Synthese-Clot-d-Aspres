@@ -933,7 +933,7 @@ line wall
   smooth off
 endline
 
-line label -text "Galerie NAKANAI" -scale xl
+line label -text "Galerie Nakanaï" -scale xl
   1438.0 -4118.0
   1382.0 -3992.0 1358.0 -3726.0 1474.0 -3608.0
   1590.0 -3490.0 1680.0 -3458.0 1680.0 -3458.0
@@ -5039,7 +5039,7 @@ line wall
   smooth off
 endline
 
-line label -text "Galerie NAKANAI" -scale xl
+line label -text "Galerie Nakanaï" -scale xl
   2248.0 -5146.0
   2280.0 -5144.0 2362.0 -5270.0 2374.0 -5296.0
   2386.0 -5322.0 2506.0 -5550.0 2550.0 -5554.0
@@ -6599,6 +6599,10 @@ line wall
   3551.0 -5067.75 3560.25 -5062.5 3559.25 -5057.0
   smooth off
 endline
+
+# 2026-12-24 : labels et indications ajoutés
+
+point 2759.8 -5103.6 label -align t -text "<center><bf>Nymphe Émue"
 
 endscrap
 

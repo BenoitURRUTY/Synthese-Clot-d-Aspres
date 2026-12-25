@@ -1,0 +1,15 @@
+# Galeries dessinées mais jamais mesurées : cheminement repris le 2026-12-25 sur l'axe du dessin Therion.
+# Plan seul : aucune cote d'altitude connue, visées laissées horizontales. Marquées « approximate ».
+# declination 0 : les azimuts viennent du dessin géoréférencé, pas d'une boussole (convergence des méridiens, +1,87°, comprise).
+
+# dessin retour_actif
+centerline
+  units length metres
+  units compass clino degrees
+  declination 0 degrees
+  flags approximate
+  data normal from to length compass clino
+  1_4            Dra_1            17.16   99.3   0
+  Dra_1          Dra_2             8.25   15.9   0
+  Dra_2          Dra_3             3.14   65.3   0
+endcenterline

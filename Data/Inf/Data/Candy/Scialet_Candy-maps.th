@@ -7,14 +7,13 @@ encoding  utf-8
 map MP-Scialet_Candy-plan-tot -title "Scialet Candy - Grotte à Cédric"
   candy_entree
   break
+  SP-Candy-16
+  break
   candy_transfauge
   break
   candy_sirocco
   break
-  candy_Nino_Ferrer
-
-
-  break
+  # 2026-12-25 : candy_Nino_Ferrer retiré, même galerie que SP-Candy-13 (18 stations communes), qui est plus complet
   SP-Candy-1
   break
   SP-Candy-2
@@ -23,11 +22,21 @@ map MP-Scialet_Candy-plan-tot -title "Scialet Candy - Grotte à Cédric"
   break
   SP-Candy-4
   break
+  SP-Candy-19
+  break
+  SP-Candy-18
+  break
   SP-Candy-5
+  break
+  SP-Candy-24
   break 
   SP-Candy-6
   break 
   SP-Candy-7
+  break
+  SP-Candy-20
+  break 
+  SP-Candy-15
   break 
   SP-Candy-8
   break 
@@ -36,12 +45,20 @@ map MP-Scialet_Candy-plan-tot -title "Scialet Candy - Grotte à Cédric"
   SP-Candy-10
   break 
   SP-Candy-11
+  break
+  SP-Candy-22
+  break
+  SP-Candy-23
+  break
+  SP-Candy-17
   break 
   SP-Candy-12
   break 
   SP-Candy-13
   break
   SP-Candy-14
+  break
+  SP-Candy-21
 
 endmap
 # map MC-Scialet_Candy -title "Scialet Candy - Grotte à Cédric"

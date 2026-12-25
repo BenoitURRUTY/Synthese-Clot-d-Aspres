@@ -1,0 +1,27 @@
+# Galeries dessinées mais jamais mesurées : cheminement repris le 2026-12-25 sur l'axe du dessin Therion.
+# Plan seul : aucune cote d'altitude connue, visées laissées horizontales. Marquées « approximate ».
+# declination 0 : les azimuts viennent du dessin géoréférencé, pas d'une boussole (convergence des méridiens, +1,87°, comprise).
+
+# dessin reseau_sup
+centerline
+  units length metres
+  units compass clino degrees
+  declination 0 degrees
+  flags approximate
+  data normal from to length compass clino
+  9              Drs_1            29.30  246.6   0
+endcenterline
+
+# dessin riviere_menisque
+centerline
+  units length metres
+  units compass clino degrees
+  declination 0 degrees
+  flags approximate
+  data normal from to length compass clino
+  A              DrmA_1           16.25  117.3   0
+  DrmA_1         DrmA_2            7.43   72.2   0
+  DrmA_2         DrmA_3            2.92  150.9   0
+  DrmA_3         DrmA_4            4.03  211.6   0
+  DrmA_4         DrmA_5            2.24  118.4   0
+endcenterline

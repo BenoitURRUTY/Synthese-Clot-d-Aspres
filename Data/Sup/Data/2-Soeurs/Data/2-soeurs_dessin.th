@@ -1,0 +1,32 @@
+# Galeries dessinées mais jamais mesurées : cheminement repris le 2026-12-25 sur l'axe du dessin Therion.
+# Plan seul : aucune cote d'altitude connue, visées laissées horizontales. Marquées « approximate ».
+# declination 0 : les azimuts viennent du dessin géoréférencé, pas d'une boussole (convergence des méridiens, +1,87°, comprise).
+
+# dessin SP-Gre-3
+centerline
+  units length metres
+  units compass clino degrees
+  declination 0 degrees
+  flags approximate
+  data normal from to length compass clino
+  Grenoblois45   Dgr3_1            1.80   96.9   0
+  Dgr3_1         Dgr3_2            7.81   41.7   0
+  Dgr3_2         Dgr3_3           10.31  105.9   0
+  Dgr3_3         Dgr3_4            9.60  143.2   0
+  Dgr3_4         Dgr3_5           11.00  181.9   0
+  Dgr3_5         Dgr3_6            7.63  150.3   0
+  Dgr3_6         Dgr3_7            9.55  134.8   0
+  Dgr3_7         Dgr3_8            3.54  100.0   0
+endcenterline
+
+# dessin SP-Gre-1
+centerline
+  units length metres
+  units compass clino degrees
+  declination 0 degrees
+  flags approximate
+  data normal from to length compass clino
+  Grenoblois11   Dgr1_1            9.94  345.6   0
+  Dgr1_1         Dgr1_2            2.83   46.9   0
+  Dgr1_2         Dgr1_3            9.06   98.2   0
+endcenterline

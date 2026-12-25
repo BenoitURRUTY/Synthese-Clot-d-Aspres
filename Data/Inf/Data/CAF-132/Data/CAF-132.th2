@@ -28,7 +28,7 @@ line wall -close on -outline in
   -107.75 -21.0 -86.75 -17.5 -85.75 -24.5
 endline
 
-point 16.5 -160.0 remark -text "Jonction à la voie <br> <center> avec le CAF-131 ?" -align right -scale xs
+point 16.5 -160.0 remark -text "Jonction à la voix <br> <center> avec le CAF-131 ?" -align right -scale xs
 
 point 66.75 95.5 air-draught -orientation 87.9 -subtype "winter"
 
@@ -44,7 +44,7 @@ point -50.0 -150.5 air-draught -orientation 344.3 -subtype "summer"
 
 point 76.5 35.0 entrance -orientation 259.8
 
-point 46.25 -13.75 label -text "<bf>CAF-132" -align right -scale xl
+point 46.25 -13.75 label -text "<center><bf>la Chambre Froide<br>CAF-132" -align right -scale xl
 
 line wall
   -21.5 -93.5
@@ -1737,7 +1737,7 @@ line label -id l532-1067-2838 -close on
   smooth off
 endline
 
-point 1022.0 2796.0 label -text "Arret topo =<br><center>voute mouillante ?" -align left
+point 1022.0 2796.0 label -text "Arrêt topo =<br><center>voûte mouillante ?" -align left
 
 point 1035.5 2266.25 label -text "R2" -align left
 
@@ -2619,7 +2619,7 @@ line contour -id l356-199-2459 -close on
   200.57 2464.62 198.75 2465.5 197.25 2465.25
 endline
 
-point 207.75 2487.5 label -text "La gouille coûteuse<br><center>du desobstructeur" -scale tiny -align top-right
+point 207.75 2487.5 label -text "La gouille coûteuse<br><center>du désobstructeur" -scale tiny -align top-right
 
 line wall
   210.75 2460.0

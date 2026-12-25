@@ -304,6 +304,10 @@ point 3178.25 -792.1100000000001 station -name 1@2_soeursA
 
 point 3359.16 -877.3600000000001 station -name 0@2_soeursA
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 3641.4 -554.0 label -align t -text "<center><bf>scialet des<br>2 Soeurs"
+
 endscrap
 
 

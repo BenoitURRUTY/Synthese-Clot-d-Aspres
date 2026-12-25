@@ -52,9 +52,9 @@ data topofil from to length compass clino left right up down
                  A41                  A42    21.71   119.36   -12.29     0.00     0.00     0.00     0.00
                  A42                  A43    49.85   245.22     5.32     0.00     0.00     0.00     0.00
                  A43                  A44   157.41   217.21    -5.47     0.00     0.00     0.00     0.00
-                 A44                  A45    89.72   201.94     1.48     0.00     0.00     0.00     0.00
-                 A45                  A46   115.09   225.00     6.34     0.00     0.00     0.00     0.00
-                 A46                  A47   144.04   151.04    19.20     0.00     0.00     0.00     0.00
+# détaillée dans Bourrasque_ancien_plan.th :                  A44                  A45    89.72   201.94     1.48     0.00     0.00     0.00     0.00
+# détaillée dans Bourrasque_ancien_plan.th :                  A45                  A46   115.09   225.00     6.34     0.00     0.00     0.00     0.00
+# détaillée dans Bourrasque_ancien_plan.th :                  A46                  A47   144.04   151.04    19.20     0.00     0.00     0.00     0.00
                  A47                  A48    49.06   181.97    46.88     0.00     0.00     0.00     0.00
                  A23                  A49   191.74    32.91    12.53     0.00     0.00     0.00     0.00
                  A49                  A50    26.42    87.27   -23.17     0.00     0.00     0.00     0.00
@@ -90,4 +90,5 @@ endcenterline
 
 
 
+input Bourrasque_ancien_plan.th
 endsurvey

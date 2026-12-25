@@ -568,31 +568,33 @@ centerline
   date 1989
 
   units length feet
+# 2026-12-25 : pentes ajoutées d'après les cotes de l'ancien plan (Enrages8 -263 repris du projet,
+# -318 au puits en Grenoblois37, E60 en Grenoblois39, -204 en Grenoblois42). Avant : toutes les pentes à 0.
 data topofil from to length compass clino left right up down
-                  Enrages8                   Grenoblois2    76.05   257.66     0.00     0.00     0.00     0.00     0.00
-                  Grenoblois2                   Grenoblois3    77.32   277.77     0.00     0.00     0.00     0.00     0.00
-                  Grenoblois3                   Grenoblois4    19.70   315.00     0.00     0.00     0.00     0.00     0.00
-                  Grenoblois4                   Grenoblois5    95.05   261.57     0.00     0.00     0.00     0.00     0.00
-                  Grenoblois5                   Grenoblois6    46.23   298.50     0.00     0.00     0.00     0.00     0.00
-                  Grenoblois6                   Grenoblois7    21.02   276.34     0.00     0.00     0.00     0.00     0.00
-                  Grenoblois7                   Grenoblois8    12.82   354.81     0.00     0.00     0.00     0.00     0.00
-                  Grenoblois8                   Grenoblois9    42.68   315.00     0.00     0.00     0.00     0.00     0.00
-                  Grenoblois9                  Grenoblois10    44.20   256.33     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois10                  Grenoblois11    82.64   330.55     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois11                  Grenoblois12    28.55   206.57     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois12                  Grenoblois13    70.66   284.26     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois13                  Grenoblois14    52.94   254.74     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois14                  Grenoblois15    96.64   335.90     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois15                  Grenoblois16    51.13   309.47     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois16                  Grenoblois17    20.57    16.39     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois17                  Grenoblois18    35.36   336.80     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois18                  Grenoblois19   105.91   226.33     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois19                  Grenoblois20    61.17   146.61     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois20                  Grenoblois21    82.25   171.07     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois21                  Grenoblois22    18.72   119.74     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois22                  Grenoblois23    19.21   205.02     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois23                  Grenoblois24    66.33   147.14     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois24                  Grenoblois25    42.95   180.00     0.00     0.00     0.00     0.00     0.00
+             Enrages8            Grenoblois2    76.69   257.66    -7.39     0.00     0.00     0.00     0.00
+          Grenoblois2            Grenoblois3    77.97   277.77    -7.39     0.00     0.00     0.00     0.00
+          Grenoblois3            Grenoblois4    19.86   315.00    -7.39     0.00     0.00     0.00     0.00
+          Grenoblois4            Grenoblois5    95.85   261.57    -7.39     0.00     0.00     0.00     0.00
+          Grenoblois5            Grenoblois6    46.62   298.50    -7.39     0.00     0.00     0.00     0.00
+          Grenoblois6            Grenoblois7    21.20   276.34    -7.39     0.00     0.00     0.00     0.00
+          Grenoblois7            Grenoblois8    12.93   354.81    -7.39     0.00     0.00     0.00     0.00
+          Grenoblois8            Grenoblois9    43.04   315.00    -7.39     0.00     0.00     0.00     0.00
+          Grenoblois9           Grenoblois10    44.57   256.33    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois10           Grenoblois11    83.33   330.55    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois11           Grenoblois12    28.79   206.57    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois12           Grenoblois13    71.25   284.26    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois13           Grenoblois14    53.38   254.74    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois14           Grenoblois15    97.45   335.90    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois15           Grenoblois16    51.56   309.47    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois16           Grenoblois17    20.74    16.39    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois17           Grenoblois18    35.66   336.80    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois18           Grenoblois19   106.80   226.33    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois19           Grenoblois20    61.68   146.61    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois20           Grenoblois21    82.94   171.07    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois21           Grenoblois22    18.88   119.74    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois22           Grenoblois23    19.37   205.02    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois23           Grenoblois24    66.88   147.14    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois24           Grenoblois25    43.31   180.00    -7.39     0.00     0.00     0.00     0.00
                  Grenoblois25                  Grenoblois26    78.50   336.47     0.00     0.00     0.00     0.00     0.00
                  Grenoblois26                  Grenoblois27    38.18    19.54     0.00     0.00     0.00     0.00     0.00
                  Grenoblois27                  Grenoblois28    46.21   348.41     0.00     0.00     0.00     0.00     0.00
@@ -603,13 +605,13 @@ data topofil from to length compass clino left right up down
                  Grenoblois32                  Grenoblois33    36.06    33.18     0.00     0.00     0.00     0.00     0.00
                  Grenoblois33                  Grenoblois34    38.92   342.65     0.00     0.00     0.00     0.00     0.00
                  Grenoblois34                  Grenoblois35    41.67    77.12     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois25                  Grenoblois36    64.21   130.60     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois36                  Grenoblois37    57.72   195.15     0.00     0.00     0.00     0.00     0.00
+         Grenoblois25           Grenoblois36    64.75   130.60    -7.39     0.00     0.00     0.00     0.00
+         Grenoblois36           Grenoblois37    58.20   195.15    -7.39     0.00     0.00     0.00     0.00
                  Grenoblois37                  Grenoblois38   146.92   185.44     0.00     0.00     0.00     0.00     0.00
                  Grenoblois38                  Grenoblois39    57.63   161.20     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois39                  Grenoblois40    79.62    97.54     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois40                  Grenoblois41    44.12   125.36     0.00     0.00     0.00     0.00     0.00
-                 Grenoblois41                  Grenoblois42    56.16   108.06     0.00     0.00     0.00     0.00     0.00
+         Grenoblois39           Grenoblois40   212.34    97.54    67.98     0.00     0.00     0.00     0.00
+         Grenoblois40           Grenoblois41    73.72   125.36    53.24     0.00     0.00     0.00     0.00
+         Grenoblois41           Grenoblois42   130.78   108.06    64.57     0.00     0.00     0.00     0.00
                  Grenoblois39                  Grenoblois43    55.73   178.81     0.00     0.00     0.00     0.00     0.00
                  Grenoblois43                  Grenoblois44    72.92   103.82     0.00     0.00     0.00     0.00     0.00
                  Grenoblois44                  Grenoblois45    52.14   106.82     0.00     0.00     0.00     0.00     0.00
@@ -632,4 +634,6 @@ data topofil from to length compass clino left right up down
                  Grenoblois61                  Grenoblois62    42.36     9.46     0.00     0.00     0.00     0.00     0.00
 
 endcenterline
+input 2-soeurs_ancien_plan.th
+input 2-soeurs_dessin.th
 endsurvey

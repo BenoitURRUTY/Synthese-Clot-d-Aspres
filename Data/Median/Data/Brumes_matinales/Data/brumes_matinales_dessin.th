@@ -1,0 +1,82 @@
+# Galeries dessinées mais jamais mesurées : cheminement repris le 2026-12-25 sur l'axe du dessin Therion.
+# Plan seul : aucune cote d'altitude connue, visées laissées horizontales. Marquées « approximate ».
+# declination 0 : les azimuts viennent du dessin géoréférencé, pas d'une boussole (convergence des méridiens, +1,87°, comprise).
+
+# dessin SP-BM-7
+centerline
+  units length metres
+  units compass clino degrees
+  declination 0 degrees
+  flags approximate
+  data normal from to length compass clino
+  55             Db755_1          11.74  280.7   0
+  Db755_1        Db755_2           4.24  316.9   0
+  Db755_2        Db755_3           9.33  263.7   0
+endcenterline
+
+# dessin SP-BM-7
+centerline
+  units length metres
+  units compass clino degrees
+  declination 0 degrees
+  flags approximate
+  data normal from to length compass clino
+  74             Db774_1           3.85  236.2   0
+  Db774_1        Db774_2           6.95  302.1   0
+  Db774_2        Db774_3           4.95   46.9   0
+  Db774_3        Db774_4           6.00    1.9   0
+  Db774_4        Db774_5          17.87  289.8   0
+  Db774_5        Db774_6           7.28  345.9   0
+  Db774_6        Db774_7           6.52    6.3   0
+  Db774_7        Db774_8           3.20  310.5   0
+  Db774_8        Db774_9           4.27   22.4   0
+  Db774_9        Db774_10          4.12  347.8   0
+  Db774_10       Db774_11          7.65   80.6   0
+  Db774_11       Db774_12          8.60   37.4   0
+  Db774_12       Db774_13          9.51    4.9   0
+endcenterline
+
+# dessin SP-BM-3
+centerline
+  units length metres
+  units compass clino degrees
+  declination 0 degrees
+  flags approximate
+  data normal from to length compass clino
+  317            Db3317_1          5.58  334.6   0
+  Db3317_1       Db3317_2         11.40  309.7   0
+  Db3317_2       Db3317_3         14.58    7.8   0
+  Db3317_3       Db3317_4          6.58  353.1   0
+  Db3317_4       Db3317_5          3.20   53.2   0
+  Db3317_5       Db3317_6          2.83  316.9   0
+  Db3317_6       Db3317_7          4.72  303.9   0
+  Db3317_7       Db3317_8         14.14  263.7   0
+  Db3317_8       Db3317_9          8.02  275.5   0
+  Db3317_9       Db3317_10         3.54  316.9   0
+  Db3317_10      Db3317_11         2.50  271.9   0
+  Db3317_11      Db3317_12         3.61  238.2   0
+  Db3317_12      Db3317_13        13.09  135.3   0
+  Db3317_13      Db3317_14         3.54  173.7   0
+  Db3317_14      Db3317_15         3.54  136.9   0
+  Db3317_15      Db3317_16        14.50   91.9   0
+endcenterline
+
+# dessin SP-BM-3
+centerline
+  units length metres
+  units compass clino degrees
+  declination 0 degrees
+  flags approximate
+  data normal from to length compass clino
+  30             Db330_1          12.31  178.4   0
+  Db330_1        Db330_2           8.25  195.9   0
+  Db330_2        Db330_3          10.55  213.3   0
+  Db330_3        Db330_4          15.00  181.9   0
+  Db330_4        Db330_5           6.40  220.5   0
+  Db330_5        Db330_6           5.22  255.2   0
+  Db330_6        Db330_7           5.15  210.9   0
+  Db330_7        Db330_8           6.52  239.4   0
+  Db330_8        Db330_9          26.58  186.2   0
+  Db330_9        Db330_10          2.92  122.8   0
+  Db330_10       Db330_11          8.00   91.9   0
+endcenterline

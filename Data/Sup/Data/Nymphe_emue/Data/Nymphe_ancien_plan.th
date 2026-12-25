@@ -1,0 +1,902 @@
+# Galeries sans données d'origine, numérisées le 2026-12-25 sur l'ancien plan « Aspres 7 » (réseau supérieur, Nm 89)
+# à l'échelle du plan ; cotes lues sur la coupe « Clot d_Aspres_07 » et sur le plan, interpolées entre deux repères.
+# Visées marquées « approximate ». Stations « _fin » : le plan montre une jonction, laissée ouverte exprès
+# (la refermer sur le même plan créerait une boucle à 0 % sans valeur de contrôle).
+
+centerline
+  # l'Étage d'en bas
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  M4             Eb_1              3.02   218.2    -1.91
+  Eb_1           Eb_2              6.34   243.9    -4.01
+  Eb_2           Eb_3              9.49   233.1    -6.00
+  Eb_3           Eb_4              6.81   248.2    -4.31
+  Eb_4           Eb_5              7.82   284.0    -4.95
+  Eb_5           Eb_6              5.66   333.4    -3.58
+  Eb_6           Eb_ea             7.59     0.0    -4.80
+  Eb_ea          Eb_8              9.06   282.1    -5.73
+  Eb_8           Eb_9              9.40   289.7    -5.95
+  Eb_9           Eb_10             3.51   295.6    -2.22
+endcenterline
+
+centerline
+  # Étage d'en bas, branche nord
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Eb_ea          Ec_1              5.66    26.6     0.00
+  Ec_1           Ec_2              5.44    35.5     0.00
+  Ec_2           Ec_3              7.40    20.0     0.00
+  Ec_3           Ec_4              6.81    21.8     0.00
+  Ec_4           Ec_5              5.06     0.0     0.00
+  Ec_5           Ec_6              3.23   281.3     0.00
+endcenterline
+
+centerline
+  # Réseau du Trou Noir
+  # remplace la visée directe M3 - M4
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  M3             Tn_1             10.23    78.2    -0.63
+  Tn_1           Tn_2              8.94   135.0    -0.55
+  Tn_2           Tn_3              9.90   116.6    -0.61
+  Tn_3           Tn_4              8.22   112.6    -0.50
+  Tn_4           Tn_5              8.79   149.7    -0.54
+  Tn_5           Tn_6              9.68    78.7    -0.59
+  Tn_6           M4               15.17    87.2    -0.93
+endcenterline
+
+centerline
+  # remplace la visée directe M2 - M3
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  M2             To_1             12.67     0.6     0.24
+  To_1           To_2             13.04    14.0     0.25
+  To_2           To_3              7.82   346.0     0.15
+  To_3           To_4              9.49   323.1     0.18
+  To_4           M3                9.47   349.1     0.18
+endcenterline
+
+centerline
+  # remplace la visée directe M5 - M6
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  M5             Tp_1              4.57   143.4     0.58
+  Tp_1           Tp_wa            10.60   162.6     1.34
+  Tp_wa          Tp_3              9.21   105.9     1.16
+  Tp_3           Tp_4              8.94    98.1     1.13
+  Tp_4           M6                3.60   349.8     0.46
+endcenterline
+
+centerline
+  # branche est du Trou Noir
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Tp_wa          Wi_1              5.40   249.4     0.00
+  Wi_1           Wi_2              4.47   225.0     0.00
+  Wi_2           Wi_3              7.69   170.5     0.00
+  Wi_3           Wi_4              7.16   135.0     0.00
+  Wi_4           Wi_5              6.60   163.3     0.00
+  Wi_5           Wi_6             10.43   166.0     0.00
+  Wi_6           Wi_7             10.43   166.0     0.00
+  Wi_7           Wi_8              5.78   190.1     0.00
+endcenterline
+
+centerline
+  # remplace la visée directe A94 - A95
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A94            Tq_1              9.30   311.0    10.88
+  Tq_1           Tq_xa             5.83   347.5     6.82
+  Tq_xa          A95              11.92   313.1    13.94
+endcenterline
+
+centerline
+  # PR -315
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A95            Tr_1              6.50     9.9    -2.11
+  Tr_1           Tr_xb            10.20   352.9    -3.31
+  Tr_xb          Tr_3             15.19     2.4    -4.93
+  Tr_3           Tr_4              5.40    20.6    -1.75
+  Tr_4           Tr_5              3.23   348.7    -1.05
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Tr_xb          Ts_1              8.22   270.0     0.00
+  Ts_1           Ts_2             14.04   277.8     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Tq_xa          Tt_1              8.99    50.7     0.00
+  Tt_1           Tt_2              9.40    70.3     0.00
+endcenterline
+
+centerline
+  # Dernière séance du Scal, -380
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A94            Sc_1              7.80   227.4    -4.96
+  Sc_1           Sc_2              6.26   225.0    -3.98
+  Sc_2           Sc_3              7.69   260.5    -4.89
+  Sc_3           Sc_4              6.72   228.8    -4.28
+  Sc_4           Sc_5              5.22   256.0    -3.32
+  Sc_5           Sc_6              5.66   296.6    -3.60
+  Sc_6           Sc_7              6.45   258.7    -4.10
+  Sc_7           Sc_8             12.90   281.3    -8.20
+  Sc_8           Sc_9              7.64   294.4    -4.86
+  Sc_9           Sc_10             5.83   229.4    -3.71
+  Sc_10          Sc_11             4.24   296.6    -2.70
+  Sc_11          Sc_12             7.16   315.0    -4.55
+  Sc_12          Sc_sa             3.69   329.0    -2.35
+  Sc_sa          Sc_14             8.22   180.0    -1.71
+  Sc_14          Sc_15             7.59   180.0    -1.58
+  Sc_15          Sc_16             5.10   240.3    -1.06
+  Sc_16          Sc_17             3.16   233.1    -0.66
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Sc_sa          Sd_1              5.83   310.6     0.00
+  Sd_1           Sd_2              3.85   260.5     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A94            Se_1              5.83   154.9     0.00
+  Se_1           Se_2              8.49   153.4     0.00
+  Se_2           Se_3              7.93   151.4     0.00
+  Se_3           Se_4              6.72    41.2     0.00
+endcenterline
+
+centerline
+  # galerie est de l'Étage, vers le P50
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  M2             Af_1             10.20   172.1    -6.51
+  Af_1           Af_2              9.40   160.3    -6.01
+  Af_2           Af_3             11.66   192.5    -7.45
+  Af_3           Af_4              7.64   155.6    -4.88
+  Af_4           Af_5              4.82   156.8    -3.08
+  Af_5           Af_6              7.16   135.0    -4.57
+  Af_6           Af_7              6.26   135.0    -4.00
+  Af_7           Af_8              6.36    84.3    -4.06
+  Af_8           Af_fin            8.21    47.2    -5.25
+endcenterline
+
+centerline
+  # Galerie Bob-Nico
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A88            Bo_1              4.56    74.0     6.67
+  Bo_1           Bo_2             10.14    86.4     0.57
+  Bo_2           Bo_3             12.79    98.5     0.72
+  Bo_3           Bo_4             12.71    95.7     0.71
+  Bo_4           Bo_ba             8.94    98.1     0.00
+  Bo_ba          Bo_6              7.62    94.8     0.97
+  Bo_6           Bo_7             11.05   113.6     1.40
+  Bo_7           Bo_8             11.46    96.3     1.45
+  Bo_8           Bo_9             15.19    92.4     1.93
+  Bo_9           Bo_10             9.40   109.7     1.19
+  Bo_10          Bo_11            12.46   114.0     1.58
+  Bo_11          Bo_12            11.66   130.6     1.48
+  Bo_12          Bo_13             8.94   135.0    -0.95
+  Bo_13          Bo_14             7.69   170.5    -0.82
+  Bo_14          Bo_15            12.67    87.1    -1.35
+  Bo_15          Bo_16            10.37    37.6    -1.10
+  Bo_16          Bo_17             8.49    63.4    -0.90
+  Bo_17          Bo_18             7.40    20.0    -0.79
+  Bo_18          Bo_bb            10.30    79.4    -1.09
+  Bo_bb          Bo_20            10.81    69.4     2.23
+  Bo_20          Bo_21            12.71    95.7     2.63
+  Bo_21          Bo_22            16.97   116.6     3.51
+  Bo_22          Bo_23             6.45   101.3     1.33
+  Bo_23          Bo_24             5.83    49.4     1.20
+  Bo_24          Bo_25            16.46   177.8     3.40
+  Bo_25          Bo_bc            17.89   188.1     3.70
+  Bo_bc          Bo_27            11.46   173.7     2.68
+  Bo_27          Bo_28             5.66   153.4     1.32
+endcenterline
+
+centerline
+  # Bob-Nico, -307
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Bo_bc          Bp_1              6.36    95.7     3.06
+  Bp_1           Bp_2             10.20   119.7     4.91
+  Bp_2           Bp_3              9.40    70.3     4.52
+  Bp_3           Bp_4              5.22   104.0     2.51
+endcenterline
+
+centerline
+  # P30 + P30
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Bo_ba          Bq_1              5.44   215.5     0.00
+  Bq_1           Bq_2              7.07   243.4     0.00
+  Bq_2           Bq_3              0.89   270.0   -59.00
+  Bq_3           Bq_fin           17.83   273.5    -2.44
+endcenterline
+
+centerline
+  # P15, P9
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Bo_bb          Br_1              6.33    36.9    -1.00
+  Br_1           Br_2              6.33   270.0   -18.00
+endcenterline
+
+centerline
+  # Fist Playa Club
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A69            Fp_1              2.49   312.3     2.00
+  Fp_1           Fp_2              7.64   245.6     1.75
+  Fp_2           Fp_3             10.20   240.3     2.34
+  Fp_3           Fp_4              9.88   230.2     2.26
+  Fp_4           Fp_5             11.54   260.5     2.65
+endcenterline
+
+centerline
+  # galerie Nakanai fossile, point I
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A70            Fq_1              6.19    22.2     3.87
+  Fq_1           Fq_2              8.79    30.3     5.51
+  Fq_2           Fq_3              7.72    35.0     4.84
+  Fq_3           Fq_4             10.00    55.3     6.27
+  Fq_4           Fq_5              9.49    53.1     5.94
+  Fq_5           Fq_fa             4.24    26.6     2.66
+  Fq_fa          Fq_7              7.72    35.0     4.84
+  Fq_7           Fq_8              8.10    51.3     5.07
+  Fq_8           Fq_9              5.44    35.5     3.41
+  Fq_9           Fq_10             6.00    18.4     3.76
+  Fq_10          Fq_fin            6.59    32.0     4.13
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A78            Fr_1              5.76   318.4     6.70
+  Fr_1           Fr_fb             5.44   305.5     6.33
+  Fr_fb          Fr_3              6.99   264.8     8.13
+  Fr_3           Fr_4              6.45   258.7     7.50
+  Fr_4           Fr_5              7.38   239.0     8.58
+  Fr_5           Fr_fin            3.41   291.8     3.96
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A78            Fs_1              7.34    70.8    11.76
+  Fs_1           Fs_2              5.83   319.4     9.34
+  Fs_2           Fs_3              5.10   299.7     8.17
+  Fs_3           Fs_4              6.81   291.8    10.91
+  Fs_4           Fs_5              4.00   341.6     6.41
+  Fs_5           Fs_6              3.41   338.2     5.46
+  Fs_6           Fs_7              4.24    63.4     6.80
+  Fs_7           Fs_8              5.22    76.0     8.36
+  Fs_8           Fs_fin            3.20    37.4     5.12
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Fr_fb          Ft_1              6.99   174.8    -3.91
+  Ft_1           Ft_2              6.45   168.7    -3.61
+  Ft_2           Ft_3              2.83   153.4    -1.58
+  Ft_3           Ft_fin            3.30   170.8    -1.84
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A77            Fu_1              5.83   320.8     6.49
+  Fu_1           Fu_2              8.51   318.0     9.47
+  Fu_2           Fu_3              5.10   277.1     5.67
+  Fu_3           Fu_4              5.40   249.4     6.01
+  Fu_4           Fu_5              4.43   266.7     4.93
+  Fu_5           Fu_fin            5.88   334.5     6.55
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A76            Fv_1              6.39   312.9    12.43
+  Fv_1           Fv_2              6.72   318.8    13.07
+  Fv_2           Fv_3              4.24   333.4     8.25
+  Fv_3           Fv_fin            2.61   346.0     5.07
+endcenterline
+
+centerline
+  # Galerie Nakanai supérieure
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A77            Nk_1              6.38   208.6     1.69
+  Nk_1           Nk_2              5.69   180.0     1.51
+  Nk_2           Nk_ka             6.23   204.0     1.65
+  Nk_ka          Nk_4              6.50   256.5     1.72
+  Nk_4           Nk_5              5.16   258.7     1.37
+  Nk_5           Nk_6              4.05   231.3     1.07
+  Nk_6           Nk_7              7.82   194.0     2.07
+  Nk_7           Nk_8             12.79   261.5     3.38
+  Nk_8           Nk_9              8.22   247.4     2.18
+  Nk_9           Nk_10             7.38   211.0     1.95
+  Nk_10          Nk_11             8.22   202.6     2.18
+  Nk_11          Nk_12            10.60   197.4     2.81
+  Nk_12          Nk_13             5.44   234.5     1.44
+  Nk_13          Nk_14             7.21   195.3     1.91
+  Nk_14          Nk_15            11.40   183.2     3.02
+  Nk_15          Nk_16             7.82   166.0     2.07
+  Nk_16          Nk_17             9.88   140.2     2.61
+  Nk_17          Nk_18            10.81   159.4     2.86
+  Nk_18          Nk_19             7.16   135.0     1.89
+  Nk_19          Nk_20             3.85   170.5     1.02
+  Nk_20          Nk_21             6.96   270.0     1.84
+  Nk_21          Nk_fin            6.55   308.2     1.73
+endcenterline
+
+centerline
+  # Galerie de Bagdad Café
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Nk_ka          Bg_1              6.36    84.3     7.04
+  Bg_1           Bg_2              8.00   108.4     8.87
+  Bg_2           Bg_3              3.76   109.7     4.17
+  Bg_3           Bg_4              1.52    90.0    20.00
+  Bg_4           Bg_5              5.83   167.5     0.33
+  Bg_5           Bg_6              7.38   211.0     0.42
+  Bg_6           Bg_ga             4.24   243.4     0.24
+  Bg_ga          Bg_8              8.51   228.0     0.36
+  Bg_8           Bg_9              7.38   211.0     0.31
+  Bg_9           Bg_gb             7.72   215.0     0.33
+  Bg_gb          Bg_11             7.07   190.3    -0.27
+  Bg_11          Bg_12             9.82   255.1    -0.37
+  Bg_12          Bg_13             5.73   173.7    -0.22
+  Bg_13          Bg_14             4.00   161.6    -0.15
+  Bg_14          Bg_15             0.36   225.0    -9.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Bg_ga          Bh_1              7.38   301.0     0.16
+  Bh_1           Bh_2              7.69   279.5     0.17
+  Bh_2           Bh_3              7.62   221.6     0.17
+  Bh_3           Bh_4              6.60   163.3     0.15
+  Bh_4           Bh_5              4.94   230.2     0.11
+  Bh_5           Bh_6              6.33   126.9     0.14
+  Bh_6           Bh_fin            4.60   164.1     0.10
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Bg_ga          Bi_1              5.10   150.3     1.83
+  Bi_1           Bi_2              4.94   129.8     1.78
+  Bi_2           Bi_3              5.22    76.0     1.88
+  Bi_3           Bi_4              6.45   101.3     2.32
+  Bi_4           Bi_5              8.88    85.9     3.19
+endcenterline
+
+centerline
+  # Galerie Nakanai
+  # remplace la visée directe A67 - A68
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A67            Nl_1              8.68   352.2    -1.61
+  Nl_1           Nl_2             11.93   328.0    -2.21
+  Nl_2           Nl_3             11.66   319.4    -2.16
+  Nl_3           Nl_la            13.04   346.0    -2.42
+  Nl_la          Nl_lb            15.19   357.6    -2.82
+  Nl_lb          A68              13.40   352.5    -2.49
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Nl_la          Nm_1              3.93   255.1     0.00
+  Nm_1           Nm_2              8.32   261.3     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Nl_lb          Nn_1              2.60    60.9     0.00
+  Nn_1           Nn_2              6.28    40.1     0.00
+endcenterline
+
+centerline
+  # Galerie du Provençal, -340
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A67            Pv_1              7.44   237.0     2.24
+  Pv_1           Pv_2              6.99   275.2     2.11
+  Pv_2           Pv_3              5.73   263.7     1.73
+  Pv_3           Pv_4             11.40   250.6     3.44
+  Pv_4           Pv_5             11.40   303.7     3.44
+  Pv_5           Pv_6             14.27   282.8     4.30
+  Pv_6           Pv_7              9.40   289.7     2.84
+  Pv_7           Pv_8             11.31   333.4     3.41
+  Pv_8           Pv_9             10.30   259.4     3.11
+  Pv_9           Pv_va             4.47   261.9     1.35
+  Pv_va          Pv_11             8.60   234.0     0.00
+  Pv_11          Pv_vb            10.60   197.4     0.00
+  Pv_vb          Pv_13            12.71   185.7     4.22
+  Pv_13          Pv_14             8.94   171.9     2.97
+  Pv_14          Pv_15             4.47   171.9     1.48
+  Pv_15          Pv_16             4.00   251.6     1.33
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Pv_va          Pw_1              8.00   161.6     0.00
+  Pw_1           Pw_2              7.62   175.2     0.00
+  Pw_2           Pw_3              4.56   236.3     0.00
+  Pw_3           Pw_4              7.07   280.3     0.00
+  Pw_4           Pw_fin            2.83   296.6     0.00
+endcenterline
+
+centerline
+  # Galerie Nakanai
+  # remplace la visée directe A66 - A67
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A66            Cr_1              6.04   356.6    -1.05
+  Cr_1           Cr_2              8.10   321.3    -1.41
+  Cr_2           Cr_ca             8.05   315.0    -1.40
+  Cr_ca          Cr_4              8.05    45.0    -1.40
+  Cr_4           Cr_5              8.49    63.4    -1.48
+  Cr_5           Cr_6              8.94    45.0    -1.56
+  Cr_6           Cr_7             11.66    12.5    -2.03
+  Cr_7           Cr_cb            11.66    12.5    -2.03
+  Cr_cb          Cr_9              9.88   309.8    -1.72
+  Cr_9           A67               9.82   294.4    -1.71
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Cr_cb          Cs_cc             7.93    61.4     1.29
+  Cs_cc          Cs_2              6.33   180.0     1.03
+  Cs_2           Cs_3             11.38   180.0     1.85
+  Cs_3           Cs_4              8.88   184.1     1.44
+  Cs_4           Cs_5              7.38   211.0     1.20
+  Cs_5           Cs_6              5.83   229.4     0.95
+  Cs_6           Cs_7              6.33   180.0     1.03
+  Cs_7           Cs_8              4.56   213.7     0.74
+  Cs_8           Cs_9              6.60   196.7     1.07
+  Cs_9           Cs_10             4.00   198.4     0.65
+  Cs_10          Cs_fin            6.92   239.6     1.12
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Cs_cc          Ct_1              7.62   355.2     0.00
+  Ct_1           Ct_cd             7.16    45.0     0.00
+  Ct_cd          Ct_3              4.56   326.3     0.00
+  Ct_3           Ct_4              5.83    40.6     0.00
+  Ct_4           Ct_5              3.79    90.0     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Ct_cd          Cu_1              7.82   104.0     0.00
+  Cu_1           Cu_2              8.94    98.1     0.00
+  Cu_2           Cu_3              7.82   104.0     0.00
+endcenterline
+
+centerline
+  # Crac Boum Hue, -332
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Cr_ca          Cv_1              6.99   264.8     3.31
+  Cv_1           Cv_2              6.99   264.8     3.31
+  Cv_2           Cv_3             10.47   205.0     4.97
+  Cv_3           Cv_ce            10.77   220.2     5.11
+  Cv_ce          Cv_5              7.21   254.7     3.45
+  Cv_5           Cv_6              6.36   264.3     3.04
+  Cv_6           Cv_7             12.65   270.0     6.04
+  Cv_7           Cv_8             11.46   263.7     5.47
+endcenterline
+
+centerline
+  # E7
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Cv_ce          Cw_1              9.40   222.3     0.00
+  Cw_1           Cw_2              5.10   187.1     0.00
+  Cw_2           Cw_3              5.40   249.4     0.00
+  Cw_3           Cw_4              1.79   225.0     7.00
+  Cw_4           Cw_5              5.22   256.0     0.00
+  Cw_5           Cw_6              4.94   230.2     0.00
+  Cw_6           Cw_7              4.24   243.4     0.00
+endcenterline
+
+centerline
+  # la Mystérieuse Lucarne
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Cv_ce          Lu_1              5.73   186.3    -0.64
+  Lu_1           Lu_2              4.05   141.3    -0.45
+  Lu_2           Lu_3              8.10   141.3    -0.91
+  Lu_3           Lu_ma             2.28   146.3     2.00
+  Lu_ma          Lu_5              8.10   218.7     0.60
+  Lu_5           Lu_6              6.33   233.1     0.47
+  Lu_6           Lu_7             11.66   220.6     0.86
+  Lu_7           Lu_8             10.43   194.0     0.77
+  Lu_8           Lu_mb             4.00   161.6     0.30
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Lu_ma          Lv_1              6.33    53.1     0.00
+  Lv_1           Lv_2              9.21    74.1     0.00
+  Lv_2           Lv_3              7.93    61.4     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Lu_mb          Lw_1             11.66    49.4     1.67
+  Lw_1           Lw_2              7.38    59.0     1.05
+  Lw_2           Lw_3             11.66    40.6     1.67
+  Lw_3           Lw_4              8.10    38.7     1.16
+  Lw_4           Lw_mc            10.20    60.3     1.46
+endcenterline
+
+centerline
+  # étroit vers la salle Bite
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Lw_mc          Lx_1              8.10   128.7     0.47
+  Lx_1           Lx_2             11.66   130.6     0.67
+  Lx_2           Lx_3             13.34   121.4     0.77
+  Lx_3           Lx_4             10.14    93.6     0.58
+  Lx_4           Lx_5              8.91    96.5     0.51
+endcenterline
+
+centerline
+  # Galerie des P'tits Loups
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A125           Lo_1              4.58   289.2    12.00
+  Lo_1           Lo_2              7.62   274.8     6.00
+  Lo_2           Lo_3              6.51   240.9     3.09
+  Lo_3           Lo_4             10.14   183.6     4.81
+  Lo_4           Lo_5             10.81   200.6     5.12
+  Lo_5           Lo_6             10.88   234.5     5.16
+  Lo_6           Lo_na             5.97   238.0     2.83
+  Lo_na          Lo_8             16.70   245.4     6.39
+  Lo_8           Lo_9             10.81   249.4     4.14
+  Lo_9           Lo_nb             6.45   281.3     2.47
+  Lo_nb          Lo_11             6.36   275.7     1.96
+  Lo_11          Lo_12             5.83   220.6     1.80
+  Lo_12          Lo_13             4.05   218.7     1.25
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Lo_nb          Lp_1              4.00   198.4     0.00
+  Lp_1           Lp_2              6.33   233.1     0.00
+endcenterline
+
+centerline
+  # P20 et P35 vers la Lucarne
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Lo_na          Lq_1              4.05   321.3     1.46
+  Lq_1           Lq_2             13.21   343.3     4.76
+  Lq_2           Lq_3              9.63   336.8     3.47
+  Lq_3           Lq_4              4.56   326.3     1.64
+  Lq_4           Lq_5             10.43   256.0     3.76
+  Lq_5           Lq_6              7.62   274.8     2.74
+  Lq_6           Lq_7             11.05   246.4     3.98
+  Lq_7           Lq_8              6.45   281.3     2.32
+  Lq_8           Lq_9              5.22   256.0     1.88
+  Lq_9           Lq_10             2.54   264.3   -20.00
+  Lq_10          Lq_fin            6.33   272.3   -35.00
+endcenterline
+
+centerline
+  # Galerie Nakanai
+  # remplace la visée directe A65 - A66
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A64            Ce_1             12.93   212.8    -2.98
+  Ce_1           Ce_2              8.00   251.6    -1.84
+  Ce_2           Ce_3              8.49   296.6    -1.95
+  Ce_3           Ce_4              9.63   293.2    -2.22
+  Ce_4           Ce_5              5.22   284.0    -1.20
+  Ce_5           Ce_6              8.94   315.0    -2.06
+  Ce_6           Ce_7             10.20   299.7    -2.35
+  Ce_7           Ce_8              7.69   279.5    -1.77
+  Ce_8           Ce_9              6.99   275.2    -1.61
+  Ce_9           A66               4.37   248.5    -1.01
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A65            Cf_1              7.99   193.1     0.00
+  Cf_1           Cf_2              8.94   188.1     0.00
+  Cf_2           Cf_3              6.18   149.2     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A65            Cg_1              4.82   244.3    -2.56
+  Cg_1           Cg_2              7.69   260.5    -4.09
+  Cg_2           Cg_3              6.81   291.8    -3.62
+  Cg_3           Cg_fin            5.34   311.8    -2.84
+endcenterline
+
+centerline
+  # Dédale Décor
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A139           Dd_1              7.76   299.1     0.00
+  Dd_1           Dd_2              4.05   321.3     0.00
+  Dd_2           Dd_3              8.22   337.4     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A138           De_1              4.63    49.7     0.00
+  De_1           De_2              7.69     9.5     0.00
+  De_2           De_da             4.60    15.9     0.00
+  De_da          De_4              6.45   348.7     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  De_da          Df_1              4.47    45.0     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A134           Dg_1              6.93   288.5     0.00
+  Dg_1           Dg_2              2.78   270.0     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A151           Dh_1              5.14   281.1     0.00
+  Dh_1           Dh_2              6.45   281.3     0.00
+  Dh_2           Dh_3              3.85   279.5     0.00
+  Dh_3           Dh_4              5.66   206.6     0.00
+endcenterline
+
+centerline
+  # P13
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A153           Di_1             10.16   300.1     0.00
+  Di_1           Di_2              7.82   194.0     0.00
+  Di_2           Di_3             11.46   173.7     0.00
+  Di_3           Di_4              5.66   153.4     0.00
+endcenterline
+
+centerline
+  # affluent de la Verna, -513
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A164           Ve_1              7.69   189.5   -10.25
+  Ve_1           Ve_ra            10.35   192.0   -13.79
+  Ve_ra          Ve_3              7.58   255.5    -7.92
+  Ve_3           Ve_4             15.23   274.8   -15.91
+  Ve_4           Ve_5             12.79   278.5   -13.36
+  Ve_5           Ve_6             12.65   270.0   -13.21
+  Ve_6           Ve_7             10.14   273.6   -10.59
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Ve_ra          Vf_1              9.14   194.4     0.00
+  Vf_1           Vf_2              7.62   274.8     0.00
+  Vf_2           Vf_3              7.69   279.5     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Jonction-2     Vg_1              7.40   290.0     0.00
+  Vg_1           Vg_2              8.00   288.4     0.00
+  Vg_2           Vg_3              9.63   293.2     0.00
+endcenterline
+
+centerline
+  # Réseau de la Verna, branche sud
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Jonction-12    Vh_1              9.21   285.9     1.11
+  Vh_1           Vh_2              6.33   233.1     0.77
+  Vh_2           Vh_3             10.73   225.0     1.30
+  Vh_3           Vh_4             12.71   185.7     1.54
+  Vh_4           Vh_5             11.46   263.7     1.39
+  Vh_5           Vh_6             11.38   180.0     1.38
+  Vh_6           Vh_7             10.88   234.5     1.32
+  Vh_7           Vh_8              9.12   236.3     1.10
+endcenterline
+
+centerline
+  # Réseau des Frangines, -162
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A13            Fg_1              3.30   170.4   -11.93
+  Fg_1           Fg_2              1.27   180.0    -5.00
+  Fg_2           Fg_3              2.50   135.0   -19.00
+  Fg_3           Fg_4              2.53   180.0    -8.00
+  Fg_4           Fg_5              2.07   217.6    -4.00
+  Fg_5           Fg_6              8.60   144.0    -7.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A16            Fh_1              6.53   337.6     0.00
+  Fh_1           Fh_2             10.60   287.4     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A8             Fi_1              9.02   357.9     0.00
+  Fi_1           Fi_2             10.14     3.6     0.00
+  Fi_2           Fi_3              4.10   261.1     0.00
+endcenterline
+
+centerline
+  # pied du puits Varey
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A7             Fj_1              6.50   202.8     0.00
+  Fj_1           Fj_2              7.19   151.6     0.00
+  Fj_2           Fj_3              7.38    59.0     0.00
+  Fj_3           Fj_4              8.94     8.1     0.00
+endcenterline
+

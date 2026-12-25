@@ -857,6 +857,10 @@ line wall
   smooth off
 endline
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 298.2 -3657.3 label -align t -text "<center><bf>scialet du<br>Blizzard"
+
 endscrap
 
 

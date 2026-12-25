@@ -134,6 +134,10 @@ point 301.0759999999999 642.969 station -name 1
 
 point 248.66599999999994 643.129 station -name 0
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 974.6 495.9 label -align t -text "<center><bf>Perte de<br>la Fauge"
+
 endscrap
 
 

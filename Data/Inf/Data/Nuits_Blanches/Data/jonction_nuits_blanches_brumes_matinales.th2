@@ -99,6 +99,10 @@ point 218.063 168.1849 station -name 6
 
 point 220.043 224.0449 station -name 7
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 178.6 179.2 label -scale s -text "trémie des Bons<br>Pères de Famille"
+
 endscrap
 
 

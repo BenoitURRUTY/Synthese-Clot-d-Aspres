@@ -227,7 +227,7 @@ point 1389.00 -1252.53 blocks -scale xl
 
 point 1399.83 -1220.06 blocks -scale xl
 
-point 334.44 -1587.72 label -text "meandre"
+point 334.44 -1587.72 label -text "méandre"
 
 point 529.26 -1298.72 air-draught -orientation 209.00
 
@@ -679,6 +679,12 @@ point -484.45 -63.82 station -name "A3"
 point -521.07 -8.67 station -name "A2"
 
 point -626.62 8.87 station -name "A1"
+
+# 2026-12-24 : labels et indications ajoutés
+
+point 196.8 -236.2 entrance
+
+point 197.1 -79.0 label -align t -text "<center><bf>P200"
 
 endscrap
 

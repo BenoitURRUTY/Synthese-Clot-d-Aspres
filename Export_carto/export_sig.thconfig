@@ -1,0 +1,6 @@
+encoding utf-8
+# Export SIG lu par les scripts Python de ce dossier (lancé par exporter.py).
+source ../synthese.th
+select MP-Clot-Aspres@synthese
+export map -projection plan -fmt esri -o tmp/plan
+export model -fmt esri -enable all -o tmp/modele

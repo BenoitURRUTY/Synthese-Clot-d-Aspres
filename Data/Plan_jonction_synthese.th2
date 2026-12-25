@@ -11,7 +11,7 @@ point 9625.01 23502.26 station -name jonc@brumes_matinales.brumes-tot.median
 
 point 10030.480000000001 24094.71 station -name 0@jonction_nuits_blanches-brumes_matinales.nuits_blanches.inferieur
 
-line label -text "<center>Jonction Brume matinale<br>vers Nuits Blanches" -scale xl
+line label -text "<center>jonction Brumes Matinales<br>vers Nuits Blanches" -scale xl
   9693.0 23526.0
   10058.0 24023.0
 endline

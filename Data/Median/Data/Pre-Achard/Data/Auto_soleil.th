@@ -22,4 +22,5 @@ data cylpolar from to tape compass depthchange left right up down
                  A14                  A15    29.15   342.23     0.00     0.00     0.00     0.00     0.00
                  A15                  A16    71.97    24.54     0.00     0.00     0.00     0.00     0.00
 endcenterline
+input Autoroute_ancien_plan.th
 endsurvey

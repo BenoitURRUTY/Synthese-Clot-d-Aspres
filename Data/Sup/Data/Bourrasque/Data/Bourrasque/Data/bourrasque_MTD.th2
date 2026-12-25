@@ -75,6 +75,10 @@ point 2397.218 3867.2 station -name A2
 
 point 2414.288 3859.16 station -name A1
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 2421.7 3866.3 label -align t -text "<center><bf>scialet de la<br>Bourrasque"
+
 endscrap
 
 

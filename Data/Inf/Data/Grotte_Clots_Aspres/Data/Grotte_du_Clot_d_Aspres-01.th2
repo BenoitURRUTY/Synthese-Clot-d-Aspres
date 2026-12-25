@@ -13,7 +13,7 @@ line pit -reverse on -scale l
   smooth off
 endline
 
-point 279.0 378.25 label -text "<bf>G. du Clos d'Aspres" -scale xl
+point 279.0 378.25 label -text "<bf>G. du Clot d'Aspres" -scale xl
 
 point 207.75 345.5 label -text Entrée -scale l
 

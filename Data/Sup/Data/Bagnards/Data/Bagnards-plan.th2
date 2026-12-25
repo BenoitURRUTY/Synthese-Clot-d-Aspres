@@ -79,6 +79,10 @@ line wall
   smooth off
 endline
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 1352.7 -2038.5 label -align t -text "<center><bf>scialet des<br>Bagnards"
+
 endscrap
 
 
@@ -1550,7 +1554,7 @@ endline
 
 point 2188.0 -3020.0 label -text "P20" -scale xl
 
-point 1265.0 1481.5 label -text "Etroiture aquatique" -scale xl
+point 1265.0 1481.5 label -text "Étroiture aquatique" -scale xl
 
 area sump
   l161-1154-1535

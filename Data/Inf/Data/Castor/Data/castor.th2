@@ -46,7 +46,7 @@ line arrow
   smooth off
 endline
 
-point 237.5 230.0 label -text "<bf>CAF159" -scale xl
+point 237.5 230.0 label -text "<center><bf>s. du Grand Castor<br>CAF-159" -scale xl
 
 point 229.5 179.5 entrance -orientation 199.9
 

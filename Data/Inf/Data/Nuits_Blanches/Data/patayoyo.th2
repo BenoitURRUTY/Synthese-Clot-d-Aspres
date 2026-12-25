@@ -438,7 +438,7 @@ line arrow
   214.75 423.75
 endline
 
-point 226.0 393.25 label -text "Voute<br><center>mouillante"
+point 226.0 393.25 label -text "Voûte<br><center>mouillante"
 
 point 104.75 301.25 label -text "E6"
 

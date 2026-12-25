@@ -1,0 +1,17 @@
+# Galeries dessinées mais jamais mesurées : cheminement repris le 2026-12-25 sur l'axe du dessin Therion.
+# Plan seul : aucune cote d'altitude connue, visées laissées horizontales. Marquées « approximate ».
+# declination 0 : les azimuts viennent du dessin géoréférencé, pas d'une boussole (convergence des méridiens, +1,87°, comprise).
+
+# dessin SP-Bagnards-5
+centerline
+  units length metres
+  units compass clino degrees
+  declination 0 degrees
+  flags approximate
+  data normal from to length compass clino
+  A44            Dba_1             1.63   14.4   0
+  Dba_1          Dba_2             9.01  328.2   0
+  Dba_2          Dba_3             4.00    1.9   0
+  Dba_3          Dba_4            11.31   46.9   0
+  Dba_4          Dba_5            16.51    3.6   0
+endcenterline

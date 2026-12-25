@@ -360,6 +360,10 @@ line wall
   smooth off
 endline
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 3667.9 -2015.3 label -align t -text "<center><bf>Oréade"
+
 endscrap
 
 
@@ -1618,7 +1622,7 @@ line wall -subtype pit
   smooth off
 endline
 
-point 889.0 -1425.0 label -text "Meandre Fausty" -scale xl
+point 889.0 -1425.0 label -text "Méandre Fausty" -scale xl
 
 
 line pit
@@ -1676,7 +1680,7 @@ endscrap
 
 scrap SP-Oreade-6 -projection plan -station-names "" "@Oreade" -scale [4612.0 -2720.0 4612.0 -1524.0 0.0 0.0 0 100 m]
 
-point 108.0 -1638.0 label -text "Puits du 3eme espoir" -scale xl
+point 108.0 -1638.0 label -text "Puits du 3e espoir" -scale xl
 
 point 410.0 -1720.0 label -text "Puits Renaud" -scale xl
 
@@ -1820,7 +1824,7 @@ point 821.2099999999996 -1579.3799999999992 station -name AB32
 
 point 918.0099999999996 -1608.849999999999 station -name AB33
 
-point 1017.25 -1766.25 station -name A28
+point 1017.25 -1766.25 station -name AB35
 
 line wall
   501.5 -1598.0

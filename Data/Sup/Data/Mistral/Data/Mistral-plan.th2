@@ -112,6 +112,10 @@ point 1256.15 11307.562399999999 station -name 2
 
 point 1203.13 11359.572400000001 station -name Mistral
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 1356.8 11349.7 label -align t -text "<center><bf>scialet du<br>Mistral"
+
 endscrap
 
 

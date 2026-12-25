@@ -323,5 +323,6 @@ A11                  A12    61.78   119.65     0.00     0.00     0.00     0.00  
 A12                  A13    99.79   199.33     0.00     0.00     0.00     0.00     0.00
 
 endcenterline
+input brumes_matinales_dessin.th
 endsurvey
 

@@ -10,6 +10,10 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric"
 
 	input Data/Candy.th2
 	input Data/plan.th2
+	input Data/Vertige_prometteur.th2
+	input Data/Candy_complements.th2
+		join vertige_est:end vertige_parois:0
+		join vertige_ouest:0 vertige_parois:end
 		join SP-Candy-1 candy_transfauge
 		join SP-Candy-14 candy_transfauge
 

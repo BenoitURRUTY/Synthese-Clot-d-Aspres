@@ -1,0 +1,62 @@
+encoding  utf-8
+# 2026-12-24 : essai de mise en page du plan et de l'atlas. synthese.thconfig et
+# synthese_atlas.thconfig restent inchangés.
+# Différences : titre du réseau, quadrillage SANS coordonnées (les entrées
+# deviendraient localisables), plan au 1/2500, atlas au 1/750 en A4.
+
+source synthese.th
+input config.thc
+
+layout mep_commun
+  copy drawingconfig
+  copy headerl
+  copy langue-fr
+  copy for_print
+  cs EPSG:2154
+  language fr
+  doc-title "Réseau du Clot d'Aspres"
+  doc-author "Benoît Urruty"
+  base-scale 1 300
+  color map-fg [100 100 80]
+  transparency on
+  opacity 80
+  layers on
+  # courants d’air : bleu en hiver, rouge en été (légende du plan du Candy de 2018)
+  symbol-color point air-draught:winter [5 50 85]
+  symbol-color point air-draught:summer [88 12 8]
+  symbol-hide line survey
+  symbol-hide point station
+  grid bottom
+  grid-coords off
+  statistics explo-length off
+  statistics topo-length on
+  legend on
+endlayout
+
+layout mep_plan
+  copy mep_commun
+  scale 1 2500
+  grid-size 250 250 250 m
+  scale-bar 400 m
+  map-comment "Plan d'ensemble - Villard-de-Lans, Vercors"
+  map-header 0 -2 nw
+  legend-width 30 cm
+  legend-columns 3
+endlayout
+
+layout mep_atlas
+  copy mep_commun
+  scale 1 750
+  grid-size 50 50 50 m
+  scale-bar 50 m
+  # A4 : cadre de 17 x 22 cm, 1 cm repris des planches voisines
+  size 17 22 cm
+  overlap 1 cm
+  page-setup 21 29.7 19 27.7 1 1 cm
+  page-numbers on
+  title-pages on
+endlayout
+
+select MP-Clot-Aspres@synthese
+export map -projection plan -layout mep_plan -o Outputs/Clot_d_Aspres-plan_2500.pdf
+export atlas -projection plan -layout mep_atlas -o Outputs/Clot_d_Aspres-atlas_750.pdf

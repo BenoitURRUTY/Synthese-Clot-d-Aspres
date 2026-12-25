@@ -53,4 +53,5 @@ units length feet
                  A42                  A43    43.98   325.44   -13.17     0.00     0.00     0.00     0.00
                  A43                  A44    25.02    37.11   -17.26     0.00     0.00     0.00     0.00
 endcenterline
+input test_bagnards_dessin.th
 endsurvey

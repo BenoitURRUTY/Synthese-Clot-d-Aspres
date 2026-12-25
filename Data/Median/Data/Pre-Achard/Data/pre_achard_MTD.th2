@@ -1371,6 +1371,12 @@ line pit -reverse on
   smooth off
 endline
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 558.5 1327.4 entrance
+
+point 544.6 1328.1 label -align t -text "<center><bf>scialet de<br>Pré-Achard"
+
 endscrap
 
 

@@ -5,7 +5,8 @@ survey jonction_nuits_blanches-brumes_matinales -title "jonction_nuits_blanches-
 
 
 centerline
-  declination -1.55 grad 
+  # 2026-12-24 : déclinaison calculée par Therion d'après la date. L'ancienne valeur contenait déjà la convergence, comptée deux fois en Lambert 93.
+  # declination -1.55 grad 
   date 2008.6.21
   team "Jean Héraud"
   team "Pierre Metzger"

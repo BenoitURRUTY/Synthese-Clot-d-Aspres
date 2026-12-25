@@ -198,6 +198,12 @@ point 1726.0 3432.0 station -name 1_2
 
 point 1448.7559999999999 3450.784 station -name 1_0
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 1447.8 3450.6 entrance
+
+point 1445.2 3697.4 label -align t -text "<center><bf>scialet de<br>la Malléole"
+
 endscrap
 
 

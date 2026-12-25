@@ -6,7 +6,10 @@ centerline
 date 1989
 
 cs EPSG:2154
-fix Oreade	903274.27 6437479.08 2017 
+# 2026-12-25 : entrée en falaise, jamais pointée au GNSS. Position estimée (à confirmer sur le terrain) :
+# courbe 2017 m du MNT au plus près de l'ancien plan et des deux arrivées souterraines (Nymphe, Bourrasque).
+# L'ancien point tombait à 2028 m sur le MNT. Ancien : fix Oreade 903274.27 6437479.08 2017
+fix Oreade	903294 6437480 2017
 station Oreade "Oreade"
 
 units length feet
@@ -34,11 +37,11 @@ A19                  A20    35.86   111.23     0.00    1.00    1.00    1.00    1
 A20                  A21    14.73   152.95    -8.15    1.00    1.00    1.00    1.00
 A21                  A22    25.52    55.62     4.69    1.00    1.00    1.00    1.00
 A22                  A23    29.72   338.40    16.33    1.00    1.00    1.00    1.00
-A23                  A24   137.33   314.25   -30.13    1.00    1.00    1.00    1.00
-A24                  A25   253.40   263.04    -3.31    1.00    1.00    1.00    1.00
-A25                  A26    92.49   240.42   -23.99    1.00    1.00    1.00    1.00
-A26                  A27   110.31   210.69   -35.95    1.00    1.00    1.00    1.00
-A27                  A28   189.25   304.25   -29.06    1.00    1.00    1.00    1.00
+# détaillée dans Oreade_ancien_plan.th : A23                  A24   137.33   314.25   -30.13    1.00    1.00    1.00    1.00
+# détaillée dans Oreade_ancien_plan.th : A24                  A25   253.40   263.04    -3.31    1.00    1.00    1.00    1.00
+# détaillée dans Oreade_ancien_plan.th : A25                  A26    92.49   240.42   -23.99    1.00    1.00    1.00    1.00
+# détaillée dans Oreade_ancien_plan.th : A26                  A27   110.31   210.69   -35.95    1.00    1.00    1.00    1.00
+# détaillée dans Oreade_ancien_plan.th : A27                  A28   189.25   304.25   -29.06    1.00    1.00    1.00    1.00
 A28                  A29    53.93   241.29   -11.17    1.00    1.00    1.00    1.00
 A29                  A30   125.38   253.30   -88.68    1.00    1.00    1.00    1.00
 A30                  A31    36.89   268.24   -13.09    1.00    1.00    1.00    1.00
@@ -74,8 +77,11 @@ AB30                  AB31    16.10    52.13   -34.96     0.00     0.00     0.00
 AB31                  AB32    20.96     6.34     0.00     0.00     0.00     0.00     0.00
 AB32                  AB33    27.92   106.93     4.74     0.00     0.00     0.00     0.00
 AB33                  AB34    20.64   141.84     3.20     0.00     0.00     0.00     0.00
-AB34                  A28    31.61   151.56    -2.09     0.00     0.00     0.00     0.00
-A28                   AB36    232.52     7.59   -85.68     0.00     0.00     0.00     0.00
+# 2026-12-25 : A28 (arrivée de l'Oréade dans le P115) était rattachée au SOMMET du puits,
+# cote -195, en AB34 - A28 - AB36. Les coupes publiées (Aspres 07 et « 42. Grotte de l'Oréade »)
+# la montrent en BAS, cote -266, comme sa propre polygonale (-255). Ancien : AB34 A28 puis A28 AB36.
+AB34                  AB35    31.61   151.56    -2.09     0.00     0.00     0.00     0.00
+AB35                   AB36    232.52     7.59   -85.68     0.00     0.00     0.00     0.00
 AB36                  AB37    54.88   290.41   -14.61     0.00     0.00     0.00     0.00
 AB37                  AB38    26.54    18.43   -15.12     0.00     0.00     0.00     0.00
 AB38                  AB39    61.28   300.96    -7.57     0.00     0.00     0.00     0.00
@@ -93,6 +99,8 @@ AB40                 AB140    94.85   350.54   -85.74     0.00     0.00     0.00
                 AB142                 AB143    42.99   280.30   -25.43     0.00     0.00     0.00     0.00
                 AB143                 AB144    24.52   330.95   -13.60     0.00     0.00     0.00     0.00
                 AB144                 AB145    76.95   248.84     0.00     0.00     0.00     0.00     0.00
+equate A28 AB36 # base du P115, -266
 endcenterline
+input Oreade_ancien_plan.th
 endsurvey
 

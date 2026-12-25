@@ -2,7 +2,8 @@ encoding  utf-8
 survey grosse_galerie -title "grosse galerie"
 
 centerline
-  declination -1.67 grad #
+  # 2026-12-24 : déclinaison calculée par Therion d'après la date. L'ancienne valeur contenait déjà la convergence, comptée deux fois en Lambert 93.
+  # declination -1.67 grad #
   date 2007.2.24
   team "Jean-François Gaucher"
   team "Jean Héraud"
@@ -65,7 +66,8 @@ centerline
 
 
 
- declination -1.67 grad 
+ # 2026-12-24 : déclinaison calculée par Therion d'après la date. L'ancienne valeur contenait déjà la convergence, comptée deux fois en Lambert 93.
+ # declination -1.67 grad 
   date 2007.3.10
   team "Jean Héraud"
   team "Pascal Collet"
@@ -110,7 +112,8 @@ endcenterline
 
 # affluent du chateau de carte
 centerline
-  declination 1.67 grad # (-0.1 + 2.35 de convergence N Lambert III)
+  # 2026-12-24 : déclinaison calculée par Therion d'après la date. L'ancienne valeur contenait déjà la convergence, comptée deux fois en Lambert 93.
+  # declination 1.67 grad # (-0.1 + 2.35 de convergence N Lambert III)
   date 2007.3.17
   team "Jean-François Gaucher"
   team "Manu Tessanne"

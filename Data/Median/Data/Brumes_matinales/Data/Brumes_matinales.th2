@@ -192,6 +192,10 @@ line wall
   smooth off
 endline
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 1456.1 -5021.9 label -align t -text "<center><bf>scialet des<br>Brumes Matinales"
+
 endscrap
 
 

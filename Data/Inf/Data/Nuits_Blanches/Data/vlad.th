@@ -3,7 +3,8 @@ survey vlad -title "Réseau de Vlad"
 
 centerline
 
- declination -2.28 grad 
+ # 2026-12-24 : déclinaison calculée par Therion d'après la date. L'ancienne valeur contenait déjà la convergence, comptée deux fois en Lambert 93.
+ # declination -2.28 grad 
   date 2002
   team "Martin Gerbaux"
   team "Jean Héraud"
@@ -48,4 +49,5 @@ extend right
 endcenterline
 input vlad.th2
 
+input vlad_dessin.th
 endsurvey

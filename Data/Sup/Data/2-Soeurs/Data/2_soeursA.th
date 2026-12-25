@@ -743,4 +743,5 @@ survey 2_soeursA -title "2 soeurs" -entrance 1
     73 . 1.60 70.9 -7.4
   endcenterline
 
+input 2_soeursA_ancien_plan.th
 endsurvey

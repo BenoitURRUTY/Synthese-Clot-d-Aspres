@@ -1,0 +1,54 @@
+# Galeries sans données d'origine, numérisées le 2026-12-25 sur l'ancien plan « Aspres 7 » (réseau supérieur, Nm 89)
+# à l'échelle du plan ; cotes lues sur la coupe « Clot d_Aspres_07 » et sur le plan, interpolées entre deux repères.
+# Visées marquées « approximate ». Stations « _fin » : le plan montre une jonction, laissée ouverte exprès
+# (la refermer sur le même plan créerait une boucle à 0 % sans valeur de contrôle).
+
+centerline
+  # Méandre de Croc'Combine, branche est
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A35            Cc_1              4.10    98.9     0.00
+  Cc_1           Cc_2              7.21   142.1     0.00
+  Cc_2           Cc_3              8.22   112.6     0.00
+  Cc_3           Cc_4              7.21   142.1     0.00
+  Cc_4           Cc_5              6.84   123.7     0.00
+  Cc_5           Cc_pa             8.60   126.0     0.00
+  Cc_pa          Cc_7              4.47    98.1     0.00
+  Cc_7           Cc_8              5.40    69.4     0.00
+  Cc_8           Cc_9              7.37    55.5     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Cc_pa          Cd_1              5.23   237.8     0.00
+  Cd_1           Cd_2              6.34   266.6     0.00
+  Cd_2           Cd_3              6.45   281.3     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A43            Ce_1              6.81   158.2     0.00
+  Ce_1           Ce_2             10.35   168.0     0.00
+endcenterline
+
+centerline
+  # haut de la salle du Godemiché, -88
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  A46            Cf_1              9.50    87.7    22.08
+  Cf_1           Cf_2              5.83    49.4     7.00
+  Cf_2           Cf_3              3.85     9.5    16.00
+  Cf_3           Cf_4              4.24   243.4     6.00
+  Cf_4           Cf_5              8.99   140.7    15.00
+endcenterline
+

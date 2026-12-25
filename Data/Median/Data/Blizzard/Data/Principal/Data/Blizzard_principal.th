@@ -106,12 +106,17 @@ date 1989.06.01
 
 units tape feet
 data cylpolar from to tape compass depthchange left right up down
-A23                   E6    69.56    79.90     0.00     0.00     0.00     0.00     0.00
+# 2026-12-25 : dénivelé laissé à 0 à la numérisation. Le calque « Aspres 2 » cote la galerie
+# basse -471 en E6 et -479 en A74, contre -301 en A23 : -170 m (dénivelés en mètres). Ancien : 0.00
+flags duplicate # liaison non levée : ne compte pas dans le développement
+A23                   E6    69.56    79.90  -170.00     0.00     0.00     0.00     0.00
+flags not duplicate
 E6                   E7    83.47    71.20     0.00     0.00     0.00     0.00     0.00
 E7                   E8    57.09    76.23     0.00     0.00     0.00     0.00     0.00
 E8                   A74    64.87   349.41     0.00     0.00     0.00     0.00     0.00
 
 endcenterline
 
+input Blizzard_principal_dessin.th
 endsurvey
 

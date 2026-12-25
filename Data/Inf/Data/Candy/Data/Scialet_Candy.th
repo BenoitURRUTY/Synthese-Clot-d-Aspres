@@ -3,7 +3,8 @@ encoding utf-8
 survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy" 
 
 	centerline
-	date 2012.7.31
+	# 2026-12-24 : séances du Candy datées de 2013 et non 2012 (comptes rendus SGCAF de juillet-août 2013, plan de 2013), jour et mois inchangés.
+	date 2013.7.31
 		team "Clément Garnier"
 		team "Baudouin Lismonde"
 
@@ -44,7 +45,7 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 	centerline
 
 	#declination -0.87 grad # (calcul avec logiciel declimag) + gisement UTM
-	date 2012.08.04
+	date 2013.08.04
 		team "Clément Garnier"
 		team "Martin Gerbaux"
 
@@ -178,7 +179,7 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 	centerline
 
 	# declination -0.87 grad # (calcul avec logiciel declimag) + gisement UTM
-	date 2012.8.14
+	date 2013.8.14
 		team "Clément Garnier"
 		team "Guy Masson"
 		team "Cédric/Astier David"
@@ -266,7 +267,7 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 	centerline
 
 	# declination -0.87 grad # (calcul avec logiciel declimag) + gisement UTM
-	date 2012.8.31
+	date 2013.8.31
 		team "Clément Garnier"
 		team "Martin Gerbaux"
 
@@ -304,7 +305,7 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 
-		date 2012.10.12
+		date 2013.10.12
 			team "Clément Garnier"
 			team "Martin Gerbaux"
 			team "Guy Masson"
@@ -376,7 +377,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 		3_18       3_19                      1.50    0.00   90.00   0.50   0.60   0.00   0.50
 
 	units compass grads
-	units clino degree
+	# 2026-12-24 : pente en grades (.tro Clément 2018 et TopoCalc'R : 80 gr = 72 deg). Lecture écartée : units clino degree
+	units clino grads
 	#Param Deca Gra Clino Deg 0.0000 Dir,Inv,Inv Inc Std
 	data normal from to length compass backclino 
 	3_6        4_1                       7.85  122.00   36.00
@@ -399,7 +401,7 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 
 	centerline 
-		date 2012.10.12 #adapté
+		date 2013.10.12 #adapté
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -420,7 +422,7 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 
 	centerline 
-		date 2012.10.12 #adapté
+		date 2013.10.12 #adapté
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -436,7 +438,7 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 
 	centerline 
-		date 2012.10.12 #adapté 
+		date 2013.10.12 #adapté 
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -465,7 +467,7 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 	centerline 
  
 		#explo-date YYYY.MM.DD 
-		date 2012.10.22
+		date 2013.10.22
 			team "Clément Garnier"
 			team "Guy Masson"
 			team "Jean Héraud"
@@ -474,7 +476,11 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 			team "Vincent Franzy"
 
 		units length meters 
-		units compass clino grads
+		# 2026-12-24 : unité corrigée, degrés au lieu de grades.
+		# Raisons : verticale notée 90 (2_35-2_36), .tro Clément 2018 et TopoCalc'R en degrés,
+		# tracé conforme au plan de 2018 (galerie Nino Ferrer, P40, Siphon Sud -513).
+		# Lecture écartée : units compass clino grads
+		units compass clino degrees
 
 
 		data topofil from to length compass backclino right left up down
@@ -501,14 +507,15 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 			2_42	2_43	8.00	259.00	4.50	5.00	1.00	3.00	0.00
 			2_43	2_44	0.00	0.00	0.00	0	0	0	0
 
-		data normal from to length backcompass backclino  right left up down
+		# 2026-12-24 : azimut direct (tous les .tro : Dir). Lecture écartée : data normal from to length backcompass backclino
+		data normal from to length compass backclino  right left up down
 			2_38	6_1	8.20	71.00	0.00	0	0	0	0
 
 	endcenterline
 
 
 	centerline 
-		date 2012.10.12 #adapté
+		date 2013.10.12 #adapté
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -540,6 +547,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -556,6 +565,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -588,6 +599,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 		station 9_7 "g. à Cédric" entrance
 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -610,6 +623,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -639,6 +654,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -661,6 +678,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -706,6 +725,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -730,6 +751,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -754,6 +777,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -774,6 +799,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -794,6 +821,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -821,6 +850,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 
@@ -845,6 +876,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 		
@@ -877,6 +910,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -974,6 +1009,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1006,6 +1043,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (date portée par les noms de stations). Sans date, Therion prenait 1988.
+		date 2015.05.23
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -1042,6 +1081,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 		
@@ -1063,6 +1104,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 		
@@ -1087,6 +1130,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1116,6 +1161,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du fichier TopoCalc'R 2016, placée avant la séance du 26/08/2017 dans le .tro). Sans date, Therion prenait 1988.
+		date 2016.01.01 - 2017.08.26
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1138,6 +1185,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1161,6 +1210,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1183,6 +1234,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1213,6 +1266,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1236,6 +1291,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1255,6 +1312,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1287,6 +1346,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1320,6 +1381,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1352,6 +1415,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1371,6 +1436,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1401,6 +1468,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1424,6 +1493,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1451,6 +1522,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1485,6 +1558,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1531,6 +1606,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -1552,6 +1629,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1579,6 +1658,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1650,6 +1731,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1673,6 +1756,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1701,6 +1786,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1725,6 +1812,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1745,6 +1834,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro de l'automne 2013, présente dans le fichier TopoCalc'R 2016). Sans date, Therion prenait 1988.
+		date 2013.10.22 - 2016.12.31
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1757,6 +1848,7 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 		data topofil from to length backcompass backclino right left up down
 			126_3	126_4	7.60	170.00	-6.50	4.00	4.00	15.00	10.00
+			# 2026-12-24 : visées 126_4 à 126_9 reprises, avec la suite, dans Candy_126.th. 126_8-126_10 (fictive) reste écartée.
 			# 126_4	126_5	10.80	229.00	-73.00	4.00	4.00	20.00	0.00
 			# 126_5	126_6	6.60	225.00	-43.00	3.00	4.00	10.00	10.00	# amarrage Y
 			# 126_6	126_7	10.10	222.00	-52.00	2.00	3.00	15.00	0.00
@@ -1769,6 +1861,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du fichier TopoCalc'R 2016, placée avant la séance du 26/08/2017 dans le .tro). Sans date, Therion prenait 1988.
+		date 2016.01.01 - 2017.08.26
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1801,6 +1895,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du fichier TopoCalc'R 2016, placée avant la séance du 26/08/2017 dans le .tro). Sans date, Therion prenait 1988.
+		date 2016.01.01 - 2017.08.26
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1827,6 +1923,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du fichier TopoCalc'R 2016, placée avant la séance du 26/08/2017 dans le .tro). Sans date, Therion prenait 1988.
+		date 2016.01.01 - 2017.08.26
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1859,6 +1957,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du fichier TopoCalc'R 2016, placée avant la séance du 26/08/2017 dans le .tro). Sans date, Therion prenait 1988.
+		date 2016.01.01 - 2017.08.26
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1885,6 +1985,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du fichier TopoCalc'R 2016, placée avant la séance du 26/08/2017 dans le .tro). Sans date, Therion prenait 1988.
+		date 2016.01.01 - 2017.08.26
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -1961,6 +2063,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du fichier TopoCalc'R 2016, placée avant la séance du 26/08/2017 dans le .tro). Sans date, Therion prenait 1988.
+		date 2016.01.01 - 2017.08.26
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2001,6 +2105,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du fichier TopoCalc'R 2016, placée avant la séance du 26/08/2017 dans le .tro). Sans date, Therion prenait 1988.
+		date 2016.01.01 - 2017.08.26
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2029,6 +2135,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du fichier TopoCalc'R 2016, placée avant la séance du 26/08/2017 dans le .tro). Sans date, Therion prenait 1988.
+		date 2016.01.01 - 2017.08.26
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2061,6 +2169,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du fichier TopoCalc'R 2016, placée avant la séance du 26/08/2017 dans le .tro). Sans date, Therion prenait 1988.
+		date 2016.01.01 - 2017.08.26
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2084,6 +2194,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du fichier TopoCalc'R 2016, placée avant la séance du 26/08/2017 dans le .tro). Sans date, Therion prenait 1988.
+		date 2016.01.01 - 2017.08.26
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2144,6 +2256,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2168,6 +2282,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2188,6 +2304,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2208,6 +2326,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -2242,6 +2362,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -2262,6 +2384,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -2280,6 +2404,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -2297,6 +2423,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -2314,6 +2442,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -2339,6 +2469,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -2358,6 +2490,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -2385,6 +2519,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -2402,6 +2538,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -2420,6 +2558,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 			 
 		#explo-date YYYY.MM.DD 
 			
@@ -2439,6 +2579,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2466,6 +2608,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2485,6 +2629,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2511,6 +2657,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2539,6 +2687,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (après la séance du 26/08/2017, présente dans le .tro du 10/12/2018). Sans date, Therion prenait 1988.
+		date 2017.08.26 - 2018.12.10
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2568,6 +2718,8 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	centerline 
 		#date YYYY.MM.DD 
+		# 2026-12-24 : date par recoupement (absente du .tro du 10/12/2018, présente dans le dernier .tro de Clément). Sans date, Therion prenait 1988.
+		date 2018.12.10 - 2024.05.14
 
 			 
 		#explo-date YYYY.MM.DD 
@@ -2589,5 +2741,9 @@ survey Scialet_Candy -title "Scialet Candy - Grotte à Cédric" -entrance "Candy
 
 	endcenterline
 
+
+
+# Ajout du 2026-12-24 : Vertige prometteur
+input Candy_126.th
 
 endsurvey

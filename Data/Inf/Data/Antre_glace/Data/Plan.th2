@@ -124,6 +124,10 @@ endline
 
 point 414.496 -1570.103 station -name A1
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 379.3 -1517.1 label -align t -text "<center><bf>Antre des<br>Glaces"
+
 endscrap
 
 

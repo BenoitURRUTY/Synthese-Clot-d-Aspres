@@ -1,0 +1,74 @@
+# Galeries sans données d'origine, numérisées le 2026-12-25 sur l'ancien plan « Aspres 7 » (réseau supérieur, Nm 89)
+# à l'échelle du plan ; cotes lues sur la coupe « Clot d_Aspres_07 » et sur le plan, interpolées entre deux repères.
+# Visées marquées « approximate ». Stations « _fin » : le plan montre une jonction, laissée ouverte exprès
+# (la refermer sur le même plan créerait une boucle à 0 % sans valeur de contrôle).
+
+centerline
+  # Réseau Lesdiguières
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  48             Le_1              8.49   116.6     1.28
+  Le_1           Le_2              9.21   105.9     1.39
+  Le_2           Le_3             14.04   172.2     2.12
+  Le_3           Le_4             15.19   182.4     2.29
+  Le_4           Le_5              5.66   116.6     0.85
+  Le_5           Le_6             10.88   144.5     1.64
+  Le_6           Le_7              6.36    95.7     0.96
+  Le_7           Le_la             7.93   151.4     1.19
+  Le_la          Le_9             11.66   130.6     1.02
+  Le_9           Le_10            11.31   116.6     0.99
+  Le_10          Le_11             9.12   123.7     0.80
+  Le_11          Le_12             7.69   189.5     0.68
+  Le_12          Le_13             9.12   213.7     0.80
+  Le_13          Le_lb             9.88   140.2     0.87
+  Le_lb          Le_15             8.94   225.0     0.79
+  Le_15          Le_16            11.93   238.0     1.05
+  Le_16          Le_17            10.20   187.1     0.90
+  Le_17          Le_18             9.57   187.6     0.84
+  Le_18          Le_19            11.54   260.5     1.01
+  Le_19          Le_20            16.45   247.4     1.44
+  Le_20          Le_lc            20.59   259.4     1.81
+  Le_lc          Le_22            10.14   273.6     1.82
+  Le_22          Le_23             6.60   286.7     1.18
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Le_la          Lf_1              5.46   256.6     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Le_lb          Lg_1              4.56   146.3     0.00
+endcenterline
+
+centerline
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  Le_lc          Lh_1              6.33   216.9     0.00
+  Lh_1           Lh_2             13.02   240.9     0.00
+endcenterline
+
+centerline
+  # Réseau supérieur
+  date 1989
+  units tape metres
+  flags approximate
+  data cylpolar from to tape compass depthchange
+  48             Rs_1             14.81   250.0     4.07
+  Rs_1           Rs_2             16.64   261.3     4.57
+  Rs_2           Rs_3             19.14   277.6     5.26
+  Rs_3           Rs_4             13.21   253.3     3.63
+  Rs_4           Rs_5             11.66   257.5     3.20
+endcenterline
+

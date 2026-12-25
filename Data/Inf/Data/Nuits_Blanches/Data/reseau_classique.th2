@@ -460,7 +460,7 @@ point 2580.9999 -1203.5 label -align l -text P16
 
 point 2702.0 -1094.5 label -align r -text P15
 
-point 2607.0 -1067.5 label -align r -text "P42 des 3<br>lumières"
+point 2607.0 -1067.5 label -align r -text "P42 des<br>3 Lumières"
 
 point 2500.0001 -966.0 label -align r -text P32
 
@@ -757,6 +757,10 @@ line wall -reverse on -subtype presumed
   3411.5 -1353.5
   3411.0 -1361.5
 endline
+
+# 2026-12-24 : labels et indications ajoutés
+
+point 2586.9 -1147.3 label -scale s -text "bivouac"
 
 endscrap
 
@@ -2800,6 +2804,12 @@ line wall
   270.0 -2071.5
 endline
 
+# 2026-12-24 : labels et indications ajoutés
+
+point -251.5 -1979.1 label -scale s -text "trémie"
+
+point -543.0 -2318.8 label -scale s -text "trémie"
+
 endscrap
 
 
@@ -3542,6 +3552,10 @@ endline
 
 point 79.77 -239.9 station -name 0
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 68.2 -242.3 label -align t -text "<center><bf>scialet des<br>Nuits Blanches"
+
 endscrap
 
 
@@ -3828,7 +3842,7 @@ point 739.09 -505.81 station -name 63
 
 point 744.35 -504.27 station -name 61
 
-point 685.0 -532.0 label -align r -text "P70 des<br>blasés"
+point 685.0 -532.0 label -align r -text "P70 des<br>Blasés"
 
 point 832.5 -451.5 label -align r -text P45
 

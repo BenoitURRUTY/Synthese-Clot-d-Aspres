@@ -471,6 +471,12 @@ line wall
   smooth off
 endline
 
+# 2026-12-24 : labels et indications ajoutés
+
+point 4408.8 1439.3 entrance
+
+point 4473.5 1755.4 label -align t -text "<center><bf>scialet TQF"
+
 endscrap
 
 
